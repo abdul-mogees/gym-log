@@ -431,7 +431,7 @@ function woView(){
   const nextI=s.ex.findIndex((x,i)=>i>ui.ei&&!x.skip&&work(x).length<x.n);
   let bottom='';
   if(ui.ed){const lbl=(ui.ed.f==='w'?(X.eq==='bw'?'Added weight ('+U()+')':'Weight ('+U()+')'):(X.eq==='t'?'Seconds':'Reps'));const ex=e.sets[ui.ed.i];
-    bottom=`${restBar()}<div class="kph"><span class="s">Set ${ui.ed.i+1} · ${lbl}</span>${ex?`<button class="sm" style="background:transparent;color:var(--warn);padding:0 6px" data-a="delSet">${ic('trash',16)}Delete set</button>`:''}</div>
+    bottom=`${restBar()}<div class="kph"><span class="s">Set ${ui.ed.i+1} · ${lbl}</span>${(ex||Math.max(e.n,e.sets.length)>1)?`<button class="sm" style="background:transparent;color:var(--warn);padding:0 6px" data-a="delSet">${ic('trash',16)}Delete set</button>`:''}</div>
     <div class="kp">${[1,2,3].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="minus">−${ui.ed.f==='w'?dW(toKg(step(X))):1}</button>
     ${[4,5,6].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="plus">+${ui.ed.f==='w'?dW(toKg(step(X))):1}</button>
     ${[7,8,9].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="next">${ui.ed.f==='w'?'Reps ›':'Next ›'}</button>
@@ -449,9 +449,13 @@ function woView(){
    ${rows.join('')}
    <button data-a="addSet" class="s" style="width:100%;height:44px;font-weight:600;font-size:15px;margin-top:4px">+ Add set</button>
    ${e.note?`<div class="note s" style="font-size:14px">${esc(e.note)}</div>`:''}
+   ${planV(s)}
   </div>
   <div style="flex:none">${bottom}</div></div>`;
 }
+function planV(s){const tot=s.ex.reduce((a,x)=>a+(x.skip?0:x.n),0),dn=s.ex.reduce((a,x)=>a+(x.skip?0:Math.min(work(x).length,x.n)),0);
+  return `<div class="sec" style="display:flex;justify-content:space-between"><span>Today's workout</span><span>${dn} of ${tot} sets</span></div><div class="grp">${s.ex.map((x,i)=>{const d=work(x).length,cur=i===ui.ei,fin=!x.skip&&d>=x.n;
+  return `<button class="li" data-a="goEx" data-i="${i}" style="${x.skip?'opacity:.4':''}${cur?';background:var(--soft)':''}"><span style="display:flex;align-items:center;gap:10px;min-width:0"><span style="width:22px;flex:none;${fin?'color:var(--at)':''}">${fin?ic('chk',16,3):`<span class="s">${i+1}</span>`}</span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${cur?'font-weight:700':''}">${esc(EX[x.id].n)}</span></span><span class="s" style="flex:none;font-size:14px">${x.skip?'Skipped':d+' / '+x.n+' sets'}</span></button>`}).join('')}</div>`}
 function restBar(){const r=ui.rest;if(!r)return '';const left=(r.end-Date.now())/1000;return `<div style="padding:${ui.ed?'0 16px 10px':'0'}"><div class="rest"><div class="bar" id="rb" style="width:${Math.max(0,left/r.dur*100)}%"></div><span class="s" style="font-size:13px;font-weight:600">Rest</span><span id="rt" style="font-size:22px;font-weight:700;flex:1">${left>0?clock(left):'Go'}</span><button class="sm" data-a="rest" data-v="-15">−15</button><button class="sm" data-a="rest" data-v="15">+15</button><button class="sm" data-a="rest" data-v="skip">Skip</button></div></div>`}
 function warmups(w,X){const bar=U()==='lb'?toKg(45):20;const L=X.eq==='bb'?[[bar,10],[.4,8],[.6,5],[.8,3]]:[[.5,10],[.75,5]];const out=[];for(const [p,r] of L){const v=p>1?p:roundW(w*p,X);if(v>0&&v<w&&!out.some(o=>o[0]===v))out.push([v,r])}return out.map(([v,r])=>(X.eq==='bb'&&v===bar?'bar':dW(v))+'×'+r).join(' · ')}
 
@@ -568,6 +572,7 @@ function settingsV(){
    <button class="li" data-a="export" data-v="json"><span>Download backup</span><span class="s">.json</span></button>
    <button class="li" data-a="export" data-v="csv"><span>Download all sets</span><span class="s">.csv</span></button>
    <button class="li" data-a="copyBackup"><span>Copy backup to clipboard</span></button>
+   <button class="li" data-a="wipeAsk"><span style="color:var(--warn)">Delete all data</span></button>
    <label class="li" style="cursor:pointer"><span>Restore from backup</span><span class="s">Choose file</span><input type="file" accept=".json,application/json" data-c="import" style="position:absolute;left:-9999px"></label>
   </div>
   <div class="s" style="font-size:13px;line-height:1.5;margin-top:10px">Everything is saved on this phone and works with no signal. Your data isn't uploaded anywhere, so download a backup every week or two and keep it in Files or iCloud Drive. If you change phones, restore from that backup.</div>
@@ -609,6 +614,7 @@ function sheetV(){
     ${left&&!s.end?`<div class="s" style="font-size:14px;margin-top:14px">${left} exercise${left>1?'s':''} not finished. That's fine, they'll be there next time.</div>`:''}
     <button class="btn" style="margin-top:18px" data-a="finish">${s.end?'Save':'Finish and save'}</button><button class="btn2" style="width:100%;margin-top:10px" data-a="closeSheet">Keep going</button>
     ${s.end?`<button class="btn2" style="width:100%;margin-top:10px;color:var(--warn)" data-a="delSession">Delete this workout</button>`:`<button class="s" style="width:100%;height:44px;margin-top:6px;font-weight:600" data-a="discardAsk">Discard workout</button>`}`}
+  if(k==='wipe')return `<div class="h2">Delete all data?</div><div class="s" style="margin:8px 0 16px">Every workout, PR, bodyweight entry and setting on this phone will be erased and the app will start fresh at week 1. This can't be undone.</div><button class="btn" style="background:var(--warn)" data-a="wipe">Delete everything</button><button class="btn2" style="width:100%;margin-top:10px" data-a="closeSheet">Cancel</button>`;
   if(k==='discard')return `<div class="h2">Discard this workout?</div><div class="s" style="margin:8px 0 16px">All sets logged in it will be deleted.</div><button class="btn" style="background:var(--warn)" data-a="discard">Discard</button><button class="btn2" style="width:100%;margin-top:10px" data-a="closeSheet">Cancel</button>`;
   if(k==='session'){const x=S.sessions[ui.sheet.id];if(!x)return '';const p=prsOf(x);
     return `<div class="row"><div><div class="h2">${esc(x.name)}</div><div class="s" style="font-size:14px">${fd(x.start)} · ${mins(x.end-x.start)} min</div></div><button class="ib" style="width:32px;height:32px" data-a="closeSheet" aria-label="Close">${ic('x',14,3)}</button></div>
@@ -660,7 +666,7 @@ const A={
     if(!s.end){if(partnerNext>=0&&work(s.ex[partnerNext]).length<s.ex[partnerNext].n){ui.ei=partnerNext;ui.rest=null}else{startRest(restFor(X));if(partnerPrev>=0)ui.ei=partnerPrev}}
     if(isPr)toast('New personal best: '+EX[e.id].n);else{ui.keepScroll=true;render()}},
   addSet:()=>{const s=curS();const e=s.ex[ui.ei];e.n=Math.max(e.n,e.sets.length)+1;touchS(s);ui.keepScroll=true;render()},
-  delSet:()=>{const s=curS();const e=s.ex[ui.ei];const i=ui.ed.i;e.sets.splice(i,1);if(e.n>Math.max(1,e.sets.length)&&i>=e.n-1)e.n--;ui.ed=null;touchS(s);ui.keepScroll=true;render()},
+  delSet:()=>{const s=curS();const e=s.ex[ui.ei];const i=ui.ed.i;const had=i<e.sets.length;if(had)e.sets.splice(i,1);if(e.n>1&&(!had||e.n>e.sets.length))e.n--;ui.ed=null;touchS(s);ui.keepScroll=true;render()},
   warm:()=>{const s=curS();const e=s.ex[ui.ei];e.wu=!e.wu;touchS(s);if(e.wu&&!s.end)startRest(60);ui.keepScroll=true;render()},
   rest:(d)=>{if(!ui.rest)return;if(d.v==='skip'){ui.rest=null;clearInterval(rti)}else{ui.rest.end+=(+d.v)*1000;ui.rest.done=false;ui.rest.dur=Math.max(ui.rest.dur,(ui.rest.end-Date.now())/1000)}ui.keepScroll=true;render()},
   mv:(d)=>{const s=curS();const i=+d.i,j=i+(+d.v);if(j<0||j>=s.ex.length)return;const cur=s.ex[ui.ei];[s.ex[i],s.ex[j]]=[s.ex[j],s.ex[i]];ui.ei=s.ex.indexOf(cur);touchS(s);render()},
@@ -672,6 +678,8 @@ const A={
   finish:()=>{const s=curS();commitBuf();for(const e of s.ex)e.sets=(e.sets||[]).filter(x=>x&&(x.done||x.r>0)).map(x=>(x.done=true,x));
     if(!s.end){const lastAt=Math.max(s.start,...s.ex.flatMap(e=>e.sets.map(x=>x.at||0)));s.end=Date.now()-s.start>4*3600e3?lastAt+120e3:Date.now()}
     touchS(s);ui.wo=null;ui.sheet=null;ui.rest=null;ui.tab=ui.tab==='history'?'history':'today';toast('Workout saved')},
+  wipeAsk:()=>{ui.sheet={k:'wipe'};render()},
+  wipe:()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()},
   discardAsk:()=>{ui.sheet={k:'discard'};render()},
   discard:()=>{const s=curS()||activeS();if(s){delete S.sessions[s.id];delete S.dirty[s.id];S.dead[s.id]=1;persist();queue()}ui.wo=null;ui.sheet=null;ui.rest=null;toast('Workout discarded')},
   delSession:()=>{ui.sheet={k:'discard'};render()},
@@ -695,7 +703,9 @@ const A={
   delBw:(d)=>{S.meta.bw=S.meta.bw.filter(p=>p.d!==d.v);touchM();ui.keepScroll=true;render()}
 };
 function commitBuf(){if(!ui.ed||ui.fresh)return;const v=parseFloat(ui.buf);if(!isNaN(v)){if(ui.ed.f==='w')ui.ed.w=toKg(v);else ui.ed.r=Math.round(v)}ui.fresh=true;ui.buf=''}
-function saveEd(){const s=curS();const e=s.ex[ui.ei];const ed=ui.ed;if(!ed)return;const x=e.sets[ed.i];if(x){x.w=EX[e.id].eq==='t'?0:ed.w;x.r=ed.r;touchS(s)}}
+function saveEd(){const s=curS();const e=s.ex[ui.ei];const ed=ui.ed;if(!ed)return;const eq=EX[e.id].eq;const t=tgt(e,s);
+  for(let j=0;j<ed.i;j++)if(!e.sets[j])e.sets[j]={w:eq==='t'?0:t.w,r:t.reps[Math.min(j,t.reps.length-1)]||e.lo,done:false,t:'w',at:0};
+  const x=e.sets[ed.i];if(x){x.w=eq==='t'?0:ed.w;x.r=ed.r}else e.sets[ed.i]={w:eq==='t'?0:ed.w,r:ed.r,done:false,t:'w',at:0};touchS(s)}
 function backup(){return{app:'gymlog',v:1,exported:new Date().toISOString(),sessions:Object.values(S.sessions),meta:S.meta}}
 async function dl(name,data){const type=name.endsWith('.json')?'application/json':name.endsWith('.csv')?'text/csv':'text/calendar';const file=new File([data],name,{type});try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:name});return}}catch(e){if(e&&e.name==='AbortError')return}try{const u=URL.createObjectURL(file);const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Saved '+name)}catch(e){toast('Could not save. Use Copy backup instead')}}
 function doExport(kind){const stamp=dk(Date.now());if(kind==='json')return dl('gym-backup-'+stamp+'.json',JSON.stringify(backup(),null,1));
