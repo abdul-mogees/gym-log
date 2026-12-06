@@ -13,7 +13,10 @@ def grams(iid,q,u):
     if u=='pc':
         if pc is None:raise ValueError(f'{iid} has no piece weight')
         return q*pc
-TYPES={'breakfast','main','snack','sweet','side'}
+TYPES={'breakfast','main','snack','sweet','side','drink'}
+EQ=['oven','airfryer','grill','blender','pressure','microwave']
+import re as _re
+EQRX={'oven':r'\boven\b|\bbake','airfryer':r'air ?fr[iy]er','grill':r'\bgrill|\bbbq\b|\bcoals?\b|barbecue|skewers? over','blender':r'\bblend|\bblender|chopper','pressure':r'pressure cooker','microwave':r'microwave'}
 out=[];errs=[]
 for fn in sorted(glob.glob('r*.txt')):
     for blk in open(fn).read().split('\n@ ')[0:]:
@@ -23,7 +26,7 @@ for fn in sorted(glob.glob('r*.txt')):
         lines=blk.split('\n')
         h=[x.strip() for x in lines[0].split('|')]
         try:
-            name,urdu,typ,mins,ease,serves,emoji=h[:7];tags=[t for t in (h[7] if len(h)>7 else '').split(',') if t]
+            name,urdu,typ,mins,ease,serves,emoji=h[:7];tags=[t.strip() for t in (h[7] if len(h)>7 else '').split(',') if t.strip()];img=h[8] if len(h)>8 else ''
             assert typ in TYPES,typ; assert ease in('Easy','Medium','Hard'),ease
             ings=[];N=[0,0,0,0]
             for tok in lines[1].split(','):
@@ -39,8 +42,12 @@ for fn in sorted(glob.glob('r*.txt')):
             light=' '.join(l[1:].strip() for l in lines[2:] if l.startswith('~'))
             s=int(serves);ns=[round(x/s) for x in N]
             tags=[t for t in tags if t!='gym']
+            txt=' '.join(steps).lower()
+            for e,rx in EQRX.items():
+                if e not in tags and _re.search(rx,txt): tags.append(e)
+            tags=[t for t in tags if t!='noeq']
             if (ns[1]>=25 or (ns[1]>=20 and ns[1]*4>=0.25*max(ns[0],1))) and ns[3]*9<=0.5*max(ns[0],1): tags.append('gym')
-            out.append(dict(n=name,u=urdu,t=typ,m=int(mins),e=ease,s=s,em=emoji,tg=tags,i=ings,st=steps,l=light,nu=ns))
+            out.append(dict(n=name,u=urdu,t=typ,m=int(mins),e=ease,s=s,em=emoji,tg=tags,i=ings,st=steps,l=light,nu=ns,img=img))
         except Exception as ex: errs.append(f'{fn}: {lines[0][:40]} -> {ex}')
 names=[r['n'] for r in out]
 dups={x for x in names if names.count(x)>1}
