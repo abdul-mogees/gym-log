@@ -177,20 +177,20 @@ paneer 200g, onion 1, tomato 1, greenchilli 1, turmeric 0.25tsp, redchilli 0.5ts
 > Fry onion until soft, then add tomato, chilli and spices.
 > Crumble in the paneer and cook 3 to 4 minutes. Finish with coriander.
 
-@ Mango Lassi | آم کی لسی | breakfast | 5 | Easy | 2 | 🥭 | veg
+@ Mango Lassi | آم کی لسی | drink | 5 | Easy | 2 | 🥭 | veg
 mango 1, yogurt 1.5cup, milk 0.5cup, sugar 1tbsp
 > Blend mango flesh, dahi, milk and sugar with ice until smooth.
 
-@ Banana Protein Shake | بنانا شیک | breakfast | 5 | Easy | 1 | 🍌 | gym,veg
+@ Banana Protein Shake | بنانا شیک | drink | 5 | Easy | 1 | 🍌 | gym,veg
 banana 1, milk 1.5cup, whey 1, peanutbutter 1tbsp, oats 0.25cup, dates 2
 > Blend everything with a few ice cubes until smooth.
 
-@ Dates and Almond Milkshake | کھجور شیک | breakfast | 5 | Easy | 1 | 🌴 | veg
+@ Dates and Almond Milkshake | کھجور شیک | drink | 5 | Easy | 1 | 🌴 | veg
 dates 5, milk 1.5cup, almonds 10
 > Soak dates and almonds in warm milk for 10 minutes.
 > Blend until smooth and serve cold.
 
-@ Doodh Patti Chai | دودھ پتی | breakfast | 10 | Easy | 2 | 🍵 | veg
+@ Doodh Patti Chai | دودھ پتی | drink | 10 | Easy | 2 | 🍵 | veg
 milk 1.5cup, water 0.5cup, tea 2tsp, sugar 2tsp, cardamom 2
 > Boil water with tea leaves and crushed cardamom for 2 minutes.
 > Add milk and sugar and simmer 4 to 5 minutes until rich and brown.

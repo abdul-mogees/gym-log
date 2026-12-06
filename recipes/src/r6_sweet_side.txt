@@ -168,29 +168,29 @@ atta 2cup, water 0.75cup, ghee 3tbsp, salt 0.25tsp
 rice 1.5cup, salt 1tsp, water 8cup
 > Soak rice 20 minutes. Boil in plenty of salted water until done, then drain.
 
-@ Doodh Patti Chai (Pot) | چائے | side | 10 | Easy | 4 | 🍵 | veg
+@ Doodh Patti Chai (Pot) | چائے | drink | 10 | Easy | 4 | 🍵 | veg
 milk 2.5cup, water 1.5cup, tea 4tsp, sugar 4tsp, cardamom 3
 > Boil water with tea and crushed cardamom, then add milk and sugar and simmer 5 minutes.
 
-@ Kashmiri Chai | کشمیری چائے | side | 45 | Medium | 4 | 🍵 | veg
+@ Kashmiri Chai | کشمیری چائے | drink | 45 | Medium | 4 | 🍵 | veg
 milk 3cup, tea 2tbsp, bakingpowder 0.25tsp, cardamom 4, sugar 4tsp, salt 0.25tsp, pistachio 10, almonds 8, water 3cup
 > Boil green tea leaves in water with a pinch of soda for 20 minutes, beating with a ladle.
 > Strain, add milk, sugar, salt and cardamom and simmer until pink.
 > Top with chopped nuts.
 
-@ Namkeen Lassi | نمکین لسی | side | 5 | Easy | 2 | 🥛 | veg
+@ Namkeen Lassi | نمکین لسی | drink | 5 | Easy | 2 | 🥛 | veg
 yogurt 1.5cup, water 1cup, salt 0.5tsp, cumin 0.5tsp, mint 1tbsp
 > Blend dahi, water, salt and zeera with ice. Top with mint.
 
-@ Rooh Afza Milk | روح افزا دودھ | side | 5 | Easy | 2 | 🍹 | veg
+@ Rooh Afza Milk | روح افزا دودھ | drink | 5 | Easy | 2 | 🍹 | veg
 milk 2cup, roohafza 3tbsp
 > Stir Rooh Afza into cold milk with ice.
 
-@ Lemon Mint Soda (Shikanjvi) | شکنجبین | side | 5 | Easy | 4 | 🍋 | veg
+@ Lemon Mint Soda (Shikanjvi) | شکنجبین | drink | 5 | Easy | 4 | 🍋 | veg
 lemon 3, mint 0.25cup, sugar 3tbsp, salt 0.5tsp, water 4cup
 > Muddle mint with sugar, add lemon juice, salt and chilled water or soda.
 
-@ Mango Milkshake | آم کا شیک | side | 5 | Easy | 2 | 🥭 | veg
+@ Mango Milkshake | آم کا شیک | drink | 5 | Easy | 2 | 🥭 | veg
 mango 2, milk 2cup, sugar 1tbsp
 > Blend mango, milk, sugar and ice until smooth.
 

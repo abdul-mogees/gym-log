@@ -1,0 +1,291 @@
+@ Anda Paratha (Egg-stuffed) | انڈا پراٹھا | breakfast | 25 | Medium | 2 | 🫓 | veg | =Paratha
+atta 1cup, egg 2pc, onion 0.5pc, greenchilli 1pc, coriander 1tbsp, salt 0.5tsp, ghee 2tbsp, water 0.33cup
+> Knead the atta with water and a pinch of salt into a soft dough and rest 15 minutes.
+> Beat the eggs with finely chopped onion, chilli, coriander and salt.
+> Roll a ball of dough into a thick round and cook on a hot tawa 30 seconds per side so it puffs slightly.
+> Slit one edge to make a pocket, pour in half the egg mix and press closed.
+> Cook with ghee on medium, 2 minutes per side, pressing gently until the egg is set and the paratha is golden.
+
+@ Lachha Paratha | لچھا پراٹھا | breakfast | 30 | Medium | 4 | 🫓 | veg | =Paratha
+atta 2cup, ghee 4tbsp, salt 0.5tsp, water 0.75cup
+> Make a soft dough and rest 20 minutes.
+> Roll a ball very thin, brush with ghee and sprinkle dry atta.
+> Pleat it like a paper fan, then roll the pleated strip into a spiral.
+> Rest 5 minutes, then roll gently into a 6 inch round.
+> Cook on a hot tawa with ghee, pressing and turning, until crisp and golden. Crush slightly with your hands to open the layers.
+
+@ Gobhi Paratha | گوبھی پراٹھا | breakfast | 35 | Medium | 4 | 🫓 | veg | Paratha
+atta 2cup, cauliflower 2cup, greenchilli 2pc, coriander 2tbsp, ajwain 0.5tsp, redchilli 0.5tsp, salt 1tsp, ghee 3tbsp, water 0.66cup
+> Grate the cauliflower finely and squeeze out any water.
+> Mix with chillies, coriander, ajwain, chilli and salt. Add salt only just before stuffing so it does not get wet.
+> Roll a dough ball, add filling, seal and roll out gently.
+> Cook on a hot tawa with ghee until golden on both sides.
+
+@ Mooli Paratha | مولی پراٹھا | breakfast | 35 | Medium | 4 | 🫓 | veg | Paratha
+atta 2cup, turnip 2pc, greenchilli 2pc, coriander 2tbsp, ajwain 0.5tsp, salt 1tsp, ghee 3tbsp, water 0.5cup
+> Grate the mooli and squeeze very hard to remove all water. Use the water to knead the dough.
+> Mix the mooli with chillies, coriander and ajwain.
+> Stuff, roll and cook with ghee as for aloo paratha.
+
+@ Paneer Paratha | پنیر پراٹھا | breakfast | 30 | Medium | 3 | 🫓 | veg,gym | Paratha
+atta 1.5cup, paneer 200g, greenchilli 2pc, coriander 2tbsp, cumin 0.5tsp, salt 0.75tsp, ghee 2tbsp, water 0.5cup
+> Crumble the paneer and mix with chopped chillies, coriander, roasted zeera and salt.
+> Stuff into dough balls, seal and roll gently.
+> Cook on a hot tawa with a little ghee until golden spots appear.
+
+@ Daal Paratha (Leftover Daal) | دال پراٹھا | breakfast | 25 | Easy | 3 | 🫓 | veg | Paratha
+atta 1.5cup, daalmasoor 0.5cup, cumin 0.5tsp, redchilli 0.5tsp, salt 0.5tsp, ghee 2tbsp
+> Knead the atta with leftover thick daal instead of water. Add water only if needed.
+> Rest 10 minutes.
+> Roll and cook like plain paratha. Soft, protein-rich and uses up leftovers.
+
+@ Halwa Puri Halwa (Suji, Shop Style) | حلوہ پوری کا حلوہ | breakfast | 30 | Easy | 6 | 🍮 | veg | =Halva
+suji 1cup, sugar 1cup, ghee 0.5cup, water 2.5cup, cardamom 4pc, almonds 10pc, coconut 2tbsp
+> Make a syrup by boiling the sugar and water with crushed cardamom for 3 minutes.
+> In a heavy pan, roast the suji in ghee on medium-low, stirring constantly, for 10 to 12 minutes until golden and fragrant.
+> Carefully pour the hot syrup in. It will splutter.
+> Stir hard until it thickens and leaves the sides, about 3 minutes.
+> Add sliced almonds and coconut. Serve with puri and chanay.
+
+@ Chanay (for Halwa Puri) | حلوہ پوری کے چنے | breakfast | 40 | Easy | 6 | 🫘 | veg | =Chana masala
+chickpeas 3cup, onion 1pc, tomato 2pc, ggpaste 1tbsp, redchilli 1.5tsp, turmeric 0.5tsp, corianderpowder 1tbsp, cumin 1tsp, anardana 1tsp, oil 0.25cup, salt 1.5tsp
+> Use boiled chickpeas with their water.
+> Fry the onion soft, add ginger-garlic, tomatoes and spices and bhuno until the oil separates.
+> Add chickpeas and 1.5 cups of their water and simmer 15 minutes.
+> Mash some chickpeas against the pot to thicken.
+> Finish with anardana and roasted zeera.
+
+@ Aloo ki Bhujia (for Puri) | آلو کی بھجیا | breakfast | 25 | Easy | 4 | 🥔 | veg | Puri bhaji
+potato 4pc, onion 1pc, tomato 1pc, cumin 1tsp, mustardseed 0.5tsp, curryleaves 6pc, redchilli 1tsp, turmeric 0.5tsp, oil 3tbsp, salt 1tsp
+> Boil and roughly break the potatoes.
+> Crackle zeera, rai and curry leaves in oil. Add onion and cook soft.
+> Add tomato and spices and cook 3 minutes.
+> Add potatoes and half a cup water and cook 5 minutes until saucy.
+
+@ Bun Anda (Street Egg Bun) | بن انڈا | breakfast | 15 | Easy | 2 | 🍔 | veg | =Egg sandwich
+bun 2pc, egg 2pc, onion 0.5pc, tomato 0.5pc, ketchup 2tbsp, chillisauce 1tbsp, butter 1tbsp, salt 0.25tsp
+> Beat the eggs with chopped onion, tomato and salt.
+> Pour into a hot buttered pan in a shape that fits the bun and cook 1 minute per side.
+> Toast the buns in butter on the same pan.
+> Fill with the egg, ketchup and chilli sauce.
+
+@ Cheese Omelette with Toast | چیز آملیٹ | breakfast | 10 | Easy | 1 | 🍳 | veg,gym | =Omelette
+egg 3pc, cheese 2tbsp, butter 1tsp, bread 2pc, salt 0.25tsp, blackpepper 0.25tsp
+> Beat the eggs with salt and pepper until frothy.
+> Melt butter in a non-stick pan on medium and pour in the eggs.
+> Pull the edges to the centre as it sets, tilting the pan.
+> When almost set, add cheese on one half and fold.
+> Serve with toast.
+
+@ Egg White Omelette (Gym) | ایگ وائٹ آملیٹ | breakfast | 10 | Easy | 1 | 💪 | veg,gym | Omelette
+eggwhite 5pc, egg 1pc, spinach 0.5cup, tomato 0.5pc, onion 0.25pc, oil 1tsp, salt 0.25tsp, blackpepper 0.25tsp
+> Whisk the whites and the whole egg with salt and pepper.
+> Soften the vegetables in oil for 2 minutes.
+> Pour the eggs over and cook on low until set.
+> Fold and serve. About 30 g protein for under 200 kcal.
+
+@ Masala Scrambled Eggs on Toast | مسالہ انڈے ٹوسٹ | breakfast | 10 | Easy | 2 | 🍳 | veg | =Scrambled eggs
+egg 4pc, onion 0.5pc, tomato 1pc, greenchilli 1pc, butter 1tbsp, milk 2tbsp, salt 0.5tsp, bread 4pc
+> Soften the onion, tomato and chilli in butter for 3 minutes.
+> Whisk eggs with milk and salt and pour in.
+> Stir slowly on low heat until soft curds form. Take off the heat while still a little wet.
+> Pile onto toast.
+
+@ Overnight Oats with Mango | مینگو اوورنائٹ اوٹس | breakfast | 5 | Easy | 1 | 🥭 | veg | =Overnight oats
+oats 0.5cup, milk 0.5cup, yogurt 0.25cup, mango 0.5pc, honey 1tsp, tukhmalanga 1tsp
+> Mix oats, milk, dahi, honey and tukh malanga in a jar.
+> Top with chopped mango.
+> Close and refrigerate overnight. Eat cold in the morning.
+
+@ Savoury Oats Upma | نمکین اوٹس | breakfast | 15 | Easy | 2 | 🥣 | veg | Upma
+oats 1cup, onion 1pc, carrot 1pc, peas 0.25cup, mustardseed 0.5tsp, curryleaves 6pc, greenchilli 1pc, oil 1tbsp, water 1.5cup, salt 0.75tsp, lemon 0.5pc
+> Dry roast the oats for 3 minutes. Remove.
+> Crackle rai and curry leaves in oil, add onion, chilli and vegetables and cook 4 minutes.
+> Add water and salt, boil, then stir in oats and cook 3 minutes until thick. Add lemon.
+
+@ Chicken Sausage-style Breakfast Patties | چکن بریک فاسٹ پیٹیز | breakfast | 25 | Easy | 4 | 🍳 | gym | Kofta
+chickenmince 400g, garlic 2pc, blackpepper 1tsp, herbs 1tsp, chilliflakes 0.5tsp, salt 1tsp, oil 1tbsp
+> Mix the mince with garlic, pepper, herbs, chilli and salt.
+> Shape 8 small flat patties.
+> Pan fry 3 minutes per side in a little oil until cooked. Freeze extras raw for quick breakfasts.
+
+@ Pancakes | پین کیکس | breakfast | 20 | Easy | 3 | 🥞 | veg | French toast
+maida 1cup, milk 0.75cup, egg 1pc, sugar 2tbsp, bakingpowder 2tsp, butter 2tbsp, honey 3tbsp, salt 0.125tsp
+> Whisk the flour, sugar, baking powder and salt.
+> Whisk in the milk, egg and 1 tbsp melted butter until just combined. A few lumps are fine.
+> Rest 5 minutes.
+> Pour quarter cups onto a buttered non-stick pan on medium. Flip when bubbles cover the top.
+> Serve with honey and banana.
+
+@ Banana Oat Pancakes (No Flour) | بنانا اوٹس پین کیک | breakfast | 15 | Easy | 2 | 🥞 | veg,gym | French toast
+banana 1pc, oats 0.5cup, egg 2pc, whey 0.5pc, bakingpowder 0.5tsp, oil 1tsp
+> Blend everything into a smooth batter.
+> Cook small pancakes on a lightly oiled non-stick pan on medium-low, 2 minutes per side.
+> Top with dahi and honey.
+
+@ Sabudana Khichdi | ساگودانہ کھچڑی | breakfast | 25 | Easy | 2 | 🥣 | veg | Khichdi
+sabudana 1cup, potato 1pc, peanuts 0.25cup, cumin 1tsp, greenchilli 2pc, curryleaves 6pc, ghee 2tbsp, lemon 0.5pc, salt 0.75tsp
+> Soak the sabudana for 4 hours or overnight in just enough water to cover. It should be soft and separate.
+> Roast and coarsely crush the peanuts.
+> Fry zeera, chillies and curry leaves in ghee, add diced potato and cook 6 minutes.
+> Add sabudana, peanuts and salt and toss on low for 5 minutes until the pearls turn clear.
+> Squeeze lemon on top.
+
+@ Chicken Corn Sandwich | چکن کارن سینڈوچ | breakfast | 15 | Easy | 2 | 🥪 | | =Chicken sandwich
+chickenbl 200g, corn 0.33cup, mayo 2tbsp, blackpepper 0.5tsp, bread 4pc, butter 1tbsp, salt 0.25tsp
+> Boil and shred the chicken.
+> Mix with corn, mayo, pepper and salt.
+> Spread between bread and grill in a buttered pan or sandwich maker for 3 minutes.
+
+@ Grilled Cheese Sandwich | گرلڈ چیز سینڈوچ | snack | 10 | Easy | 1 | 🧀 | veg | =Cheese on toast
+bread 2pc, cheese 0.33cup, butter 1tbsp
+> Butter the outside of both slices.
+> Put cheese between the unbuttered sides.
+> Cook in a pan on medium-low for 3 minutes per side, pressing, until golden and the cheese melts.
+
+@ Aloo Cheese Sandwich (Bombay Style) | آلو چیز سینڈوچ | snack | 20 | Easy | 2 | 🥪 | veg | =Club sandwich
+bread 4pc, potato 2pc, onion 0.5pc, tomato 1pc, cucumber 0.5pc, cheese 0.25cup, butter 1tbsp, chaatmasala 1tsp, coriander 2tbsp, greenchilli 1pc, salt 0.5tsp
+> Boil and mash potatoes with chilli, coriander and salt.
+> Spread green chutney on bread, then potato, sliced vegetables, chaat masala and cheese.
+> Grill in a buttered pan or toaster until crisp.
+
+@ Chicken Mayo Roll | چکن مایو رول | snack | 20 | Easy | 4 | 🌯 | | =Kati roll
+chickenbl 300g, mayo 3tbsp, chillisauce 1tbsp, cabbage 1cup, carrot 1pc, tortilla 4pc, blackpepper 0.5tsp, salt 0.5tsp
+> Boil and shred the chicken, season with pepper and salt.
+> Mix with mayo and chilli sauce.
+> Fill warm tortillas or parathas with chicken and shredded cabbage and carrot. Roll tightly in butter paper.
+
+@ Beef Seekh Kebab Paratha Roll | سیخ کباب رول | snack | 20 | Easy | 4 | 🌯 | | =Kati roll
+mince 400g, onion 1pc, garammasala 1tsp, chilliflakes 1tsp, coriander 2tbsp, salt 1tsp, oil 1tbsp, tortilla 4pc, yogurt 0.25cup, mint 10pc
+> Make seekh kebab mix and cook long kebabs in a pan for 8 minutes.
+> Warm the parathas.
+> Add a kebab, onion rings and mint raita and roll.
+
+@ Dahi Phulki | دہی پھلکی | snack | 40 | Easy | 6 | 🥣 | veg | =Dahi vada
+besan 1cup, bakingpowder 0.25tsp, yogurt 2cup, sugar 1tbsp, chaatmasala 1tsp, cumin 1tsp, fryoil 1cup, salt 1tsp, tamarind 2tbsp
+> Make a thick besan batter with baking soda and salt and whisk 3 minutes until airy.
+> Drop small spoons into medium-hot oil and fry until golden.
+> Soak the phulkiyan in warm water 10 minutes, then gently squeeze.
+> Whisk the dahi with sugar and salt and pour over.
+> Top with imli chutney, chaat masala and roasted zeera. Iftar favourite.
+
+@ Aloo Chana Chaat | آلو چنا چاٹ | snack | 15 | Easy | 4 | 🥗 | veg | =Chaat
+chickpeas 2cup, potato 2pc, onion 1pc, tomato 1pc, tamarind 3tbsp, chaatmasala 1.5tsp, coriander 2tbsp, greenchilli 2pc, lemon 1pc, salt 0.5tsp
+> Boil and cube the potatoes.
+> Mix with chickpeas, chopped onion, tomato, chillies and coriander.
+> Add imli chutney, chaat masala, lemon and salt and toss.
+
+@ Fruit Chaat (Ramzan Style) | فروٹ چاٹ رمضان | snack | 15 | Easy | 6 | 🍎 | veg | =Fruit chaat
+apple 2pc, banana 2pc, guava 2pc, orange 2pc, pomegranate 0.5pc, chaatmasala 1tsp, sugar 2tbsp, lemon 1pc
+> Chop all the fruit into bite-sized pieces. Add bananas last so they do not brown.
+> Sprinkle sugar, chaat masala and lemon juice.
+> Toss and chill 15 minutes before iftar.
+
+@ Chicken Pakora (Boneless) | چکن پکوڑا | snack | 30 | Easy | 4 | 🍗 | | =Pakora
+chickenbl 400g, besan 0.5cup, cornflour 2tbsp, ggpaste 1tsp, redchilli 1tsp, ajwain 0.5tsp, lemon 1pc, fryoil 1cup, salt 1tsp, chaatmasala 1tsp
+> Cut chicken into thin strips and marinate with lemon, ginger-garlic, chilli and salt for 15 minutes.
+> Add besan, cornflour, ajwain and a little water to coat thickly.
+> Deep fry in medium-hot oil 4 to 5 minutes until crisp. Sprinkle chaat masala.
+
+@ Palak Pakoray | پالک پکوڑے | snack | 25 | Easy | 4 | 🥬 | veg | =Pakora
+spinach 20pc, besan 1cup, riceflour 2tbsp, ajwain 0.5tsp, redchilli 1tsp, bakingpowder 0.25tsp, salt 1tsp, fryoil 1cup, water 0.5cup
+> Use whole spinach leaves, washed and dried.
+> Make a smooth batter with besan, rice flour, spices and water.
+> Dip each leaf and fry until crisp.
+
+@ Aloo Pakoray (Slices) | آلو پکوڑے | snack | 25 | Easy | 4 | 🥔 | veg | Pakora
+potato 3pc, besan 1cup, redchilli 1tsp, ajwain 0.5tsp, salt 1tsp, fryoil 1cup, water 0.5cup, chaatmasala 1tsp
+> Slice the potatoes very thin and keep in water.
+> Make a medium-thick batter.
+> Dry the slices, dip and fry on medium until golden and cooked inside.
+
+@ Chicken Cheese Balls | چکن چیز بالز | snack | 40 | Medium | 6 | 🧀 | | Chicken nugget
+chickenbl 300g, potato 2pc, cheese 0.5cup, blackpepper 1tsp, chilliflakes 0.5tsp, egg 1pc, breadcrumbs 1cup, fryoil 1cup, salt 1tsp
+> Boil and shred the chicken and mash the potatoes.
+> Mix with pepper, chilli and salt.
+> Wrap a cube of cheese in each ball.
+> Dip in egg and crumbs and fry or air fry until golden.
+
+@ Macaroni Chaat | میکرونی چاٹ | snack | 20 | Easy | 4 | 🍝 | veg | Pasta salad
+pasta 150g, chickpeas 1cup, onion 1pc, tomato 1pc, capsicum 0.5pc, tamarind 2tbsp, ketchup 2tbsp, chaatmasala 1tsp, lemon 1pc, salt 0.5tsp
+> Boil the macaroni, rinse with cold water.
+> Toss with chickpeas, chopped vegetables, chutney, ketchup and chaat masala.
+
+@ Masala Corn Cup | مسالہ کارن کپ | snack | 10 | Easy | 2 | 🌽 | veg | =Maize
+corn 2cup, butter 1tbsp, chaatmasala 1tsp, redchilli 0.5tsp, lemon 1pc, salt 0.5tsp
+> Boil the corn for 5 minutes and drain.
+> Toss with butter, chilli, chaat masala, lemon and salt. Serve in cups like the mall stalls.
+
+@ Egg Pakora | انڈا پکوڑا | snack | 25 | Easy | 4 | 🥚 | veg | Pakora
+egg 4pc, besan 0.5cup, redchilli 1tsp, ajwain 0.5tsp, chaatmasala 1tsp, salt 0.5tsp, fryoil 1cup
+> Boil the eggs and cut in half.
+> Dip in thick spiced besan batter and fry until golden.
+> Sprinkle chaat masala.
+
+@ Chana Dal Namkeen (Crispy) | دال نمکو | snack | 30 | Easy | 6 | 🥜 | veg | Bhelpuri
+daalchana 1cup, peanuts 0.25cup, chaatmasala 1tsp, redchilli 1tsp, fryoil 1cup, salt 1tsp, bakingpowder 0.25tsp
+> Soak the chana daal for 4 hours with a pinch of baking soda.
+> Drain and dry very well on a towel.
+> Fry in small batches on medium until crunchy, then fry the peanuts.
+> Toss with chilli, chaat masala and salt. Keep in a jar.
+
+@ Nimko Mix (Homemade) | نمکو مکس | snack | 30 | Easy | 8 | 🥜 | veg | Bhelpuri
+cornflakes 2cup, peanuts 0.5cup, almonds 0.25cup, raisins 0.25cup, curryleaves 10pc, redchilli 1tsp, chaatmasala 1tsp, sugar 1tsp, oil 2tbsp, salt 1tsp
+> Roast the peanuts and almonds in oil for 4 minutes.
+> Add curry leaves and fry 30 seconds.
+> Add cornflakes and raisins and toss on low heat 3 minutes.
+> Sprinkle chilli, chaat masala, sugar and salt. Cool and store.
+
+@ Peanut Chikki | مونگ پھلی کی چکی | sweet | 20 | Easy | 10 | 🥜 | veg | Laddu
+peanuts 1cup, gur 0.75cup, ghee 1tsp
+> Roast the peanuts, rub off skins and crush roughly.
+> Melt the gur with ghee on low until it turns a little darker and a drop in water becomes hard, about 5 minutes.
+> Stir in the peanuts and pour onto a greased surface.
+> Roll flat quickly and cut while warm.
+
+@ Til ke Laddu | تل کے لڈو | sweet | 20 | Easy | 12 | ⚪ | veg | =Laddu
+sesame 1cup, gur 0.66cup, peanuts 0.25cup, cardamom 3pc, ghee 1tsp
+> Dry roast the sesame seeds until golden and crackling.
+> Melt the gur with ghee until bubbly.
+> Mix in sesame, crushed peanuts and cardamom.
+> Shape into laddus with greased hands while warm. Winter energy snack.
+
+@ Chicken Shashlik Sticks | شاشلک اسٹکس | snack | 30 | Easy | 4 | 🍢 | | =Shashlik
+chickenbl 400g, capsicum 1pc, onion 1pc, tomato 1pc, soy 1tbsp, chillisauce 2tbsp, ketchup 2tbsp, blackpepper 1tsp, oil 1tbsp, salt 0.5tsp
+> Cube the chicken and marinate in soy, chilli sauce and pepper for 20 minutes.
+> Thread onto sticks with capsicum, onion and tomato.
+> Cook in a hot pan or grill, basting with ketchup and chilli sauce.
+
+@ Vegetable Spring Rolls | ویجیٹیبل اسپرنگ رولز | snack | 40 | Medium | 6 | 🌯 | veg | =Spring roll
+cabbage 2cup, carrot 2pc, capsicum 1pc, springonion 2pc, soy 1tbsp, blackpepper 0.5tsp, rollsheets 12pc, fryoil 1cup, salt 0.5tsp
+> Stir-fry the shredded vegetables on high for 2 minutes with soy, pepper and salt. Cool.
+> Roll in spring roll sheets and seal with flour paste.
+> Fry in medium-hot oil until golden.
+
+@ Chicken Samosa (Patti) | چکن سموسہ پٹی | snack | 45 | Medium | 6 | 🥟 | freezer | =Samosa
+chickenmince 400g, onion 2pc, ggpaste 1tsp, garammasala 1tsp, greenchilli 3pc, coriander 3tbsp, rollsheets 24pc, fryoil 1cup, salt 1tsp
+> Cook the mince with ginger-garlic and spices until dry. Cool and mix in chopped raw onion, chillies and coriander.
+> Fold the patti into triangles around the filling and seal with flour paste.
+> Freeze on a tray if making ahead.
+> Fry in medium oil until golden.
+
+@ Bread Rolls (Aloo Stuffed) | بریڈ رولز | snack | 30 | Easy | 6 | 🍞 | veg | Bread pakora
+bread 8pc, potato 3pc, peas 0.25cup, redchilli 1tsp, garammasala 0.5tsp, coriander 2tbsp, fryoil 1cup, salt 1tsp
+> Make a spicy potato filling.
+> Trim the bread edges, dip each slice quickly in water and squeeze out.
+> Put filling in the middle and wrap the bread around into a sealed roll.
+> Fry until golden or air fry at 200°C for 10 minutes.
+
+@ Kachori (Daal) | کچوری | snack | 60 | Hard | 8 | 🥟 | veg | Puri (food)
+maida 2cup, daalmoong 0.5cup, saunf 1tsp, cumin 1tsp, redchilli 1tsp, garammasala 0.5tsp, oil 0.25cup, fryoil 1.5cup, salt 1tsp, water 0.5cup
+> Make a firm dough with maida, oil, salt and water and rest 20 minutes.
+> Soak the moong daal 2 hours, grind coarsely and cook in a pan with the spices until dry.
+> Stuff small dough balls with filling, seal and flatten gently.
+> Fry on low heat for 10 to 12 minutes until they puff and turn crisp all over.
+
+@ Mathri | مٹھری | snack | 45 | Easy | 15 | 🍪 | veg | Laddu
+maida 2cup, ghee 0.33cup, ajwain 1tsp, blackpepper 1tsp, salt 1tsp, water 0.5cup, fryoil 1.5cup
+> Rub ghee into the flour, ajwain, crushed pepper and salt until it holds when pressed.
+> Add water to make a stiff dough.
+> Roll small discs, prick with a fork.
+> Fry on low heat for 10 minutes until crisp and light golden. Great with chai.

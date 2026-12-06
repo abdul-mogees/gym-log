@@ -1,0 +1,338 @@
+@ Chicken Chow Mein (Restaurant Style) | چکن چاؤمین | main | 30 | Easy | 4 | 🍜 | chinese | =Chow mein
+noodles 300g, chickenbl 300g, cabbage 2cup, carrot 1pc, capsicum 1pc, springonion 3pc, soy 3tbsp, chillisauce 1tbsp, vinegar 1tbsp, blackpepper 1tsp, garlic 3pc, cornflour 1tsp, oil 3tbsp, salt 0.5tsp
+> Boil the noodles 1 minute less than the packet says. Rinse with cold water and toss with 1 tsp oil so they do not stick.
+> Slice the chicken into thin strips and coat with 1 tbsp soy and cornflour.
+> Heat the wok until smoking. Stir-fry the chicken in 2 tbsp oil for 4 minutes until cooked. Remove.
+> Add the rest of the oil and garlic, then the carrot, cabbage and capsicum. Toss on the highest heat for 2 minutes. They must stay crunchy.
+> Add the noodles, chicken, soy, chilli sauce, vinegar and pepper. Toss with two spoons for 2 minutes.
+> Finish with spring onion.
+
+@ Egg Fried Rice (Restaurant Style) | ایگ فرائیڈ رائس | main | 20 | Easy | 3 | 🍳 | chinese,veg | =Fried rice
+rice 3cup, egg 3pc, springonion 3pc, carrot 1pc, peas 0.33cup, soy 2tbsp, blackpepper 0.5tsp, garlic 2pc, oil 2tbsp, salt 0.5tsp
+> Use rice cooked the day before and kept in the fridge. Fresh rice turns mushy.
+> Scramble the eggs in a very hot wok with 1 tbsp oil. Remove.
+> Add the rest of the oil, garlic, carrot and peas and stir-fry 2 minutes.
+> Add the rice and press it against the wok to heat through, 3 minutes.
+> Add soy, pepper, salt, the egg and spring onion and toss well.
+
+@ Chicken Garlic Sauce | چکن گارلک ساس | main | 30 | Easy | 4 | 🧄 | chinese | Honey garlic
+chickenbl 500g, garlic 10pc, capsicum 1pc, onion 1pc, soy 2tbsp, vinegar 1tbsp, chillisauce 1tbsp, sugar 1tsp, cornflour 2tbsp, egg 1pc, oil 3tbsp, water 1cup, salt 0.5tsp
+> Cube the chicken and coat with egg, 1 tbsp cornflour and salt.
+> Fry in oil until golden and remove.
+> Fry plenty of chopped garlic until light golden. Add onion and capsicum cubes for 1 minute.
+> Add water, soy, vinegar, chilli sauce and sugar and boil.
+> Thicken with cornflour slurry until glossy, add the chicken and toss. Serve with egg fried rice.
+
+@ Chicken Black Pepper (Chinese) | بلیک پیپر چکن | main | 25 | Easy | 4 | 🌶️ | chinese | Kung Pao chicken
+chickenbl 500g, onion 1pc, capsicum 1pc, blackpepper 2tsp, soy 2tbsp, garlic 3pc, cornflour 2tbsp, oil 3tbsp, water 0.5cup, sugar 1tsp
+> Coat chicken strips with 1 tbsp cornflour and 1 tbsp soy.
+> Stir-fry in hot oil until done.
+> Add garlic, onion and capsicum and toss 1 minute.
+> Add crushed pepper, the rest of the soy, sugar and water. Thicken with cornflour and toss.
+
+@ Sweet and Sour Chicken | سویٹ اینڈ ساور چکن | main | 35 | Medium | 4 | 🍍 | chinese | =Kung Pao chicken
+chickenbl 500g, pineapple 4pc, capsicum 1pc, onion 1pc, ketchup 4tbsp, vinegar 2tbsp, sugar 2tbsp, soy 1tbsp, cornflour 0.33cup, egg 1pc, fryoil 1cup, water 0.5cup, salt 0.5tsp
+> Coat chicken cubes in egg and cornflour and deep fry until crisp. Drain.
+> Stir-fry onion, capsicum and pineapple cubes for 2 minutes.
+> Add ketchup, vinegar, sugar, soy and water and boil.
+> Thicken with cornflour, toss in the chicken and serve at once so it stays crisp.
+
+@ Chicken Manchurian Gravy (Lighter) | چکن منچورین لائٹ | main | 30 | Easy | 4 | 🥡 | chinese,gym | =Chicken Manchurian
+chickenbreast 500g, capsicum 1pc, onion 1pc, ketchup 3tbsp, chillisauce 1tbsp, soy 1tbsp, vinegar 1tbsp, garlic 3pc, cornflour 1tbsp, oil 1tbsp, water 1cup
+> Cube the chicken and sear in 1 tbsp oil in a non-stick wok until cooked.
+> Add garlic, onion and capsicum.
+> Add the sauces and water and boil. Thicken with cornflour. Less oil than the fried version, same taste.
+
+@ Dragon Chicken | ڈریگن چکن | main | 30 | Medium | 4 | 🐉 | chinese | Chilli chicken
+chickenbl 500g, capsicum 1pc, onion 1pc, redchilliwhole 6pc, cashews 0.25cup, chillisauce 2tbsp, soy 1tbsp, ketchup 2tbsp, honey 1tbsp, cornflour 0.33cup, egg 1pc, fryoil 1cup
+> Cut chicken into strips, coat in egg and cornflour and fry crisp.
+> Fry cashews and broken red chillies in 1 tbsp oil.
+> Add onion and capsicum strips, then sauces and honey.
+> Toss in the chicken until coated and sticky.
+
+@ Chicken Hakka Noodles | ہکا نوڈلز | main | 25 | Easy | 3 | 🍜 | chinese | Chow mein
+noodles 250g, chickenbl 250g, cabbage 1.5cup, carrot 1pc, capsicum 1pc, springonion 2pc, soy 2tbsp, vinegar 1tbsp, chillisauce 1tbsp, blackpepper 1tsp, garlic 3pc, oil 3tbsp
+> Boil and drain the noodles.
+> Stir-fry the chicken and garlic on very high heat.
+> Add thinly sliced vegetables and toss 1 minute.
+> Add noodles, sauces and pepper and toss 2 minutes.
+
+@ Chicken Chilli Gravy | چکن چلی گریوی | main | 30 | Easy | 4 | 🌶️ | chinese | =Chilli chicken
+chickenbl 500g, capsicum 2pc, onion 1pc, greenchilli 4pc, soy 2tbsp, chillisauce 2tbsp, vinegar 1tbsp, garlic 3pc, cornflour 2tbsp, egg 1pc, oil 3tbsp, water 1cup
+> Coat chicken in egg, cornflour and soy and shallow fry.
+> Stir-fry garlic, green chillies, onion and capsicum on high.
+> Add sauces and water, thicken and add chicken. Serve with fried rice.
+
+@ Vegetable Chow Mein | ویجیٹیبل چاؤمین | main | 20 | Easy | 3 | 🥬 | chinese,veg | Chow mein
+noodles 250g, cabbage 2cup, carrot 1pc, capsicum 1pc, springonion 3pc, soy 2tbsp, vinegar 1tbsp, chillisauce 1tbsp, garlic 3pc, oil 2tbsp, salt 0.5tsp
+> Boil the noodles and drain.
+> Stir-fry garlic and vegetables on high heat 2 minutes.
+> Add noodles and sauces and toss.
+
+@ Chicken Corn Soup (Street Style) | چکن کارن سوپ اسٹریٹ اسٹائل | main | 40 | Easy | 6 | 🍲 | chinese | =Chicken and corn soup
+chicken 500g, corn 1.5cup, egg 2pc, cornflour 4tbsp, soy 1tbsp, vinegar 2tbsp, chillisauce 2tbsp, blackpepper 1tsp, water 8cup, salt 2tsp
+> Boil the chicken in water with salt for 25 minutes. Shred the meat and strain the stock.
+> Blend half the corn to a paste and add both corns to the stock. Boil 5 minutes.
+> Add the chicken, salt and pepper.
+> Thicken with cornflour mixed in cold water.
+> Pour in beaten eggs in a thin stream while stirring to make ribbons.
+> Serve with soy, vinegar with green chillies, and chilli sauce on the side.
+
+@ Chicken Alfredo (Lighter) | چکن الفریڈو لائٹ | main | 30 | Easy | 4 | 🍝 | italian,gym | Fettuccine Alfredo
+pasta 300g, chickenbreast 400g, milk 2cup, cornflour 1.5tbsp, cheese 0.5cup, garlic 3pc, blackpepper 1tsp, herbs 0.5tsp, oil 1tbsp, salt 1tsp
+> Boil the pasta in salted water.
+> Season and cook the chicken in 1 tbsp oil, slice.
+> Cook the garlic briefly, add the milk mixed with cornflour and stir until thick.
+> Stir in cheese, pepper and herbs, add pasta and chicken. Creamy without cream.
+
+@ Penne Arrabbiata | پینے آرابیاٹا | main | 25 | Easy | 3 | 🍝 | italian,veg | =Arrabbiata sauce
+pasta 300g, tomato 5pc, garlic 4pc, chilliflakes 1.5tsp, oliveoil 3tbsp, herbs 1tsp, salt 1tsp, cheese 0.25cup
+> Boil the penne.
+> Warm the olive oil with sliced garlic and chilli flakes until the garlic is golden.
+> Add blended tomatoes and salt and simmer 12 minutes.
+> Toss the pasta with sauce and a splash of pasta water. Top with cheese.
+
+@ Chicken Pesto-style Pasta (Coriander) | دھنیا پیسٹو پاستا | main | 25 | Easy | 3 | 🌿 | italian | Pasta
+pasta 300g, chickenbl 300g, coriander 1cup, mint 15pc, walnuts 0.25cup, garlic 2pc, cheese 0.25cup, oliveoil 0.25cup, lemon 0.5pc, salt 1tsp
+> Blend coriander, mint, walnuts, garlic, cheese, oil, lemon and salt into a pesto.
+> Cook the pasta and pan-fry the chicken.
+> Toss the hot pasta with pesto, a splash of pasta water and the chicken.
+
+@ Spaghetti and Meatballs | اسپیگیٹی میٹ بالز | main | 50 | Medium | 4 | 🍝 | italian | =Spaghetti bolognese
+pasta 300g, mince 400g, breadcrumbs 0.25cup, egg 1pc, garlic 3pc, tomato 5pc, tomatopaste 2tbsp, herbs 1tsp, cheese 0.25cup, oliveoil 2tbsp, salt 1.5tsp
+> Mix mince, breadcrumbs, egg, garlic, herbs and salt and roll 16 balls.
+> Brown them in olive oil and remove.
+> Make a sauce with blended tomatoes, paste and garlic and simmer 10 minutes.
+> Add the meatballs and simmer covered 15 minutes.
+> Serve over spaghetti with cheese.
+
+@ Creamy Mushroom Chicken | مشروم چکن | main | 30 | Easy | 4 | 🍄 | italian | Steak
+chickenbreast 3pc, mushroom 200g, garlic 3pc, cream 0.5cup, milk 0.5cup, herbs 1tsp, blackpepper 1tsp, butter 1tbsp, oil 1tbsp, salt 1tsp
+> Season and pan sear the chicken 5 to 6 minutes per side. Remove.
+> Cook sliced mushrooms in butter until golden, add garlic.
+> Add cream, milk, herbs and pepper and simmer 3 minutes.
+> Return the chicken and spoon sauce over.
+
+@ Chicken Lasagna | چکن لزانیہ | main | 90 | Hard | 8 | 🍝 | italian,oven | =Lasagna
+pasta 250g, chickenmince 600g, tomato 5pc, tomatopaste 3tbsp, onion 1pc, garlic 4pc, herbs 1tsp, butter 3tbsp, maida 3tbsp, milk 3cup, mozzarella 250g, salt 2tsp
+> Make a chicken mince sauce with onion, garlic, tomatoes, paste and herbs, simmered 20 minutes.
+> Make white sauce with butter, flour and milk.
+> Boil lasagna sheets if needed.
+> Layer red sauce, sheets, white sauce and cheese 3 times.
+> Bake at 190°C for 35 minutes until golden. Rest 15 minutes before cutting.
+
+@ Minestrone with Chicken | چکن مائنسٹرون | main | 40 | Easy | 5 | 🍲 | italian,gym | =Minestrone
+chickenbreast 300g, pasta 0.5cup, kidneybeans 1cup, carrot 2pc, zucchini 1pc, tomato 3pc, onion 1pc, garlic 3pc, herbs 1tsp, oliveoil 1tbsp, stock 5cup, salt 1.5tsp
+> Soften onion, garlic and diced carrots in oil.
+> Add tomatoes, stock, herbs and diced chicken and simmer 15 minutes.
+> Add zucchini, beans and small pasta and cook 10 minutes.
+
+@ Bruschetta | بروشیٹا | snack | 15 | Easy | 4 | 🍅 | italian,veg | Garlic bread
+bread 8pc, tomato 3pc, garlic 2pc, oliveoil 2tbsp, herbs 0.5tsp, salt 0.5tsp
+> Toast the bread slices.
+> Rub with a cut garlic clove.
+> Top with diced tomatoes mixed with olive oil, herbs and salt.
+
+@ Arabic Chicken Machboos | مچبوس | main | 75 | Medium | 6 | 🍚 | arabic,weekend | =Kabsa
+chicken 1kg, rice 3cup, onion 2pc, tomato 2pc, garlic 4pc, cinnamon 0.5tsp, cardamom 4pc, blackpepper 1tsp, turmeric 0.5tsp, lemon 1pc, raisins 0.25cup, almonds 0.25cup, oil 0.25cup, salt 3tsp
+> Brown the chicken pieces in oil and remove.
+> Fry the onions golden, add garlic, tomatoes and spices.
+> Return the chicken with 5 cups water and simmer 25 minutes. Remove the chicken.
+> Add soaked rice to the stock, cook until absorbed, then dum 15 minutes.
+> Grill or air fry the chicken 5 minutes to crisp. Serve on the rice with fried raisins and almonds.
+
+@ Arabic Rice with Vermicelli | عربی چاول | side | 30 | Easy | 5 | 🍚 | arabic,veg | Pilaf
+rice 2cup, vermicelli 0.33cup, butter 2tbsp, stock 3.5cup, salt 1tsp
+> Fry the vermicelli in butter until deep golden.
+> Add soaked rice and toss 1 minute.
+> Add stock and salt, cover and cook on low 18 minutes.
+
+@ Mutabbal (Baingan Dip) | متبل | side | 40 | Easy | 4 | 🍆 | arabic,veg | Baingan bharta
+eggplant 2pc, tahini 3tbsp, yogurt 3tbsp, garlic 1pc, lemon 1pc, oliveoil 1tbsp, salt 0.5tsp
+> Roast the baingan directly on the flame until charred and soft, about 15 minutes.
+> Peel and mash.
+> Mix with tahini, dahi, garlic, lemon and salt. Drizzle olive oil.
+
+@ Arabic Chicken Shawarma Rice | شوارما رائس | main | 45 | Easy | 4 | 🍚 | arabic,bowl | Shawarma
+chickenbl 600g, rice 1.5cup, yogurt 0.33cup, garlic 4pc, lemon 1pc, cumin 1tsp, cinnamon 0.25tsp, redchilli 1tsp, turmeric 0.5tsp, cucumber 1pc, tomato 1pc, mayo 2tbsp, oil 2tbsp, salt 1.5tsp
+> Marinate thin chicken strips in dahi, garlic, lemon and spices for 1 hour.
+> Cook in a hot pan until charred.
+> Cook yellow rice with a pinch of turmeric.
+> Serve chicken on rice with salad and garlic sauce.
+
+@ Turkish Chicken Kofte | ترکی کوفتے | main | 30 | Easy | 4 | 🧆 | turkish,gym | =Kofta
+chickenmince 500g, onion 1pc, garlic 2pc, coriander 3tbsp, cumin 1tsp, redchilli 1tsp, breadcrumbs 0.25cup, oil 1tbsp, salt 1tsp
+> Grate and squeeze the onion. Mix everything and knead 3 minutes.
+> Shape 12 small oval kofte.
+> Cook on a hot griddle 4 minutes per side. Serve with salad, bulgur or rice and dahi.
+
+@ Turkish Red Lentil Kofte (Mercimek Kofte) | مرجمک کوفتے | snack | 40 | Easy | 6 | 🟠 | turkish,veg | Bulgur
+daalmasoor 1cup, daliya 1cup, onion 1pc, tomatopaste 2tbsp, cumin 1tsp, redchilli 1tsp, springonion 3pc, lemon 1pc, oliveoil 2tbsp, salt 1.5tsp
+> Boil the masoor in 2.5 cups water for 15 minutes, add the fine daliya, cover off the heat for 20 minutes.
+> Cook onion and tomato paste in olive oil and mix in with spices.
+> Add spring onion and lemon and knead.
+> Shape into small fingers and serve in lettuce leaves.
+
+@ Turkish Pide (Qeema Boat Bread) | ترکی پیدے | main | 120 | Medium | 6 | 🥖 | turkish,oven | Pizza
+maida 2.5cup, yeast 1.5tsp, sugar 1tsp, water 1cup, oil 2tbsp, mince 300g, onion 1pc, tomato 2pc, capsicum 1pc, redchilli 1tsp, egg 1pc, cheese 0.5cup, salt 1.5tsp
+> Make a soft dough and rise 1 hour.
+> Cook the qeema with onion, tomato, capsicum, chilli and salt until dry.
+> Roll the dough into long ovals, add filling and fold the sides in to make boat shapes, pinching the ends.
+> Brush with egg and add cheese. Bake at 230°C for 12 to 15 minutes.
+
+@ Turkish Yogurt Chicken (Tavuk) | ترکی دہی چکن | main | 40 | Easy | 4 | 🍗 | turkish,gym | Shish taouk
+chickenleg 4pc, yogurt 0.5cup, tomatopaste 1tbsp, garlic 3pc, redchilli 1tsp, cumin 1tsp, lemon 1pc, oliveoil 1tbsp, salt 1tsp
+> Marinate the chicken in all the ingredients for 2 hours.
+> Bake at 220°C or pan-roast covered for 30 minutes, then uncover to brown.
+
+@ Persian Chicken Zereshk Polo-style | زرشک پلو | main | 70 | Medium | 6 | 🍚 | persian,weekend | =Tahdig
+chicken 1kg, rice 2.5cup, onion 2pc, turmeric 1tsp, saffron 0.25tsp, raisins 0.33cup, butter 2tbsp, sugar 1tsp, oil 0.25cup, salt 2.5tsp
+> Cook the chicken with fried onion, turmeric, salt and 1 cup water for 35 minutes.
+> Parboil the rice and steam it with butter and saffron water.
+> Fry raisins (or barberries if you find them) in butter with sugar for 1 minute.
+> Serve the saffron rice topped with the raisins, with the chicken on the side.
+
+@ Persian Kashk Badenjan-style | بادنجان دہی | main | 45 | Easy | 4 | 🍆 | persian,veg | Baingan bharta
+eggplant 3pc, onion 2pc, garlic 4pc, yogurt 0.5cup, walnuts 0.25cup, mint 1tsp, turmeric 0.5tsp, oil 3tbsp, salt 1tsp
+> Roast or fry the baingan until soft, then mash.
+> Fry onions golden with turmeric and garlic.
+> Mix in the baingan and cook 10 minutes. Stir in thick dahi.
+> Top with fried mint, crushed walnuts and more onion.
+
+@ Afghan Qabuli with Lamb (Pressure Cooker) | قابلی پلاؤ | main | 75 | Medium | 6 | 🍚 | afghan,pressure,weekend | =Kabuli palaw
+mutton 800g, rice 3cup, onion 2pc, carrot 3pc, raisins 0.33cup, cumin 1tsp, cardamom 4pc, garammasala 1tsp, sugar 1tbsp, oil 0.33cup, salt 3tsp
+> Brown the onions deeply in oil. This gives the rice its colour.
+> Add mutton and spices and pressure cook with 4 cups water for 20 minutes.
+> Strain the stock, add 3.5 cups of it to soaked rice and cook until absorbed. Add the meat on top and dum 20 minutes.
+> Fry carrot strips and raisins with sugar and pile on top.
+
+@ Afghan Bolani with Potato | بولانی | snack | 45 | Medium | 6 | 🫓 | afghan,veg | =Bolani
+maida 2cup, water 0.75cup, salt 1tsp, potato 4pc, springonion 4pc, coriander 3tbsp, chilliflakes 1tsp, oil 4tbsp
+> Make a soft dough and rest 30 minutes.
+> Mash boiled potatoes with spring onion, coriander, chilli and salt.
+> Roll the dough very thin, spread filling on one half and fold over. Seal edges.
+> Cook on a hot tawa with oil until crisp and spotted. Serve with dahi chutney.
+
+@ Afghan Aushak (Leek Dumplings) | آشک | main | 75 | Hard | 6 | 🥟 | afghan,veg | =Manti (food)
+maida 2cup, springonion 8pc, chilliflakes 1tsp, yogurt 1cup, garlic 2pc, mint 1tsp, daalmasoor 0.5cup, tomatopaste 1tbsp, oil 2tbsp, salt 1.5tsp
+> Make a stiff dough and rest 30 minutes.
+> Chop spring onions finely, salt and squeeze, then mix with chilli.
+> Roll thin, cut circles, fill and fold into half moons.
+> Boil in salted water 5 minutes.
+> Serve on garlic dahi, topped with a quick tomato daal sauce and dried mint.
+
+@ Sri Lankan Egg Curry | سری لنکن انڈا کری | main | 30 | Easy | 4 | 🥚 | srilankan,veg | =Egg curry
+egg 6pc, coconutmilk 1cup, onion 1pc, tomato 1pc, curryleaves 8pc, mustardseed 0.5tsp, redchilli 1tsp, turmeric 0.5tsp, cinnamon 0.25tsp, oil 2tbsp, salt 1tsp
+> Boil and peel the eggs, then fry them in oil with turmeric until blistered.
+> Crackle rai and curry leaves, add onion, tomato and spices.
+> Add coconut milk and simmer 8 minutes.
+> Add the eggs and cook 3 minutes.
+
+@ Sri Lankan Dhal Curry (Parippu) | پریپو دال | main | 30 | Easy | 4 | 🟡 | srilankan,veg | Dal
+daalmasoor 1cup, coconutmilk 1cup, onion 1pc, garlic 3pc, curryleaves 8pc, mustardseed 0.5tsp, turmeric 0.5tsp, greenchilli 2pc, oil 1tbsp, salt 1tsp
+> Boil the masoor with turmeric, onion and chilli in 2 cups water for 15 minutes.
+> Add coconut milk and salt and simmer 5 minutes.
+> Temper with rai, curry leaves and garlic in oil.
+
+@ Kerala Chicken Fry | کیرالہ چکن فرائی | main | 40 | Medium | 4 | 🍗 | southindian | Chicken 65
+chicken 800g, onion 2pc, curryleaves 15pc, ggpaste 1tbsp, blackpepper 2tsp, corianderpowder 1tbsp, garammasala 1tsp, coconut 0.25cup, oil 3tbsp, salt 1.5tsp
+> Cook the chicken with ginger-garlic, spices and salt covered for 15 minutes.
+> Fry onions and curry leaves until brown.
+> Add chicken and coconut and roast on medium until dry and dark, 10 minutes.
+
+@ Idli-style Suji Cakes (Rava Idli) | رووا اڈلی | breakfast | 30 | Easy | 4 | ⚪ | southindian,veg | Upma
+suji 1cup, yogurt 1cup, bakingpowder 0.5tsp, mustardseed 0.5tsp, curryleaves 6pc, carrot 0.5pc, oil 1tbsp, salt 0.75tsp
+> Roast the suji with rai and curry leaves in oil for 3 minutes. Cool.
+> Mix with dahi, grated carrot, salt and water to a thick batter. Rest 15 minutes.
+> Add baking soda, pour into greased small bowls and steam 12 minutes. Serve with coconut chutney.
+
+@ Coconut Chutney | ناریل چٹنی | side | 10 | Easy | 4 | 🥥 | southindian,veg | Chutney
+coconut 1cup, greenchilli 2pc, ginger 1tsp, yogurt 2tbsp, mustardseed 0.5tsp, curryleaves 6pc, oil 1tsp, salt 0.5tsp
+> Blend coconut, chillies, ginger, dahi and salt with a little water.
+> Pour over a tarka of rai and curry leaves.
+
+@ Sambar (Vegetable Daal) | سامبر | main | 45 | Easy | 5 | 🍲 | southindian,veg | Masala dosa
+daalmoong 0.5cup, daalmasoor 0.5cup, tamarind 2tbsp, carrot 1pc, eggplant 1pc, tomato 2pc, onion 1pc, curryleaves 8pc, mustardseed 0.5tsp, redchilli 1tsp, turmeric 0.5tsp, oil 2tbsp, salt 1.5tsp
+> Boil the daals with turmeric until soft.
+> Cook the chopped vegetables with tamarind water and chilli for 10 minutes.
+> Mix in the daal and simmer 10 minutes.
+> Temper with rai and curry leaves.
+
+@ Teriyaki-style Chicken Bowl | تیریاکی چکن باؤل | main | 30 | Easy | 3 | 🍱 | bowl,gym | Rice bowl
+chickenbreast 500g, rice 1cup, soy 3tbsp, honey 1.5tbsp, garlic 2pc, ginger 1tsp, cornflour 1tsp, broccoli 1cup, sesame 1tsp, oil 1tbsp
+> Cook the rice and steam the broccoli for 3 minutes.
+> Sear chicken strips in oil until done.
+> Add soy, honey, garlic, ginger and a cornflour slurry and toss until glossy.
+> Serve over rice with broccoli and sesame.
+
+@ Spiced Beef and Bean Bowl | بیف بین باؤل | main | 30 | Easy | 3 | 🍲 | bowl,gym | Rice bowl
+mince 400g, kidneybeans 1cup, rice 1cup, onion 1pc, tomato 2pc, capsicum 1pc, cumin 1tsp, redchilli 1tsp, lemon 1pc, yogurt 0.33cup, oil 1tbsp, salt 1tsp
+> Cook the rice.
+> Brown the mince with onion and spices, add tomatoes and beans and cook 10 minutes.
+> Serve over rice with chopped capsicum, dahi and lemon.
+
+@ Egg and Chana Breakfast Bowl | انڈا ناشتہ باؤل | breakfast | 15 | Easy | 1 | 🍳 | bowl,gym,veg | Scrambled eggs
+egg 3pc, chickpeas 0.5cup, spinach 1cup, tomato 1pc, bread 1pc, oil 1tsp, salt 0.25tsp, blackpepper 0.25tsp
+> Wilt the spinach in oil, add chickpeas and warm through.
+> Scramble or fry the eggs.
+> Bowl it all with sliced tomato and toast.
+
+@ Tuna Rice Bowl | ٹونا رائس باؤل | main | 15 | Easy | 2 | 🐟 | bowl,gym | Tuna salad
+tuna 2pc, rice 1cup, cucumber 1pc, corn 0.5cup, mayo 1tbsp, soy 1tbsp, lemon 0.5pc, sesame 1tsp
+> Cook the rice.
+> Mix tuna with mayo, soy and lemon.
+> Serve over rice with cucumber, corn and sesame.
+~ Use dahi instead of mayo.
+
+@ Chicken Fajita Rice Bowl | فاجیٹا رائس باؤل | main | 30 | Easy | 3 | 🌶️ | bowl,gym | Fajita
+chickenbreast 500g, rice 1cup, capsicum 2pc, onion 1pc, cumin 1tsp, redchilli 1tsp, garlic 2pc, lemon 1pc, yogurt 0.33cup, oil 1tbsp, salt 1tsp
+> Cook the rice.
+> Slice and season the chicken and sear on high.
+> Add sliced capsicum and onion and stir-fry 3 minutes.
+> Serve over rice with lemon and dahi.
+
+@ Paneer Bhurji Bowl | پنیر بھرجی باؤل | main | 20 | Easy | 2 | 🧀 | bowl,veg,gym | Paneer
+paneer 250g, rice 0.75cup, onion 1pc, tomato 1pc, capsicum 1pc, turmeric 0.25tsp, redchilli 0.5tsp, oil 1tsp, salt 0.5tsp
+> Cook the rice.
+> Cook the onion, tomato, capsicum and spices for 4 minutes.
+> Crumble in paneer and cook 3 minutes. Serve over rice.
+
+@ Lean Beef Karahi Bowl | بیف کڑاہی باؤل | main | 45 | Easy | 4 | 🥩 | bowl,gym | =Karahi chicken
+beef 600g, rice 1.5cup, tomato 4pc, ggpaste 1tbsp, greenchilli 4pc, blackpepper 1tsp, oil 1tbsp, salt 1.5tsp, cucumber 1pc
+> Use lean undercut or topside, cut small.
+> Cook with ginger-garlic, tomatoes and salt, covered, for 35 minutes until tender.
+> Bhuno with pepper and chillies until dry.
+> Serve over rice with cucumber.
+
+@ Prawn Fried Rice | جھینگا فرائیڈ رائس | main | 20 | Easy | 3 | 🦐 | chinese | =Fried rice
+rice 3cup, prawns 250g, egg 2pc, springonion 3pc, peas 0.33cup, soy 2tbsp, garlic 2pc, oil 2tbsp, blackpepper 0.5tsp
+> Use day-old rice.
+> Stir-fry the prawns with garlic for 2 minutes. Remove.
+> Scramble the eggs, add rice and peas and fry 3 minutes.
+> Add soy, pepper, prawns and spring onion and toss.
+
+@ Peanut Chicken Noodles | پینٹ چکن نوڈلز | main | 25 | Easy | 3 | 🥜 | chinese | Chow mein
+noodles 250g, chickenbl 300g, peanutbutter 3tbsp, soy 2tbsp, honey 1tbsp, vinegar 1tbsp, chillisauce 1tbsp, garlic 2pc, cabbage 1cup, carrot 1pc, oil 1tbsp
+> Whisk peanut butter, soy, honey, vinegar, chilli sauce and 3 tbsp hot water into a sauce.
+> Boil the noodles.
+> Stir-fry chicken, garlic and vegetables.
+> Toss everything with the sauce.
+
+@ Chicken Steak with Pepper Sauce | چکن اسٹیک پیپر ساس | main | 35 | Medium | 2 | 🥩 | gym | =Steak
+chickenbreast 2pc, blackpepper 2tsp, garlic 2pc, butter 1tbsp, milk 0.5cup, cream 0.25cup, soy 1tsp, oil 1tbsp, salt 0.75tsp, potato 2pc
+> Flatten the breasts, season with salt and pepper and sear in oil 5 minutes per side.
+> In the same pan melt butter, add garlic and crushed pepper, then milk, cream and soy. Simmer until thick.
+> Serve with mashed or roasted potatoes and sauteed vegetables.
+
+@ Moroccan-style Chicken with Chickpeas | مراکشی چکن | main | 45 | Easy | 4 | 🍲 | arabic | Chana masala
+chickenleg 4pc, chickpeas 1.5cup, onion 1pc, tomato 2pc, garlic 3pc, cumin 1tsp, cinnamon 0.5tsp, turmeric 0.5tsp, apricot 6pc, lemon 1pc, oliveoil 2tbsp, salt 1tsp
+> Brown the chicken in olive oil.
+> Add onion, garlic and spices, then tomatoes, chickpeas, apricots and 1 cup water.
+> Cover and simmer 30 minutes. Finish with lemon.
+
+@ Lebanese Chicken and Rice (Riz a Djej) | لبنانی چکن رائس | main | 60 | Medium | 6 | 🍚 | arabic | Pilaf
+chicken 1kg, rice 2cup, mince 200g, cinnamon 0.5tsp, blackpepper 1tsp, almonds 0.25cup, cashews 0.25cup, butter 2tbsp, stock 3.5cup, salt 2tsp
+> Boil the chicken for stock and shred.
+> Brown the mince with cinnamon and pepper, add the rice and stock and cook until done.
+> Toast the nuts in butter.
+> Serve rice topped with shredded chicken and nuts.

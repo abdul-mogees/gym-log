@@ -174,14 +174,14 @@ maida 3cup, yogurt 0.33cup, milk 0.5cup, bakingpowder 1tsp, sugar 1tsp, salt 1ts
 > Shape ovals, wet one side and stick to a hot tawa. Flip the tawa over the flame to cook the top.
 > Brush with butter.
 
-@ Mint Lemonade | پودینہ لیمونیڈ | side | 5 | Easy | 4 | 🍋 | veg
+@ Mint Lemonade | پودینہ لیمونیڈ | drink | 5 | Easy | 4 | 🍋 | veg
 lemon 3, mint 0.5cup, sugar 4tbsp, water 4cup
 > Blend mint, lemon juice, sugar and water with ice. Strain if you like.
 
-@ Gajar ka Juice | گاجر کا جوس | side | 10 | Easy | 2 | 🥕 | veg
+@ Gajar ka Juice | گاجر کا جوس | drink | 10 | Easy | 2 | 🥕 | veg
 carrot 5, orange 2, ginger 1tsp
 > Juice the carrots, oranges and ginger, or blend with water and strain.
 
-@ Sattu-style Chana Drink | چنا مشروب | side | 5 | Easy | 1 | 🥛 | veg,gym
+@ Sattu-style Chana Drink | چنا مشروب | drink | 5 | Easy | 1 | 🥛 | veg,gym
 milk 1.5cup, kalachana 0.25cup, dates 2
 > Use roasted chana powder. Blend with cold milk and dates.
