@@ -352,14 +352,14 @@ function startWorkout(key,opt={}){
   const s={id:'s'+uid(),wk:key,name:W.n,start:Date.now(),end:0,pw,deload,adj:opt.adj||1,ex,u:Date.now()};
   S.sessions[s.id]=s;touchS(s);openWo(s.id);
 }
-function openWo(id){ui.wo=id;const s=S.sessions[id];ui.ei=Math.max(0,s.ex.findIndex(e=>!e.skip&&work(e).length<e.n));if(ui.ei<0)ui.ei=0;ui.ed=null;render()}
+function openWo(id){ui.wo=id;const s=S.sessions[id];if(!s.end){wake();setTimeout(()=>{if(curS()&&!ui.sheet)A.focus()},0)}ui.ei=Math.max(0,s.ex.findIndex(e=>!e.skip&&work(e).length<e.n));if(ui.ei<0)ui.ei=0;ui.ed=null;render()}
 const curS=()=>ui.wo&&S.sessions[ui.wo];
 
 /* rest timer */
 let actx=null,rti=0;
 function beep(){try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();const o=actx.createOscillator(),g=actx.createGain();o.frequency.value=880;g.gain.setValueAtTime(.25,actx.currentTime);g.gain.exponentialRampToValueAtTime(.001,actx.currentTime+.6);o.connect(g);g.connect(actx.destination);o.start();o.stop(actx.currentTime+.6)}catch(e){}try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}
 function startRest(sec){ui.rest={end:Date.now()+sec*1000,dur:sec,done:false};try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();actx.resume()}catch(e){}tickRest()}
-function tickRest(){clearInterval(rti);rti=setInterval(()=>{const r=ui.rest;if(!r){clearInterval(rti);return}const left=(r.end-Date.now())/1000;if(left<=0&&!r.done){r.done=true;beep()}const t=$('#rt'),b=$('#rb');if(t)t.textContent=left>0?clock(left):'Go';if(b)b.style.width=Math.max(0,Math.min(100,left/r.dur*100))+'%';if(left<-30){ui.rest=null;clearInterval(rti);render()}},250)}
+function tickRest(){clearInterval(rti);rti=setInterval(()=>{const r=ui.rest;if(!r){clearInterval(rti);return}const left=(r.end-Date.now())/1000;if(left<=0&&!r.done){r.done=true;beep();if(ui.fo&&ui.ed&&!ui.kp){ui.rest=null;clearInterval(rti);render();return}}const t=$('#rt'),b=$('#rb');if(t)t.textContent=left>0?clock(left):'Go';if(b)b.style.width=Math.max(0,Math.min(100,left/r.dur*100))+'%';if(left<-30){ui.rest=null;clearInterval(rti);render()}},250)}
 const restFor=X=>X.C?set().restC:set().restI;
 
 /* ---------------- render ---------------- */
@@ -466,13 +466,22 @@ function focusV(){const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const t=tg
   return `<div class="wo"><div class="wtop"><button class="ib" data-a="fx" aria-label="Back to all sets">${ic('down',18,2.4)}</button><div style="text-align:center"><div style="font-size:15px;font-weight:600">Set ${i+1} of ${n}</div><div class="s" style="font-size:13px">${ui.ei+1} of ${s.ex.length} exercises</div></div><button class="chip" data-a="fx">All sets</button></div>
   <div class="main" style="display:flex;flex-direction:column;gap:14px;padding-top:10px">
    <div style="display:flex;gap:5px">${dots}</div>
+   ${ui.rest?'<div class="s" style="font-size:13px;font-weight:700;letter-spacing:.06em;margin-bottom:-10px">UP NEXT</div>':''}
    <div><h1 style="font-size:${X.n.length>18?26:32}px;font-weight:700;letter-spacing:-.03em;margin:4px 0 0;line-height:1.15">${esc(X.n)}</h1>
-   <div class="s" style="font-size:15px;margin-top:6px">Target ${e.lo}${e.hi>e.lo?'–'+e.hi:''}${X.eq==='t'?' s':' reps'}${X.U?' per side':''}${last?' · Last time '+last:''}</div></div>
-   ${restBar()}
+   <div class="s" style="font-size:15px;margin-top:6px">Target ${e.lo}${e.hi>e.lo?'–'+e.hi:''}${X.eq==='t'?' s':' reps'}${X.U?' per side':''}${last?' · Last time '+last:''}</div>
+   ${i===0&&!work(e).length&&!ui.rest?`<div style="font-size:15px;line-height:1.4;margin-top:8px">${ic('info',14)} ${esc(X.cue[0])}</div>`:''}</div>
+   ${i===0&&!work(e).length&&!ui.rest&&X.C&&X.eq!=='bw'&&t.w>0&&!e.wu?`<button data-a="warm" style="display:flex;align-items:center;gap:10px;background:var(--s1);border-radius:16px;padding:12px 14px;text-align:left"><span style="flex:1"><span style="font-weight:600">Warm up first</span><br><span class="s" style="font-size:14px">${warmups(t.w,X)}</span></span><span class="chip" style="background:var(--s2)">Done</span></button>`:''}
+   ${restCard(e,i,X)}
    ${X.eq==='t'?'':big('w',X.eq==='bw'?'ADDED '+U().toUpperCase():U().toUpperCase(),wTxt,dW(toKg(step(X))))}
    ${big('r',X.eq==='t'?'SECONDS':'REPS',rTxt,1)}
   </div>
   <div style="flex:none">${ui.kp?`<div class="kph"><span class="s">Type ${ed.f==='w'?'weight':X.eq==='t'?'seconds':'reps'}</span></div>${kpV(X)}`:`<div style="padding:10px 16px max(14px,env(safe-area-inset-bottom))"><button class="btn" style="height:68px;font-size:20px;border-radius:20px" data-a="fdone">${ic('chk',22,3)}Complete set</button></div>`}</div></div>`}
+function restCard(e,i,X){const r=ui.rest;if(!r)return '';const left=(r.end-Date.now())/1000;
+  return `<div style="background:var(--soft2);border-radius:24px;padding:18px 16px 14px;text-align:center;position:relative;overflow:hidden"><div class="bar" id="rb" style="position:absolute;left:0;bottom:0;height:4px;background:var(--acc);width:${Math.max(0,left/r.dur*100)}%"></div>
+   <div class="s" style="font-size:13px;font-weight:700;letter-spacing:.06em">REST</div><div id="rt" style="font-size:80px;font-weight:700;letter-spacing:-.03em;line-height:1.05;font-variant-numeric:tabular-nums;color:var(--at)">${left>0?clock(left):'Go'}</div>
+   <div style="display:flex;gap:8px;justify-content:center;margin-top:8px"><button class="sm" data-a="rest" data-v="-15">−15s</button><button class="sm" data-a="rest" data-v="15">+15s</button><button class="sm" data-a="rest" data-v="skip">Skip rest</button></div></div>`}
+let wl=null;async function wake(){try{if('wakeLock' in navigator&&!wl){wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>{wl=null})}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&curS()&&!curS().end)wake()});
 function planV(s){const tot=s.ex.reduce((a,x)=>a+(x.skip?0:x.n),0),dn=s.ex.reduce((a,x)=>a+(x.skip?0:Math.min(work(x).length,x.n)),0);
   return `<div class="sec" style="display:flex;justify-content:space-between"><span>Today's workout</span><span>${dn} of ${tot} sets</span></div><div class="grp">${s.ex.map((x,i)=>{const d=work(x).length,cur=i===ui.ei,fin=!x.skip&&d>=x.n;
   return `<button class="li" data-a="goEx" data-i="${i}" style="${x.skip?'opacity:.4':''}${cur?';background:var(--soft)':''}"><span style="display:flex;align-items:center;gap:10px;min-width:0"><span style="width:22px;flex:none;${fin?'color:var(--at)':''}">${fin?ic('chk',16,3):`<span class="s">${i+1}</span>`}</span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${cur?'font-weight:700':''}">${esc(EX[x.id].n)}</span></span><span class="s" style="flex:none;font-size:14px">${x.skip?'Skipped':d+' / '+x.n+' sets'}</span></button>`}).join('')}</div>`}
@@ -687,7 +696,7 @@ const A={
     if(!s.end){if(partnerNext>=0&&work(s.ex[partnerNext]).length<s.ex[partnerNext].n){ui.ei=partnerNext;ui.rest=null}else{startRest(restFor(X));if(partnerPrev>=0)ui.ei=partnerPrev}}
     if(isPr)toast('New personal best: '+EX[e.id].n);else{ui.keepScroll=true;render()}},
   focus:()=>{const s=curS();let e=s.ex[ui.ei];const nx=ex=>{const n=Math.max(ex.n,ex.sets.length);for(let j=0;j<n;j++)if(!(ex.sets[j]&&ex.sets[j].done))return j;return -1};
-    let i=e.skip?-1:nx(e);if(i<0){const k=s.ex.findIndex((x,j)=>j!==ui.ei&&!x.skip&&nx(x)>=0&&j>ui.ei);const k2=k>=0?k:s.ex.findIndex(x=>!x.skip&&nx(x)>=0);if(k2<0){ui.fo=false;ui.ed=null;render();return}ui.ei=k2;e=s.ex[k2];i=nx(e)}
+    let i=e.skip?-1:nx(e);if(i<0){const k=s.ex.findIndex((x,j)=>j!==ui.ei&&!x.skip&&nx(x)>=0&&j>ui.ei);const k2=k>=0?k:s.ex.findIndex(x=>!x.skip&&nx(x)>=0);if(k2<0){ui.fo=false;ui.ed=null;if(!s.end){ui.sheet={k:'finish'}}render();return}ui.ei=k2;e=s.ex[k2];i=nx(e)}
     ui.ed=null;ui.kp=false;const pv=!e.sets[i]&&i>0?e.sets[i-1]:null;if(pv){ui.ed={i,f:EX[e.id].eq==='t'?'r':'w',w:pv.w,r:pv.r};ui.fo=true;ui.buf='';ui.fresh=true;render()}else A.edit({i,fo:1,f:EX[e.id].eq==='t'?'r':'w'})},
   fx:()=>{commitBuf();saveEd();ui.fo=false;ui.kp=false;ui.ed=null;render()},
   fed:(d)=>{commitBuf();saveEd();ui.ed.f=d.f;ui.buf='';ui.fresh=true;ui.kp=true;render()},
