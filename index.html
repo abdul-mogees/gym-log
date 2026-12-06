@@ -369,7 +369,7 @@ function applyTheme(){document.body.classList.toggle('light',set().theme==='ligh
 function render(){
   const app=$('#app');const sc=app.querySelector('.main');const keep=sc?sc.scrollTop:0;
   let h='';
-  if(curS())h=woView();
+  if(curS())h=ui.fo&&ui.ed?focusV():woView();
   else h=`<div class="main">${({today:todayV,history:historyV,progress:progressV,body:bodyV,settings:settingsV})[ui.tab]()}</div>${tabBar()}`;
   if(ui.sheet)h+=`<div class="scrim" data-a="closeSheet"><div class="sheet" data-stop="1" role="dialog" aria-modal="true"><div class="grab"></div>${sheetV()}</div></div>`;
   if(ui.toast)h+=`<div class="toast" role="status">${esc(ui.toast)}</div>`;
@@ -432,11 +432,8 @@ function woView(){
   let bottom='';
   if(ui.ed){const lbl=(ui.ed.f==='w'?(X.eq==='bw'?'Added weight ('+U()+')':'Weight ('+U()+')'):(X.eq==='t'?'Seconds':'Reps'));const ex=e.sets[ui.ed.i];
     bottom=`${restBar()}<div class="kph"><span class="s">Set ${ui.ed.i+1} · ${lbl}</span>${(ex||Math.max(e.n,e.sets.length)>1)?`<button class="sm" style="background:transparent;color:var(--warn);padding:0 6px" data-a="delSet">${ic('trash',16)}Delete set</button>`:''}</div>
-    <div class="kp">${[1,2,3].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="minus">−${ui.ed.f==='w'?dW(toKg(step(X))):1}</button>
-    ${[4,5,6].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="plus">+${ui.ed.f==='w'?dW(toKg(step(X))):1}</button>
-    ${[7,8,9].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="next">${ui.ed.f==='w'?'Reps ›':'Next ›'}</button>
-    <button data-a="key" data-v=".">${ui.ed.f==='w'?'.':''}</button><button data-a="key" data-v="0">0</button><button data-a="key" data-v="bs" aria-label="Delete digit">⌫</button><button class="kd" data-a="key" data-v="done">Done</button></div>`}
-  else bottom=`<div style="padding:10px 16px max(14px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px">${restBar()}${allDone?`<button class="btn" data-a="${nextI>=0?'goEx':'finishAsk'}" data-i="${nextI}">${nextI>=0?'Next: '+esc(EX[s.ex[nextI].id].n)+' ›':'All done · Finish workout'}</button>`:''}</div>`;
+    ${kpV(X)}`}
+  else bottom=`<div style="padding:10px 16px max(14px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px">${restBar()}${allDone?`<button class="btn" data-a="${nextI>=0?'goEx':'finishAsk'}" data-i="${nextI}">${nextI>=0?'Next: '+esc(EX[s.ex[nextI].id].n)+' ›':'All done · Finish workout'}</button>`:(e.skip?'':`<button class="btn" data-a="focus">${ic('play',16,0,'currentColor')}Log set ${Math.min(work(e).length+1,e.n)}</button>`)}</div>`;
   return `<div class="wo">
   <div class="wtop"><button class="ib" data-a="minimise" aria-label="Back to Today">${ic('down',18,2.4)}</button><button style="text-align:center" data-a="list"><div style="font-size:15px;font-weight:600">${esc(s.name)}${s.end?' · editing':''}</div><div class="s" style="font-size:13px" id="el">${s.end?fd(s.start):clock((Date.now()-s.start)/1000)}</div></button><button class="chip" style="background:var(--acc);color:var(--ai);font-weight:700" data-a="finishAsk">${s.end?'Save':'Finish'}</button></div>
   <div class="prog" style="grid-template-columns:repeat(${s.ex.length},1fr)">${prog}</div>
@@ -453,6 +450,29 @@ function woView(){
   </div>
   <div style="flex:none">${bottom}</div></div>`;
 }
+function kpV(X){return `<div class="kp">${[1,2,3].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="minus">−${ui.ed.f==='w'?dW(toKg(step(X))):1}</button>
+    ${[4,5,6].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="plus">+${ui.ed.f==='w'?dW(toKg(step(X))):1}</button>
+    ${[7,8,9].map(n=>`<button data-a="key" data-v="${n}">${n}</button>`).join('')}<button class="k2" data-a="key" data-v="next">${ui.ed.f==='w'?'Reps ›':'Next ›'}</button>
+    <button data-a="key" data-v=".">${ui.ed.f==='w'?'.':''}</button><button data-a="key" data-v="0">0</button><button data-a="key" data-v="bs" aria-label="Delete digit">⌫</button><button class="kd" data-a="key" data-v="done">Done</button></div>`}
+function focusV(){const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const t=tgt(e,s);const ed=ui.ed;const i=ed.i;const n=Math.max(e.n,e.sets.length);
+  const last=t.last&&t.last[i]?(X.eq==='t'?t.last[i].r+' s':(t.last[i].w>0?dW(t.last[i].w)+' '+U():'BW')+' × '+t.last[i].r):'';
+  const typing=f=>ui.kp&&ed.f===f&&!ui.fresh;
+  const wTxt=typing('w')?(ui.buf||'0'):(X.eq==='bw'&&!(ed.w>0)?'BW':dW(ed.w));const rTxt=typing('r')?(ui.buf||'0'):String(ed.r);
+  const big=(f,lbl,val,stepL)=>`<div style="background:var(--s1);border-radius:20px;padding:14px 12px;${ui.kp&&ed.f===f?'box-shadow:inset 0 0 0 2px var(--acc)':''}"><div class="s" style="text-align:center;font-size:13px;font-weight:600;letter-spacing:.04em">${lbl}</div>
+   <div style="display:flex;align-items:center;gap:10px;margin-top:6px"><button class="k2" style="width:64px;height:64px;border-radius:16px;background:var(--s2);font-size:22px;font-weight:600;flex:none" data-a="fpm" data-f="${f}" data-v="minus" aria-label="Less">−${stepL}</button>
+   <button data-a="fed" data-f="${f}" style="flex:1;font-size:64px;font-weight:700;letter-spacing:-.03em;line-height:1;text-align:center;font-variant-numeric:tabular-nums" aria-label="Type ${lbl}">${val}</button>
+   <button class="k2" style="width:64px;height:64px;border-radius:16px;background:var(--s2);font-size:22px;font-weight:600;flex:none" data-a="fpm" data-f="${f}" data-v="plus" aria-label="More">+${stepL}</button></div></div>`;
+  const dots=Array.from({length:n},(_,j)=>`<i style="flex:1;height:5px;border-radius:3px;background:${e.sets[j]&&e.sets[j].done?'var(--acc)':j===i?'var(--ink)':'var(--s3)'}"></i>`).join('');
+  return `<div class="wo"><div class="wtop"><button class="ib" data-a="fx" aria-label="Back to all sets">${ic('down',18,2.4)}</button><div style="text-align:center"><div style="font-size:15px;font-weight:600">Set ${i+1} of ${n}</div><div class="s" style="font-size:13px">${ui.ei+1} of ${s.ex.length} exercises</div></div><button class="chip" data-a="fx">All sets</button></div>
+  <div class="main" style="display:flex;flex-direction:column;gap:14px;padding-top:10px">
+   <div style="display:flex;gap:5px">${dots}</div>
+   <div><h1 style="font-size:${X.n.length>18?26:32}px;font-weight:700;letter-spacing:-.03em;margin:4px 0 0;line-height:1.15">${esc(X.n)}</h1>
+   <div class="s" style="font-size:15px;margin-top:6px">Target ${e.lo}${e.hi>e.lo?'–'+e.hi:''}${X.eq==='t'?' s':' reps'}${X.U?' per side':''}${last?' · Last time '+last:''}</div></div>
+   ${restBar()}
+   ${X.eq==='t'?'':big('w',X.eq==='bw'?'ADDED '+U().toUpperCase():U().toUpperCase(),wTxt,dW(toKg(step(X))))}
+   ${big('r',X.eq==='t'?'SECONDS':'REPS',rTxt,1)}
+  </div>
+  <div style="flex:none">${ui.kp?`<div class="kph"><span class="s">Type ${ed.f==='w'?'weight':X.eq==='t'?'seconds':'reps'}</span></div>${kpV(X)}`:`<div style="padding:10px 16px max(14px,env(safe-area-inset-bottom))"><button class="btn" style="height:68px;font-size:20px;border-radius:20px" data-a="fdone">${ic('chk',22,3)}Complete set</button></div>`}</div></div>`}
 function planV(s){const tot=s.ex.reduce((a,x)=>a+(x.skip?0:x.n),0),dn=s.ex.reduce((a,x)=>a+(x.skip?0:Math.min(work(x).length,x.n)),0);
   return `<div class="sec" style="display:flex;justify-content:space-between"><span>Today's workout</span><span>${dn} of ${tot} sets</span></div><div class="grp">${s.ex.map((x,i)=>{const d=work(x).length,cur=i===ui.ei,fin=!x.skip&&d>=x.n;
   return `<button class="li" data-a="goEx" data-i="${i}" style="${x.skip?'opacity:.4':''}${cur?';background:var(--soft)':''}"><span style="display:flex;align-items:center;gap:10px;min-width:0"><span style="width:22px;flex:none;${fin?'color:var(--at)':''}">${fin?ic('chk',16,3):`<span class="s">${i+1}</span>`}</span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${cur?'font-weight:700':''}">${esc(EX[x.id].n)}</span></span><span class="s" style="flex:none;font-size:14px">${x.skip?'Skipped':d+' / '+x.n+' sets'}</span></button>`}).join('')}</div>`}
@@ -643,11 +663,12 @@ const A={
     ui.sheet=null;ui.swapSel=null;ui.always=false;toast(sel===e.id&&!ui.always?'Saved':'Swapped to '+EX[sel].n)},
   edit:(d)=>{const s=curS();const e=s.ex[ui.ei];const i=+d.i;const t=tgt(e,s);const x=e.sets[i];
     const base=ui.ed&&ui.ed.i===i?ui.ed:{w:x?x.w:t.w,r:x?x.r:(t.reps[Math.min(i,t.reps.length-1)]||e.lo)};
-    commitBuf();ui.ed={i,f:d.f,w:ui.ed&&ui.ed.i===i?ui.ed.w:base.w,r:ui.ed&&ui.ed.i===i?ui.ed.r:base.r};ui.buf='';ui.fresh=true;ui.keepScroll=true;render()},
+    commitBuf();ui.fo=!!d.fo;ui.ed={i,f:d.f,w:ui.ed&&ui.ed.i===i?ui.ed.w:base.w,r:ui.ed&&ui.ed.i===i?ui.ed.r:base.r};ui.buf='';ui.fresh=true;ui.keepScroll=true;render()},
   key:(d)=>{const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const v=d.v;const ed=ui.ed;if(!ed)return;
     if(/^[0-9]$/.test(v)||v==='.'){if(v==='.'&&(ed.f!=='w'||ui.buf.includes('.')))return;if(ui.fresh){ui.buf='';ui.fresh=false}if(ui.buf.length<6)ui.buf+=v}
     else if(v==='bs'){if(ui.fresh){ui.buf='';ui.fresh=false}else ui.buf=ui.buf.slice(0,-1)}
     else if(v==='plus'||v==='minus'){commitBuf();const sg=v==='plus'?1:-1;if(ed.f==='w')ed.w=Math.max(0,roundW(ed.w+sg*toKg(step(X)),X));else ed.r=Math.max(0,ed.r+sg);ui.fresh=true}
+    else if(ui.fo&&(v==='next'||v==='done')){commitBuf();saveEd();if(v==='next'&&ed.f==='w')ed.f='r';else ui.kp=false;ui.fresh=true}
     else if(v==='next'){commitBuf();saveEd(false);if(ed.f==='w'){ed.f='r'}else{const ni=ed.i+1;if(ni<Math.max(e.n,e.sets.length)){A.edit({i:ni,f:X.eq==='t'?'r':'w'});return}ui.ed=null}ui.fresh=true}
     else if(v==='done'){commitBuf();saveEd(false);ui.ed=null}
     ui.keepScroll=true;render()},
@@ -665,6 +686,13 @@ const A={
     const partnerPrev=ui.ei>0&&s.ex[ui.ei-1].ss&&work(s.ex[ui.ei-1]).length<s.ex[ui.ei-1].n?ui.ei-1:-1;
     if(!s.end){if(partnerNext>=0&&work(s.ex[partnerNext]).length<s.ex[partnerNext].n){ui.ei=partnerNext;ui.rest=null}else{startRest(restFor(X));if(partnerPrev>=0)ui.ei=partnerPrev}}
     if(isPr)toast('New personal best: '+EX[e.id].n);else{ui.keepScroll=true;render()}},
+  focus:()=>{const s=curS();let e=s.ex[ui.ei];const nx=ex=>{const n=Math.max(ex.n,ex.sets.length);for(let j=0;j<n;j++)if(!(ex.sets[j]&&ex.sets[j].done))return j;return -1};
+    let i=e.skip?-1:nx(e);if(i<0){const k=s.ex.findIndex((x,j)=>j!==ui.ei&&!x.skip&&nx(x)>=0&&j>ui.ei);const k2=k>=0?k:s.ex.findIndex(x=>!x.skip&&nx(x)>=0);if(k2<0){ui.fo=false;ui.ed=null;render();return}ui.ei=k2;e=s.ex[k2];i=nx(e)}
+    ui.ed=null;ui.kp=false;const pv=!e.sets[i]&&i>0?e.sets[i-1]:null;if(pv){ui.ed={i,f:EX[e.id].eq==='t'?'r':'w',w:pv.w,r:pv.r};ui.fo=true;ui.buf='';ui.fresh=true;render()}else A.edit({i,fo:1,f:EX[e.id].eq==='t'?'r':'w'})},
+  fx:()=>{commitBuf();saveEd();ui.fo=false;ui.kp=false;ui.ed=null;render()},
+  fed:(d)=>{commitBuf();saveEd();ui.ed.f=d.f;ui.buf='';ui.fresh=true;ui.kp=true;render()},
+  fpm:(d)=>{commitBuf();ui.ed.f=d.f;ui.kp=false;A.key({v:d.v});saveEd()},
+  fdone:()=>{const i=ui.ed.i;commitBuf();ui.kp=false;A.check({i});if(ui.fo)A.focus()},
   addSet:()=>{const s=curS();const e=s.ex[ui.ei];e.n=Math.max(e.n,e.sets.length)+1;touchS(s);ui.keepScroll=true;render()},
   delSet:()=>{const s=curS();const e=s.ex[ui.ei];const i=ui.ed.i;const had=i<e.sets.length;if(had)e.sets.splice(i,1);if(e.n>1&&(!had||e.n>e.sets.length))e.n--;ui.ed=null;touchS(s);ui.keepScroll=true;render()},
   warm:()=>{const s=curS();const e=s.ex[ui.ei];e.wu=!e.wu;touchS(s);if(e.wu&&!s.end)startRest(60);ui.keepScroll=true;render()},
