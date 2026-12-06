@@ -158,10 +158,11 @@ const POPULAR=['chicken','beef','mince','mutton','egg','tomato','onion','potato'
 // ---------- storage
 const ls=(k,d)=>{try{const v=localStorage.getItem('kt_'+k);return v?JSON.parse(v):d}catch(e){return d}};
 const ss=(k,v)=>localStorage.setItem('kt_'+k,JSON.stringify(v));
-let saved=ls('saved',[]),pantry=ls('pantry',[]),checked=ls('checked',{}),defPeople=ls('people',4);
+let saved=ls('saved',[]),pantry=ls('pantry',[]),checked=ls('checked',{}),defPeople=2;
 function weekStart(){const d=new Date();d.setHours(0,0,0,0);if(d.getDay()===0){d.setDate(d.getDate()+1);return d}const wd=(d.getDay()+6)%7;d.setDate(d.getDate()-wd);return d}
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 let week=ls('week',null);
+if(week&&!ls('p2',false)){week.days.forEach(d=>{if(d.p===4)d.p=2});ss('week',week);ss('p2',true)}
 function freshWeek(start){return{start:iso(start),days:Array.from({length:7},()=>({p:defPeople,m:[]}))}}
 if(!week)week=freshWeek(weekStart());
 // ---------- state
@@ -214,7 +215,7 @@ V.cook=()=>{const res=S.q?search(S.q):null;
  <label class="srch">${IC.search}<input id="q" type="search" placeholder="Search karahi, daal, chicken…" value="${esc(S.q)}" autocomplete="off"></label>
  <div id="qres" style="margin-top:14px">${res?qresHTML():
  MEALS.map(m=>`<button class="big" data-meal="${m.k}"><span class="em" style="background:${TINT[MEALS.indexOf(m)%6]}">${m.em}</span><div><b>${m.n}</b><small>${m.d}</small></div><span class="arr">›</span></button>`).join('')+
- `<button class="big" data-world="all"><span class="em" style="background:#E6E0EE">🌍</span><div><b>World kitchen</b><small>Afghan, Arabic, Turkish, Italian, bowls</small></div><span class="arr">›</span></button><button class="big dark" data-tab="kitchen"><span class="em">🧺</span><div><b>Use what I have</b><small>Pick ingredients</small></div><span class="arr">›</span></button>`}</div></div>${tabbar()}`};
+ `<button class="big" data-act="all"><span class="em" style="background:#F3D9CF">📖</span><div><b>All recipes</b><small>Browse all ${R.length}, with filters</small></div><span class="arr">›</span></button><button class="big" data-world="all"><span class="em" style="background:#E6E0EE">🌍</span><div><b>World kitchen</b><small>Afghan, Arabic, Turkish, Italian, bowls</small></div><span class="arr">›</span></button><button class="big dark" data-tab="kitchen"><span class="em">🧺</span><div><b>Use what I have</b><small>Pick ingredients</small></div><span class="arr">›</span></button>`}</div></div>${tabbar()}`};
 V.time=()=>{const m=MEALS.find(x=>x.k===S.meal);const base=applyF(R.filter(r=>r.t===S.meal));
  return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><span class="mut" style="font-weight:600">${m.em} ${m.n}</span><span style="width:42px"></span></div>
  <div class="step"><i class="on"></i><i class="on"></i></div>
@@ -231,6 +232,11 @@ V.world=()=>{const w=S.world||'all';const list=applyF(R.filter(r=>w==='all'?cuis
  return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><span></span></div>
  <h1 style="margin-top:6px">World kitchen</h1><p class="mut" style="font-size:15px;margin-top:4px">Flavours that suit a Pakistani palate.</p>
  <div class="seg"><button class="pill ${w==='all'?'ink':''}" data-world="all">All</button>${Object.entries(CUI).map(([k,v])=>`<button class="pill ${w===k?'ink':''}" data-world="${k}">${v[1]} ${v[0]}</button>`).join('')}</div>
+ ${fbar()}<div style="margin-top:14px">${list.length?list.map(r=>card(r)).join(''):'<div class="empty">Nothing matches. Try removing a filter.</div>'}</div></div>${tabbar()}`};
+V.all=()=>{const t=S.allT||'any';const list=applyF(R.filter(r=>t==='any'||r.t===t)).sort((a,b)=>a.n.localeCompare(b.n));
+ return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><span></span></div>
+ <h1 style="margin-top:6px">All recipes</h1><p class="mut" style="font-size:15px;margin-top:4px">${list.length} ${list.length===1?'recipe':'recipes'}, A to Z</p>
+ <div class="seg"><button class="pill ${t==='any'?'ink':''}" data-allt="any">All</button>${MEALS.map(m=>`<button class="pill ${t===m.k?'ink':''}" data-allt="${m.k}">${m.em} ${m.n}</button>`).join('')}</div>
  ${fbar()}<div style="margin-top:14px">${list.length?list.map(r=>card(r)).join(''):'<div class="empty">Nothing matches. Try removing a filter.</div>'}</div></div>${tabbar()}`};
 V.kitchen=()=>{const iq=S.iq.trim().toLowerCase();
  let ids=iq?PICKABLE.filter(id=>(I[id][0]+' '+I[id][1]).toLowerCase().includes(iq)):S.pick==='Popular'?POPULAR:S.pick==='All'?PICKABLE:PICKABLE.filter(id=>icat(id)===S.pick);
@@ -256,7 +262,7 @@ V.pantryres=()=>{const ms=pantryMatches();const now=ms.filter(x=>!x.miss.length)
  return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><span></span></div>
  <h1 style="margin-top:6px">You can make</h1><div class="sum">${pantry.map(id=>`<span class="pill">${I[id][3]} ${esc(shortName(id))}</span>`).join('')}</div>${fbar()}
  ${ms.length?sec('Make it now',now)+sec('Missing one item',one)+sec('Missing two items',two):'<div class="empty"><span class="em">🧺</span>No close matches. Add a few more ingredients.</div>'}</div>${tabbar()}`};
-V.recipe=a=>{const r=BYID[a.id];const ppl=a.p||r.s;const f=ppl/r.s;const sv=saved.includes(r.id);
+V.recipe=a=>{const r=BYID[a.id];const ppl=a.p||defPeople;const f=ppl/r.s;const sv=saved.includes(r.id);
  const main=r.i.filter(x=>!isStaple(x[0])),st=r.i.filter(x=>isStaple(x[0]));
  const line=x=>`<div><span>${esc(I[x[0]][0])}</span><span>${fmtQ(x[0],x[1],x[2],f)}</span></div>`;
  const yt='https://www.youtube.com/results?search_query='+encodeURIComponent(r.n+' recipe');
@@ -349,13 +355,14 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-clo
  if(d.back!==undefined){back();return}
  if(d.f){S.f=S.f.includes(d.f)?S.f.filter(x=>x!==d.f):[...S.f,d.f];render();return}
  if(d.fclear!==undefined){S.f=[];render();return}
+ if(d.allt){S.allT=d.allt;render(true);return}
  if(d.world){S.world=d.world;if(cur().v==='world')render(true);else go('world');return}
  if(d.meal){S.meal=d.meal;go('time');return}
  if(d.time){S.time=d.time;go('results');return}
  if(d.open){go('recipe',{id:d.open,p:d.ppl0?+d.ppl0:null});return}
  if(d.pick){S.pick=d.pick;render();return}
  if(d.ing){const k=d.ing;pantry=pantry.includes(k)?pantry.filter(x=>x!==k):[...pantry,k];ss('pantry',pantry);render();return}
- if(d.ppl){const c=cur();const r=BYID[c.id];c.p=Math.max(1,Math.min(30,(c.p||r.s)+ +d.ppl));render();return}
+ if(d.ppl){const c=cur();const r=BYID[c.id];c.p=Math.max(1,Math.min(30,(c.p||defPeople)+ +d.ppl));render();return}
  if(d.dp){const[i,s]=d.dp.split(',').map(Number);week.days[i].p=Math.max(1,Math.min(30,week.days[i].p+s));saveWeek();render();return}
  if(d.rm){const[i,j]=d.rm.split(',').map(Number);week.days[i].m.splice(j,1);saveWeek();render();return}
  if(d.addday){S.sheet={t:'pick',i:+d.addday};S.pq='';render();return}
@@ -364,14 +371,15 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-clo
  if(d.toDay){const c=cur();week.days[+d.toDay].m.push(c.id);saveWeek();S.sheet=null;render();toast('Added to '+DN[+d.toDay]);return}
  if(d.ck){const ck=checked[week.start]||(checked[week.start]={});ck[d.ck]=!ck[d.ck];ss('checked',checked);render();return}
  const a=d.act;if(!a)return;
+ if(a==='all'){go('all');return}
  if(a==='surprise'){const pool=R.filter(r=>r.t==='main'&&r.m<=60);go('recipe',{id:pool[Math.floor(Math.random()*pool.length)].id});return}
  if(a==='restart'){S.f=[];S.stack=[];S.tab='cook';render(true);return}
  if(a==='clearp'){pantry=[];ss('pantry',pantry);render();return}
  if(a==='pantryres'){go('pantryres');return}
  if(a==='save'){const id=cur().id;saved=saved.includes(id)?saved.filter(x=>x!==id):[id,...saved];ss('saved',saved);render();toast(saved.includes(id)?'Saved':'Removed from saved');return}
  if(a==='addweek'){S.sheet={t:'add',id:cur().id};render();return}
- if(a==='share'){const c=cur(),r=BYID[c.id],f=(c.p||r.s)/r.s;
-  const txt=`${r.n} (${r.u})\nServes ${c.p||r.s} · ${fmtTime(r.m)}\n\nIngredients\n${r.i.map(x=>'• '+I[x[0]][0]+' – '+fmtQ(x[0],x[1],x[2],f)).join('\n')}\n\nMethod\n${r.st.map((s,i)=>(i+1)+'. '+s).join('\n')}`;
+ if(a==='share'){const c=cur(),r=BYID[c.id],f=(c.p||defPeople)/r.s;
+  const txt=`${r.n} (${r.u})\nServes ${c.p||defPeople} · ${fmtTime(r.m)}\n\nIngredients\n${r.i.map(x=>'• '+I[x[0]][0]+' – '+fmtQ(x[0],x[1],x[2],f)).join('\n')}\n\nMethod\n${r.st.map((s,i)=>(i+1)+'. '+s).join('\n')}`;
   shareText(txt,r.n);return}
  if(a==='fill'){fill();render();return}
  if(a==='newweek'){if(confirm('Clear this week and start fresh?')){week=freshWeek(weekStart());saveWeek();render()}return}
