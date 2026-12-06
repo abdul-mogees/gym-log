@@ -483,10 +483,13 @@ function focusV(){const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const t=tg
    ${big('r',X.eq==='t'?'SECONDS':'REPS',rTxt,1)}`}
   </div>
   <div style="flex:none">${ui.kp?`<div class="kph"><span class="s">Type ${ed.f==='w'?'weight':X.eq==='t'?'seconds':'reps'}</span></div>${kpV(X)}`:`<div style="padding:10px 16px max(14px,env(safe-area-inset-bottom))"><button class="btn" style="height:68px;font-size:20px;border-radius:20px" data-a="${wuOn?'wdone':'fdone'}">${ic('chk',22,3)}${wuOn?'Warm-up set done':'Complete set'}</button>${wuOn?`<button class="s" style="width:100%;height:44px;font-weight:600;margin-top:4px" data-a="wskip">Skip warm-up sets</button>`:''}</div>`}</div></div>`}
-function restCard(e,i,X){const r=ui.rest;if(!r)return '';const left=(r.end-Date.now())/1000;
+function restCard(e,i,X){const r=ui.rest;const u=ui.undo;const s=curS();
+  const ux=u&&s.ex[u.ei]?(u.t==='wu'?'Warm-up set logged':((x=>x?'Set '+(u.i+1)+' logged · '+(EX[s.ex[u.ei].id].eq==='t'?x.r+' s':(x.w>0?dW(x.w)+' '+U():'BW')+' × '+x.r):'')(s.ex[u.ei].sets[u.i]))):'';
+  const ub=ux?`<div style="display:flex;align-items:center;gap:10px;background:var(--s1);border-radius:16px;padding:8px 8px 8px 14px;margin-top:10px;text-align:left"><span class="s" style="flex:1;font-size:14px">${ic('chk',14,3)} ${ux}</span><button class="sm" data-a="undo" style="height:38px;padding:0 16px">${ic('left',14,2.6)}Undo</button></div>`:'';
+  if(!r)return ub;const left=(r.end-Date.now())/1000;
   return `<div style="background:var(--soft2);border-radius:24px;padding:18px 16px 14px;text-align:center;position:relative;overflow:hidden"><div class="bar" id="rb" style="position:absolute;left:0;bottom:0;height:4px;background:var(--acc);width:${Math.max(0,left/r.dur*100)}%"></div>
    <div class="s" style="font-size:13px;font-weight:700;letter-spacing:.06em">REST</div><div id="rt" style="font-size:80px;font-weight:700;letter-spacing:-.03em;line-height:1.05;font-variant-numeric:tabular-nums;color:var(--at)">${left>0?clock(left):'Go'}</div>
-   <div style="display:flex;gap:8px;justify-content:center;margin-top:8px"><button class="sm" data-a="rest" data-v="-15">−15s</button><button class="sm" data-a="rest" data-v="15">+15s</button><button class="sm" data-a="rest" data-v="skip">Skip rest</button></div></div>`}
+   <div style="display:flex;gap:8px;justify-content:center;margin-top:8px"><button class="sm" data-a="rest" data-v="-15">−15s</button><button class="sm" data-a="rest" data-v="15">+15s</button><button class="sm" data-a="rest" data-v="skip">Skip rest</button></div></div>${ub}`}
 let wl=null;async function wake(){try{if('wakeLock' in navigator&&!wl){wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>{wl=null})}}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&curS()&&!curS().end)wake()});
 const LOWER={LA:1,LB:1};
@@ -729,17 +732,20 @@ const A={
   focus:()=>{const s=curS();let e=s.ex[ui.ei];const nx=ex=>{const n=Math.max(ex.n,ex.sets.length);for(let j=0;j<n;j++)if(!(ex.sets[j]&&ex.sets[j].done))return j;return -1};
     let i=e.skip?-1:nx(e);if(i<0){const k=s.ex.findIndex((x,j)=>j!==ui.ei&&!x.skip&&nx(x)>=0&&j>ui.ei);const k2=k>=0?k:s.ex.findIndex(x=>!x.skip&&nx(x)>=0);if(k2<0){ui.fo=false;ui.ed=null;if(!s.end){ui.sheet={k:'finish'}}render();return}ui.ei=k2;e=s.ex[k2];i=nx(e)}
     ui.ed=null;ui.kp=false;const pv=!e.sets[i]&&i>0?e.sets[i-1]:null;if(pv){ui.ed={i,f:EX[e.id].eq==='t'?'r':'w',w:pv.w,r:pv.r};ui.fo=true;ui.buf='';ui.fresh=true;render()}else A.edit({i,fo:1,f:EX[e.id].eq==='t'?'r':'w'})},
-  wdone:()=>{const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const n=warmArr(tgt(e,s).w,X).length;e.wn=(e.wn||0)+1;if(e.wn>=n){e.wu=true;startRest(90)}else startRest(45);touchS(s);render()},
+  wdone:()=>{const s=curS();const e=s.ex[ui.ei];ui.undo={t:'wu',ei:ui.ei};const X=EX[e.id];const n=warmArr(tgt(e,s).w,X).length;e.wn=(e.wn||0)+1;if(e.wn>=n){e.wu=true;startRest(90)}else startRest(45);touchS(s);render()},
+  undo:()=>{const u=ui.undo;if(!u)return;const s=curS();const e=s.ex[u.ei];ui.undo=null;ui.rest=null;clearInterval(rti);ui.ei=u.ei;ui.kp=false;
+    if(u.t==='wu'){e.wn=Math.max(0,(e.wn||1)-1);e.wu=false;touchS(s);ui.ed=ui.ed||{i:0,f:'w',w:0,r:0};render();A.focus();return}
+    const x=e.sets[u.i];if(x)x.done=false;touchS(s);ui.fo=true;ui.ed={i:u.i,f:EX[e.id].eq==='t'?'r':'w',w:x?x.w:0,r:x?x.r:e.lo};ui.buf='';ui.fresh=true;render();toast('Set '+(u.i+1)+' reopened. Fix it and tap Complete')},
   wskip:()=>{const s=curS();const e=s.ex[ui.ei];e.wu=true;touchS(s);render()},
   rtGo:()=>{ui.rt.i=0;rtStart()},
   rtNext:()=>{ui.rt.i++;rtStart()},
   rtPrev:()=>{ui.rt.i=Math.max(0,ui.rt.i-1);rtStart()},
   rtPause:()=>{const r=ui.rt;if(r.paused){r.end=Date.now()+r.paused;r.paused=0}else r.paused=Math.max(0,r.end-Date.now());render()},
   rtSkip:()=>{rtEnd()},
-  fx:()=>{commitBuf();saveEd();ui.fo=false;ui.kp=false;ui.ed=null;render()},
+  fx:()=>{ui.undo=null;commitBuf();saveEd();ui.fo=false;ui.kp=false;ui.ed=null;render()},
   fed:(d)=>{commitBuf();saveEd();ui.ed.f=d.f;ui.buf='';ui.fresh=true;ui.kp=true;render()},
   fpm:(d)=>{commitBuf();ui.ed.f=d.f;ui.kp=false;A.key({v:d.v});saveEd()},
-  fdone:()=>{const i=ui.ed.i;commitBuf();ui.kp=false;A.check({i});if(ui.fo)A.focus()},
+  fdone:()=>{const i=ui.ed.i;ui.undo={t:'set',ei:ui.ei,i};commitBuf();ui.kp=false;A.check({i});if(ui.fo)A.focus()},
   addSet:()=>{const s=curS();const e=s.ex[ui.ei];e.n=Math.max(e.n,e.sets.length)+1;touchS(s);ui.keepScroll=true;render()},
   delSet:()=>{const s=curS();const e=s.ex[ui.ei];const i=ui.ed.i;const had=i<e.sets.length;if(had)e.sets.splice(i,1);if(e.n>1&&(!had||e.n>e.sets.length))e.n--;ui.ed=null;touchS(s);ui.keepScroll=true;render()},
   warm:()=>{const s=curS();const e=s.ex[ui.ei];e.wu=!e.wu;touchS(s);if(e.wu&&!s.end)startRest(60);ui.keepScroll=true;render()},
