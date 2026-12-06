@@ -115,6 +115,11 @@ h1{font:600 30px/1.12 var(--hf);letter-spacing:-.02em}
 .tog:after{content:'';position:absolute;left:2px;top:2px;width:27px;height:27px;border-radius:14px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:left .2s}
 .tog.on{background:var(--acc)}.tog.on:after{left:22px}
 .note{font-size:13px;color:var(--mut);line-height:1.45;margin-top:8px}
+.bd{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:3px;font-size:12px;color:#6F6152;font-weight:600}
+.fbar{margin-top:12px}.fbar .pill{min-height:36px}
+.uc{font-size:10px;color:var(--mut);font-weight:600}
+.ul{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);width:100%;text-align:left;font-size:15px}.ul:last-child{border:0}
+.ul .em{font-size:22px}.ul .plus{width:28px;height:28px;border-radius:14px;background:var(--soft);color:var(--acc);font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
 </style>
 </head>
 <body>
@@ -125,6 +130,11 @@ h1{font:600 30px/1.12 var(--hf);letter-spacing:-.02em}
 const R=D.r,I=D.i; // I[id]=[name,urdu,aisle,emoji,pick,staple]
 R.forEach((r,k)=>{r.id=r.n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');r.k=k});
 const BYID=Object.fromEntries(R.map(r=>[r.id,r]));
+const USE={};R.forEach(r=>{r.key=[...new Set(r.i.map(x=>x[0]).filter(id=>I[id][5]!==1))];r.key.forEach(id=>USE[id]=(USE[id]||0)+1)});
+const COMMON=new Set(Object.keys(USE).filter(id=>USE[id]>=8));
+const SPECIAL=new Set(['tahini','coconutmilk','riceflour','daliya','broccoli','khoya','whey','tuna','prawns','mushroom','creamcheese','sabudana','cashews','zucchini','milkpowder','jelly','custard','condensed']);
+R.forEach(r=>{r.special=r.key.filter(id=>SPECIAL.has(id));if(r.key.length<=3)r.tg.push('few');if(r.key.every(id=>COMMON.has(id)))r.tg.push('everyday')});
+const FIL=[['quick','⚡ Under 30 min',r=>r.m<=30],['easy','👌 Easy',r=>r.e==='Easy'],['gym','💪 Gym-friendly',r=>r.tg.includes('gym')],['veg','🌱 Veg',r=>r.tg.includes('veg')],['few','🧺 Few ingredients',r=>r.tg.includes('few')],['everyday','🏠 Everyday ingredients',r=>r.tg.includes('everyday')],['nospecial','No special items',r=>!r.special.length],['freezer','❄️ Freezes well',r=>r.tg.includes('freezer')]];
 const TINT=['#F7E6CF','#F3D9CF','#E4E7D6','#EADFD3','#F1E2D9','#E6E0EE'];
 const tint=r=>{let h=0;for(const c of r.id)h=(h*31+c.charCodeAt(0))>>>0;return TINT[h%TINT.length]};
 const MEALS=[
@@ -140,7 +150,10 @@ const TIMES=[
  {k:'any',em:'🍽️',n:'Any time',d:'Show me everything',f:()=>true}];
 const CUI={afghan:['Afghan','🇦🇫'],arabic:['Arabic','🌙'],turkish:['Turkish','🇹🇷'],persian:['Persian','🌹'],southindian:['South Indian','🥥'],srilankan:['Sri Lankan','🌴'],chinese:['Pak-Chinese','🥡'],italian:['Italian','🍝'],bowl:['Protein bowls','💪']};
 const cuis=r=>r.tg.find(t=>CUI[t]);
-const PICKS=['Popular','Meat','Veggies','Dairy','Daal','Grains','Fruit'];
+const PICKS=['Popular','All','Meat','Veggies','Dairy','Daal','Grains','Fruit','Pantry'];
+const AISLECAT={Meat:'Meat',Sabzi:'Veggies',Fruit:'Fruit',Dairy:'Dairy',Bakery:'Grains',Pantry:'Pantry'};
+const icat=id=>I[id][4]||AISLECAT[I[id][2]]||'Pantry';
+const PICKABLE=Object.keys(I).filter(id=>USE[id]).sort((a,b)=>USE[b]-USE[a]);
 const POPULAR=['chicken','beef','mince','mutton','egg','tomato','onion','potato','spinach','yogurt','rice','chickpeas','peas','capsicum','paneer','daalmasoor'];
 // ---------- storage
 const ls=(k,d)=>{try{const v=localStorage.getItem('kt_'+k);return v?JSON.parse(v):d}catch(e){return d}};
@@ -152,7 +165,9 @@ let week=ls('week',null);
 function freshWeek(start){return{start:iso(start),days:Array.from({length:7},()=>({p:defPeople,m:[]}))}}
 if(!week)week=freshWeek(weekStart());
 // ---------- state
-const S={tab:'cook',stack:[],meal:null,time:null,gym:false,q:'',pick:'Popular',sheet:null};
+const S={tab:'cook',stack:[],meal:null,time:null,q:'',pick:'Popular',sheet:null,f:[],iq:''};
+const applyF=l=>l.filter(r=>S.f.every(k=>FIL.find(x=>x[0]===k)[2](r)));
+const fbar=(skip)=>`<div class="seg fbar">${S.f.length?'<button class="pill ink" data-fclear>✕ Clear</button>':''}${FIL.filter(f=>!(skip||[]).includes(f[0])).map(f=>`<button class="pill ${S.f.includes(f[0])?'on':''}" data-f="${f[0]}">${f[1]}</button>`).join('')}</div>`;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const IC={back:'<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',search:'<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',x:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',share:'<svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/></svg>'};
@@ -178,15 +193,17 @@ function back(){S.stack.pop();render(true)}
 function setTab(t){S.tab=t;S.stack=[];render(true)}
 function cur(){return S.stack[S.stack.length-1]||{v:S.tab}}
 // ---------- filters
-function filtered(){return R.filter(r=>(S.meal==='main'?(r.t==='main'):r.t===S.meal)&&TIMES.find(t=>t.k===S.time).f(r)&&(!S.gym||r.tg.includes('gym')))}
+function filtered(){return applyF(R.filter(r=>r.t===S.meal&&TIMES.find(t=>t.k===S.time).f(r)))}
+function qresHTML(){const l=applyF(search(S.q));return `<div style="margin-top:-6px">${fbar()}</div><div style="margin-top:12px">`+(l.length?`<div class="gl" style="margin:0 0 8px">${l.length} ${l.length===1?'recipe':'recipes'}</div>`+l.slice(0,60).map(r=>card(r)).join(''):'<div class="empty">No recipes match that.</div>')+'</div>'}
 function search(q){q=q.trim().toLowerCase();if(!q)return[];const ws=q.split(/\s+/);
  return R.map(r=>{const hay=(r.n+' '+r.u+' '+r.i.map(x=>I[x[0]][0]).join(' ')).toLowerCase();let s=0;for(const w of ws){if(r.n.toLowerCase().includes(w))s+=3;else if(hay.includes(w))s+=1;else return null}return[s,r]}).filter(Boolean).sort((a,b)=>b[0]-a[0]).map(x=>x[1])}
 function keyIngs(r){return [...new Set(r.i.map(x=>x[0]).filter(id=>!isStaple(id)))]}
 function pantryMatches(){if(!pantry.length)return[];const have=new Set(pantry);
- return R.map(r=>{const k=keyIngs(r);const miss=k.filter(id=>!have.has(id));const used=k.length-miss.length;return{r,miss,used}})
+ return applyF(R).map(r=>{const k=r.key;const miss=k.filter(id=>!have.has(id));const used=k.length-miss.length;return{r,miss,used}})
   .filter(x=>x.used>0&&x.miss.length<=2).sort((a,b)=>a.miss.length-b.miss.length||b.used-a.used)}
 // ---------- components
-function card(r,extra){const g=r.tg.includes('gym');return `<button class="card" data-open="${r.id}"><span class="em" style="background:${tint(r)}">${r.em}</span><div style="flex:1"><b>${esc(r.n)}</b><span class="ur">${esc(r.u)}</span><div class="meta">${cuis(r)?`<span>${CUI[cuis(r)][1]} ${CUI[cuis(r)][0]}</span>`:''}<span>⏱ ${fmtTime(r.m)}</span><span>${r.e}</span>${g?`<span class="p">${r.nu[1]} g protein</span>`:`<span>${r.nu[0]} kcal</span>`}</div>${extra||''}</div></button>`}
+function card(r,extra){const g=r.tg.includes('gym');return `<button class="card" data-open="${r.id}"><span class="em" style="background:${tint(r)}">${r.em}</span><div style="flex:1"><b>${esc(r.n)}</b><span class="ur">${esc(r.u)}</span><div class="meta">${cuis(r)?`<span>${CUI[cuis(r)][1]} ${CUI[cuis(r)][0]}</span>`:''}<span>⏱ ${fmtTime(r.m)}</span><span>${r.e}</span>${g?`<span class="p">${r.nu[1]} g protein</span>`:`<span>${r.nu[0]} kcal</span>`}</div>${badges(r)}${extra||''}</div></button>`}
+function badges(r){const b=[];if(r.tg.includes('few'))b.push('🧺 Few ingredients');if(r.tg.includes('everyday'))b.push('🏠 Everyday');if(r.special.length)b.push('✦ Needs '+r.special.map(id=>shortName(id).toLowerCase()).join(', '));return b.length?`<div class="bd">${b.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}
 const TABS=[['cook','Cook','<path d="M4 11l8-7 8 7v9H4z"/>'],['kitchen','My Kitchen','<path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 016 0"/>'],['week','Week','<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/>'],['saved','Saved','<path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/>']];
 const tabbar=()=>`<nav class="tab">${TABS.map(t=>`<button class="${S.tab===t[0]?'on':''}" data-tab="${t[0]}"><svg viewBox="0 0 24 24">${t[2]}</svg>${t[1]}</button>`).join('')}</nav>`;
 // ---------- views
@@ -195,38 +212,49 @@ V.cook=()=>{const res=S.q?search(S.q):null;
  return `<div class="main"><div class="top"><span class="mut" style="font-weight:600;font-size:15px">${R.length} recipes</span><button class="lk" data-act="surprise">Surprise me</button></div>
  <h1 style="margin-top:4px">What are you<br>cooking?</h1>
  <label class="srch">${IC.search}<input id="q" type="search" placeholder="Search karahi, daal, chicken…" value="${esc(S.q)}" autocomplete="off"></label>
- <div id="qres" style="margin-top:14px">${res?(res.length?res.slice(0,40).map(r=>card(r)).join(''):'<div class="empty">No recipes match that.</div>'):
+ <div id="qres" style="margin-top:14px">${res?qresHTML():
  MEALS.map(m=>`<button class="big" data-meal="${m.k}"><span class="em" style="background:${TINT[MEALS.indexOf(m)%6]}">${m.em}</span><div><b>${m.n}</b><small>${m.d}</small></div><span class="arr">›</span></button>`).join('')+
  `<button class="big" data-world="all"><span class="em" style="background:#E6E0EE">🌍</span><div><b>World kitchen</b><small>Afghan, Arabic, Turkish, Italian, bowls</small></div><span class="arr">›</span></button><button class="big dark" data-tab="kitchen"><span class="em">🧺</span><div><b>Use what I have</b><small>Pick ingredients</small></div><span class="arr">›</span></button>`}</div></div>${tabbar()}`};
-V.time=()=>{const m=MEALS.find(x=>x.k===S.meal);const base=R.filter(r=>r.t===S.meal&&(!S.gym||r.tg.includes('gym')));
+V.time=()=>{const m=MEALS.find(x=>x.k===S.meal);const base=applyF(R.filter(r=>r.t===S.meal));
  return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><span class="mut" style="font-weight:600">${m.em} ${m.n}</span><span style="width:42px"></span></div>
  <div class="step"><i class="on"></i><i class="on"></i></div>
  <h1 style="margin-top:18px">How much time<br>do you have?</h1><div style="margin-top:16px">
  ${TIMES.map(t=>`<button class="big" data-time="${t.k}"><span class="em" style="background:${TINT[TIMES.indexOf(t)]}">${t.em}</span><div><b>${t.n}</b><small>${t.d} · ${base.filter(t.f).length} dishes</small></div><span class="arr">›</span></button>`).join('')}
- <button class="big" data-act="gym" style="margin-top:6px"><div style="flex:1"><b style="font-size:16px">💪 Only gym-friendly</b><small>High protein, not too oily</small></div><span class="tog ${S.gym?'on':''}"></span></button>
+ <div class="gl" style="margin-top:16px">Narrow it down (optional)</div>${fbar(['quick'])}
  </div></div>${tabbar()}`};
 V.results=()=>{const list=filtered();const m=MEALS.find(x=>x.k===S.meal),t=TIMES.find(x=>x.k===S.time);
  return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><button class="lk" data-act="restart">Start over</button></div>
  <h1 style="margin-top:8px">${list.length} ${t.k==='any'?'':t.n.toLowerCase()+' '}${list.length===1?'dish':'dishes'}</h1>
- <div class="sum"><span class="pill">${m.em} ${m.n}</span><button class="pill" data-back>${t.em} ${t.n}</button><button class="pill ${S.gym?'on':''}" data-act="gym2">💪 Gym-friendly</button></div>
- <div style="margin-top:16px">${list.length?list.map(r=>card(r)).join(''):'<div class="empty"><span class="em">🍽️</span>Nothing here yet. Try another time option.</div>'}</div></div>${tabbar()}`};
-V.world=()=>{const w=S.world||'all';const list=R.filter(r=>w==='all'?cuis(r):r.tg.includes(w));
+ <div class="sum"><span class="pill">${m.em} ${m.n}</span><button class="pill" data-back>${t.em} ${t.n} ✎</button></div>${fbar()}
+ <div style="margin-top:16px">${list.length?list.map(r=>card(r)).join(''):'<div class="empty"><span class="em">🍽️</span>Nothing matches. Try removing a filter.</div>'}</div></div>${tabbar()}`};
+V.world=()=>{const w=S.world||'all';const list=applyF(R.filter(r=>w==='all'?cuis(r):r.tg.includes(w)));
  return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><span></span></div>
  <h1 style="margin-top:6px">World kitchen</h1><p class="mut" style="font-size:15px;margin-top:4px">Flavours that suit a Pakistani palate.</p>
  <div class="seg"><button class="pill ${w==='all'?'ink':''}" data-world="all">All</button>${Object.entries(CUI).map(([k,v])=>`<button class="pill ${w===k?'ink':''}" data-world="${k}">${v[1]} ${v[0]}</button>`).join('')}</div>
- <div style="margin-top:14px">${list.map(r=>card(r)).join('')}</div></div>${tabbar()}`};
-V.kitchen=()=>{const ids=S.pick==='Popular'?POPULAR:Object.keys(I).filter(k=>I[k][4]===S.pick);const n=pantryMatches().length;
- return `<div class="main"><div class="top"><span></span>${pantry.length?'<button class="lk" data-act="clearp">Clear</button>':''}</div>
+ ${fbar()}<div style="margin-top:14px">${list.length?list.map(r=>card(r)).join(''):'<div class="empty">Nothing matches. Try removing a filter.</div>'}</div></div>${tabbar()}`};
+V.kitchen=()=>{const iq=S.iq.trim().toLowerCase();
+ let ids=iq?PICKABLE.filter(id=>(I[id][0]+' '+I[id][1]).toLowerCase().includes(iq)):S.pick==='Popular'?POPULAR:S.pick==='All'?PICKABLE:PICKABLE.filter(id=>icat(id)===S.pick);
+ const n=pantryMatches().length;
+ return `<div class="main"><div class="top"><span class="mut" style="font-weight:600;font-size:15px">${pantry.length?pantry.length+' picked':PICKABLE.length+' ingredients'}</span>${pantry.length?'<button class="lk" data-act="clearp">Clear</button>':''}</div>
  <h1>What do you have?</h1><p class="mut" style="font-size:15px;margin-top:6px">Tap ingredients. We'll show what you can cook.</p>
- <div class="seg">${PICKS.map(p=>`<button class="pill ${S.pick===p?'ink':''}" data-pick="${p}">${p}</button>`).join('')}</div>
- <div class="ig">${ids.map(id=>`<button class="i ${pantry.includes(id)?'on':''}" data-ing="${id}"><span class="em">${I[id][3]}</span>${esc(shortName(id))}</button>`).join('')}</div>
- <p class="note" style="text-align:center;margin-top:16px">Salt, oil, everyday masalas, ginger, garlic, green chillies and herbs are already counted.</p></div>
+ <label class="srch">${IC.search}<input id="iq" type="search" placeholder="Find an ingredient (English or Urdu)" value="${esc(S.iq)}" autocomplete="off"></label>
+ <div id="kbody">${kbody(ids,iq)}</div></div>
  <div class="foot"><button class="btn" data-act="pantryres" ${pantry.length?'':'disabled'}>${pantry.length?`Show ${n} dishes`:'Pick at least one'}</button></div>${tabbar()}`};
+function kbody(ids,iq){const un=unlocks();
+ return `${iq?'':`<div class="seg">${PICKS.map(p=>`<button class="pill ${S.pick===p?'ink':''}" data-pick="${p}">${p}</button>`).join('')}</div>`}
+ <div class="ig">${ids.map(id=>`<button class="i ${pantry.includes(id)?'on':''}" data-ing="${id}"><span class="em">${I[id][3]}</span>${esc(shortName(id))}<small class="uc">${USE[id]}</small></button>`).join('')||'<div class="empty" style="grid-column:1/-1">No ingredient by that name.</div>'}</div>
+ <p class="note" style="text-align:center;margin-top:14px">Salt, oil, everyday masalas, ginger, garlic, green chillies and herbs are always counted as available.</p>
+ ${un.length?`<div class="gl" style="margin-top:22px;color:var(--ink)">${pantry.length?'Add one of these to unlock more':'Most useful ingredients'}</div><p class="note" style="margin-top:2px">${pantry.length?'Each one makes more dishes fully cookable with what you already have.':'These appear in the most recipes.'}</p>
+ <div class="il" style="margin-top:8px">${un.map(([id,c])=>`<button class="ul" data-ing="${id}"><span class="em">${I[id][3]}</span><span style="flex:1">${esc(I[id][0])}</span><span class="acc" style="font-weight:700">+${c} ${pantry.length?'recipes':''}</span><span class="plus">+</span></button>`).join('')}</div>`:''}`}
+function unlocks(){const have=new Set(pantry);
+ if(!pantry.length)return PICKABLE.slice(0,8).map(id=>[id,USE[id]]);
+ const gain={};R.forEach(r=>{const miss=r.key.filter(id=>!have.has(id));if(miss.length===1)gain[miss[0]]=(gain[miss[0]]||0)+1});
+ return Object.entries(gain).sort((a,b)=>b[1]-a[1]).slice(0,8)}
 function shortName(id){let n=I[id][0].replace(/ \(.*\)/,'').replace(/^(Safaid|Band) /,'').replace(', boneless','').replace(', bone-in','').replace(', with bone','');return n.charAt(0).toUpperCase()+n.slice(1)}
 V.pantryres=()=>{const ms=pantryMatches();const now=ms.filter(x=>!x.miss.length),one=ms.filter(x=>x.miss.length===1),two=ms.filter(x=>x.miss.length===2);
  const sec=(t,a)=>a.length?`<div class="gl">${t} · ${a.length}</div><div style="margin-top:8px">${a.map(x=>card(x.r,x.miss.length?`<div class="meta"><span class="miss">Need: ${x.miss.map(id=>esc(shortName(id).toLowerCase())).join(', ')}</span></div>`:`<div class="meta"><span class="have">✓ You have everything</span></div>`)).join('')}</div>`:'';
  return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><span></span></div>
- <h1 style="margin-top:6px">You can make</h1><div class="sum">${pantry.map(id=>`<span class="pill">${I[id][3]} ${esc(shortName(id))}</span>`).join('')}</div>
+ <h1 style="margin-top:6px">You can make</h1><div class="sum">${pantry.map(id=>`<span class="pill">${I[id][3]} ${esc(shortName(id))}</span>`).join('')}</div>${fbar()}
  ${ms.length?sec('Make it now',now)+sec('Missing one item',one)+sec('Missing two items',two):'<div class="empty"><span class="em">🧺</span>No close matches. Add a few more ingredients.</div>'}</div>${tabbar()}`};
 V.recipe=a=>{const r=BYID[a.id];const ppl=a.p||r.s;const f=ppl/r.s;const sv=saved.includes(r.id);
  const main=r.i.filter(x=>!isStaple(x[0])),st=r.i.filter(x=>isStaple(x[0]));
@@ -234,12 +262,12 @@ V.recipe=a=>{const r=BYID[a.id];const ppl=a.p||r.s;const f=ppl/r.s;const sv=save
  const yt='https://www.youtube.com/results?search_query='+encodeURIComponent(r.n+' recipe');
  return `<div class="main"><div class="top"><button class="ib" data-back>${IC.back}</button><button class="ib" data-act="save" aria-label="Save">${sv?'❤️':'🤍'}</button></div>
  <div style="display:flex;gap:14px;align-items:center;margin-top:10px"><span style="width:76px;height:76px;border-radius:22px;background:${tint(r)};display:flex;align-items:center;justify-content:center;font-size:44px;flex:none">${r.em}</span>
- <div><div style="display:flex;gap:6px;flex-wrap:wrap">${r.tg.includes('gym')?'<span class="tg g">💪 GYM-FRIENDLY</span>':''}${cuis(r)?`<span class="tg">${CUI[cuis(r)][0].toUpperCase()}</span>`:''}${r.tg.includes('veg')?'<span class="tg">VEG</span>':''}${r.tg.includes('freezer')?'<span class="tg">FREEZES WELL</span>':''}</div>
+ <div><div style="display:flex;gap:6px;flex-wrap:wrap">${r.tg.includes('gym')?'<span class="tg g">💪 GYM-FRIENDLY</span>':''}${cuis(r)?`<span class="tg">${CUI[cuis(r)][0].toUpperCase()}</span>`:''}${r.tg.includes('veg')?'<span class="tg">VEG</span>':''}${r.tg.includes('freezer')?'<span class="tg">FREEZES WELL</span>':''}${r.tg.includes('few')?'<span class="tg">FEW INGREDIENTS</span>':''}${r.tg.includes('everyday')?'<span class="tg">EVERYDAY INGREDIENTS</span>':''}</div>
  <h1 style="font-size:27px;margin-top:6px">${esc(r.n)}</h1><div class="mut" style="font-size:16px;margin-top:2px">${esc(r.u)}</div></div></div>
  <div class="facts"><div><b>${fmtTime(r.m)}</b><small>total</small></div><div><b>${r.e}</b><small>effort</small></div><div><b>${r.nu[0]}</b><small>kcal</small></div><div><b class="acc">${r.nu[1]} g</b><small>protein</small></div></div>
  <div class="serv"><div><b>Cooking for</b><small>Quantities update</small></div><div class="stp"><button data-ppl="-1" aria-label="Fewer">−</button><b>${ppl}</b><button data-ppl="1" aria-label="More">+</button></div></div>
  <div class="row" style="margin-top:22px"><span class="h2">Ingredients</span><span class="mut" style="font-size:14px">for ${ppl} ${ppl===1?'person':'people'}</span></div>
- <div class="il">${main.map(line).join('')}</div>
+ <div class="il">${main.map(line).join('')}</div>${r.special.length?`<p class="note">✦ Special item${r.special.length>1?'s':''}: ${r.special.map(id=>esc(I[id][0])).join(', ')}. Bigger supermarkets usually stock ${r.special.length>1?'these':'this'}.</p>`:''}
  ${st.length?`<div class="gl" style="margin-top:14px">Masalas and basics</div><div class="il st">${st.map(line).join('')}</div>`:''}
  <div class="h2" style="margin-top:24px">Method</div>
  <div class="ms" style="margin-top:4px">${r.st.map((s,i)=>`<div><i>${i+1}</i><span>${esc(s)}</span></div>`).join('')}</div>
@@ -288,27 +316,28 @@ V.grocery=()=>{const it=groceryItems();const ck=checked[week.start]||{};const me
  </div><div class="foot" style="display:flex;gap:10px"><button class="btn2" data-act="gshare">Share</button><button class="btn" data-act="gcopy">Copy to Notes</button></div>`};
 function groceryText(){const it=groceryItems().filter(x=>!x.st);const ck=checked[week.start]||{};
  let t='Grocery list · '+weekLabel()+'\n';for(const A of AISLES){const g=it.filter(x=>x.a===A&&!ck[x.id]);if(!g.length)continue;t+='\n'+A+'\n'+g.map(x=>x.n+(x.q?' – '+x.q:'')).join('\n')+'\n'}return t.trim()}
-V.saved=()=>{const list=saved.map(id=>BYID[id]).filter(Boolean);
+V.saved=()=>{const all=saved.map(id=>BYID[id]).filter(Boolean),list=applyF(all);
  return `<div class="main"><div class="top"></div><h1>Saved</h1>
- <div style="margin-top:16px">${list.length?list.map(r=>card(r)).join(''):'<div class="empty"><span class="em">🤍</span>Tap the heart on any recipe to keep it here.</div>'}</div></div>${tabbar()}`};
+ ${all.length?fbar():''}<div style="margin-top:16px">${list.length?list.map(r=>card(r)).join(''):all.length?'<div class="empty">Nothing matches. Try removing a filter.</div>':'<div class="empty"><span class="em">🤍</span>Tap the heart on any recipe to keep it here.</div>'}</div></div>${tabbar()}`};
 // ---------- sheets
 function sheetAdd(id){return `<div class="sheet" data-close><div class="sh"><div class="grab"></div><div class="row"><span class="h2">Add to which day?</span><button class="ib" data-close>${IC.x}</button></div>
  <div class="days">${week.days.map((d,i)=>`<button data-to-day="${i}"><span>${DN[i].slice(0,3)}</span><b>${dayDate(i).getDate()}</b></button>`).join('')}</div>
  <p class="note" style="margin-top:12px">Quantities will be worked out for each day's number of people.</p></div></div>`}
-function sheetPick(i){const res=S.pq?search(S.pq):R.filter(r=>r.t===(S.pt||'main'));
+function sheetPick(i){const res=applyF(S.pq?search(S.pq):R.filter(r=>r.t===(S.pt||'main')));
  return `<div class="sheet" data-close><div class="sh" style="height:88%"><div class="grab"></div><div class="row"><span class="h2">${DN[i]}</span><button class="ib" data-close>${IC.x}</button></div>
  <label class="srch" style="margin-top:12px">${IC.search}<input id="pq" type="search" placeholder="Search recipes" value="${esc(S.pq||'')}" autocomplete="off"></label>
  <div class="seg" style="margin-top:10px">${MEALS.map(m=>`<button class="pill ${(S.pt||'main')===m.k&&!S.pq?'ink':''}" data-pt="${m.k}">${m.em} ${m.n}</button>`).join('')}</div>
- <div class="scroll" id="pres" style="margin-top:12px">${res.slice(0,80).map(r=>card(r).replace('data-open=','data-pickto=')).join('')}</div></div></div>`}
+ ${fbar()}<div class="scroll" id="pres" style="margin-top:12px">${res.slice(0,80).map(r=>card(r).replace('data-open=','data-pickto=')).join('')}</div></div></div>`}
 // ---------- render
 let lastScroll={};
 function render(reset){const c=cur();const key=c.v+(c.id||'');
  const m=document.querySelector('.main');if(m&&!reset)lastScroll[key]=m.scrollTop;
  let h=V[c.v](c);if(S.sheet)h+=S.sheet.t==='add'?sheetAdd(S.sheet.id):sheetPick(S.sheet.i);
  $('#app').innerHTML=h;const nm=document.querySelector('.main');if(nm)nm.scrollTop=reset?0:(lastScroll[key]||0);bindInputs()}
-function bindInputs(){const q=$('#q');if(q)q.oninput=()=>{S.q=q.value;const r=S.q?search(S.q):null;
-  $('#qres').innerHTML=r?(r.length?r.slice(0,40).map(x=>card(x)).join(''):'<div class="empty">No recipes match that.</div>'):'';if(!S.q)render()}
- const pq=$('#pq');if(pq)pq.oninput=()=>{S.pq=pq.value;const res=S.pq?search(S.pq):R.filter(r=>r.t===(S.pt||'main'));$('#pres').innerHTML=res.slice(0,80).map(r=>card(r).replace('data-open=','data-pickto=')).join('')}}
+function bindInputs(){const iqi=$('#iq');if(iqi)iqi.oninput=()=>{S.iq=iqi.value;const iq=S.iq.trim().toLowerCase();const ids=iq?PICKABLE.filter(id=>(I[id][0]+' '+I[id][1]).toLowerCase().includes(iq)):S.pick==='Popular'?POPULAR:S.pick==='All'?PICKABLE:PICKABLE.filter(id=>icat(id)===S.pick);$('#kbody').innerHTML=kbody(ids,iq)};
+const q=$('#q');if(q)q.oninput=()=>{S.q=q.value;const r=S.q?search(S.q):null;
+  if(!S.q){render();return}$('#qres').innerHTML=qresHTML()}
+ const pq=$('#pq');if(pq)pq.oninput=()=>{S.pq=pq.value;const res=applyF(S.pq?search(S.pq):R.filter(r=>r.t===(S.pt||'main')));$('#pres').innerHTML=res.slice(0,80).map(r=>card(r).replace('data-open=','data-pickto=')).join('')}}
 function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;$('#app').appendChild(e);setTimeout(()=>e.remove(),1800)}
 function saveWeek(){ss('week',week)}
 function fill(){const used=new Set(week.days.flatMap(d=>d.m));const pool=R.filter(r=>r.t==='main'&&r.m<=90&&!used.has(r.id));
@@ -318,8 +347,10 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-clo
  if(d.close!==undefined){S.sheet=null;S.pq='';render();return}
  if(d.tab){setTab(d.tab);return}
  if(d.back!==undefined){back();return}
+ if(d.f){S.f=S.f.includes(d.f)?S.f.filter(x=>x!==d.f):[...S.f,d.f];render();return}
+ if(d.fclear!==undefined){S.f=[];render();return}
  if(d.world){S.world=d.world;if(cur().v==='world')render(true);else go('world');return}
- if(d.meal){S.meal=d.meal;S.gym=false;go('time');return}
+ if(d.meal){S.meal=d.meal;go('time');return}
  if(d.time){S.time=d.time;go('results');return}
  if(d.open){go('recipe',{id:d.open,p:d.ppl0?+d.ppl0:null});return}
  if(d.pick){S.pick=d.pick;render();return}
@@ -334,9 +365,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-clo
  if(d.ck){const ck=checked[week.start]||(checked[week.start]={});ck[d.ck]=!ck[d.ck];ss('checked',checked);render();return}
  const a=d.act;if(!a)return;
  if(a==='surprise'){const pool=R.filter(r=>r.t==='main'&&r.m<=60);go('recipe',{id:pool[Math.floor(Math.random()*pool.length)].id});return}
- if(a==='gym'){S.gym=!S.gym;render();return}
- if(a==='gym2'){S.gym=!S.gym;render();return}
- if(a==='restart'){S.stack=[];S.tab='cook';render(true);return}
+ if(a==='restart'){S.f=[];S.stack=[];S.tab='cook';render(true);return}
  if(a==='clearp'){pantry=[];ss('pantry',pantry);render();return}
  if(a==='pantryres'){go('pantryres');return}
  if(a==='save'){const id=cur().id;saved=saved.includes(id)?saved.filter(x=>x!==id):[id,...saved];ss('saved',saved);render();toast(saved.includes(id)?'Saved':'Removed from saved');return}
