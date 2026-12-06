@@ -474,7 +474,7 @@ function focusV(){const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const t=tg
   <div class="main" style="display:flex;flex-direction:column;gap:14px;padding-top:10px">
    <div style="display:flex;gap:5px">${dots}</div>
    ${ui.rest?'<div class="s" style="font-size:13px;font-weight:700;letter-spacing:.06em;margin-bottom:-10px">UP NEXT</div>':''}
-   <div><h1 style="font-size:${X.n.length>18?26:32}px;font-weight:700;letter-spacing:-.03em;margin:4px 0 0;line-height:1.15">${esc(X.n)}</h1>
+   <div><div style="display:flex;align-items:flex-start;gap:8px"><h1 style="flex:1;font-size:${X.n.length>18?26:32}px;font-weight:700;letter-spacing:-.03em;margin:4px 0 0;line-height:1.15">${esc(X.n)}</h1><button class="ib" style="flex:none" data-a="exInfo" data-v="how" aria-label="Form guide and video">${ic('info',20)}</button><button class="ib" style="flex:none" data-a="exInfo" data-v="swap" aria-label="Swap exercise">${ic('swap',20)}</button></div>
    <div class="s" style="font-size:15px;margin-top:6px">Target ${e.lo}${e.hi>e.lo?'–'+e.hi:''}${X.eq==='t'?' s':' reps'}${X.U?' per side':''}${last?' · Last time '+last:''}</div>
    ${i===0&&!work(e).length&&!ui.rest?`<div style="font-size:15px;line-height:1.4;margin-top:8px">${ic('info',14)} ${esc(X.cue[0])}</div>`:''}</div>
 
@@ -696,14 +696,14 @@ const A={
   closeSheet:()=>{ui.sheet=null;ui.swapSel=null;ui.always=false;render()},
   goEx:(d)=>{const i=+d.i;const s=curS();if(i>=0&&s.ex[i]){ui.ei=i;ui.ed=null;ui.sheet=null;render();const m=$('.main');if(m)m.scrollTop=0}},
   list:()=>{ui.ed=null;ui.sheet={k:'list'};render()},
-  exInfo:(d)=>{ui.ed=null;ui.swapTab=d.v;ui.swapSel=null;ui.always=false;ui.sheet={k:'ex'};render()},
+  exInfo:(d)=>{if(!ui.fo)ui.ed=null;ui.kp=false;ui.swapTab=d.v;ui.swapSel=null;ui.always=false;ui.sheet={k:'ex'};render()},
   swapTab:(d)=>{ui.swapTab=d.v;render()},
   swapSel:(d)=>{ui.swapSel=d.v;render()},
   always:()=>{ui.always=!ui.always;render()},
   doSwap:()=>{const s=curS();const e=s.ex[ui.ei];const sel=ui.swapSel||e.id;
     if(ui.always){if(sel===e.slot)delete set().pref[e.slot];else set().pref[e.slot]=sel;touchM()}
     if(sel!==e.id){if(work(e).length){const ne={slot:e.slot,id:sel,n:Math.max(1,e.n-work(e).length),lo:e.lo,hi:e.hi,sets:[],ss:false,wu:false,note:''};e.n=work(e).length;e.sets=e.sets.filter(x=>x&&x.done);s.ex.splice(ui.ei+1,0,ne);ui.ei++}else{e.id=sel;e.sets=[];e.wu=false}touchS(s)}
-    ui.sheet=null;ui.swapSel=null;ui.always=false;toast(sel===e.id&&!ui.always?'Saved':'Swapped to '+EX[sel].n)},
+    ui.sheet=null;ui.swapSel=null;ui.always=false;toast(sel===e.id&&!ui.always?'Saved':'Swapped to '+EX[sel].n);if(ui.fo){ui.ed=null;A.focus()}},
   edit:(d)=>{const s=curS();const e=s.ex[ui.ei];const i=+d.i;const t=tgt(e,s);const x=e.sets[i];
     const base=ui.ed&&ui.ed.i===i?ui.ed:{w:x?x.w:t.w,r:x?x.r:(t.reps[Math.min(i,t.reps.length-1)]||e.lo)};
     commitBuf();ui.fo=!!d.fo;ui.ed={i,f:d.f,w:ui.ed&&ui.ed.i===i?ui.ed.w:base.w,r:ui.ed&&ui.ed.i===i?ui.ed.r:base.r};ui.buf='';ui.fresh=true;ui.keepScroll=true;render()},
