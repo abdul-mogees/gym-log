@@ -352,7 +352,7 @@ function startWorkout(key,opt={}){
   const s={id:'s'+uid(),wk:key,name:W.n,start:Date.now(),end:0,pw,deload,adj:opt.adj||1,ex,u:Date.now()};
   S.sessions[s.id]=s;touchS(s);openWo(s.id);
 }
-function openWo(id){ui.wo=id;const s=S.sessions[id];if(!s.end){wake();setTimeout(()=>{if(curS()&&!ui.sheet)A.focus()},0)}ui.ei=Math.max(0,s.ex.findIndex(e=>!e.skip&&work(e).length<e.n));if(ui.ei<0)ui.ei=0;ui.ed=null;render()}
+function openWo(id){ui.wo=id;const s=S.sessions[id];if(!s.end){wake();if(!s.wd&&!s.ex.some(e=>work(e).length)){ui.rt={k:'pre',wk:s.wk,i:-1}}else setTimeout(()=>{if(curS()&&!ui.sheet)A.focus()},0)}ui.ei=Math.max(0,s.ex.findIndex(e=>!e.skip&&work(e).length<e.n));if(ui.ei<0)ui.ei=0;ui.ed=null;render()}
 const curS=()=>ui.wo&&S.sessions[ui.wo];
 
 /* rest timer */
@@ -369,7 +369,8 @@ function applyTheme(){document.body.classList.toggle('light',set().theme==='ligh
 function render(){
   const app=$('#app');const sc=app.querySelector('.main');const keep=sc?sc.scrollTop:0;
   let h='';
-  if(curS())h=ui.fo&&ui.ed?focusV():woView();
+  if(ui.rt)h=routineV();
+  else if(curS())h=ui.fo&&ui.ed?focusV():woView();
   else h=`<div class="main">${({today:todayV,history:historyV,progress:progressV,body:bodyV,settings:settingsV})[ui.tab]()}</div>${tabBar()}`;
   if(ui.sheet)h+=`<div class="scrim" data-a="closeSheet"><div class="sheet" data-stop="1" role="dialog" aria-modal="true"><div class="grab"></div>${sheetV()}</div></div>`;
   if(ui.toast)h+=`<div class="toast" role="status">${esc(ui.toast)}</div>`;
@@ -457,6 +458,12 @@ function kpV(X){return `<div class="kp">${[1,2,3].map(n=>`<button data-a="key" d
 function focusV(){const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const t=tgt(e,s);const ed=ui.ed;const i=ed.i;const n=Math.max(e.n,e.sets.length);
   const last=t.last&&t.last[i]?(X.eq==='t'?t.last[i].r+' s':(t.last[i].w>0?dW(t.last[i].w)+' '+U():'BW')+' × '+t.last[i].r):'';
   const typing=f=>ui.kp&&ed.f===f&&!ui.fresh;
+  const WA=i===0&&!work(e).length&&X.C&&X.eq!=='bw'&&t.w>0&&!e.wu?warmArr(t.w,X):[];const wn=e.wn||0;const wuOn=WA.length>0&&wn<WA.length&&!ui.kp;
+  const WTIP=['Very light. Smooth, controlled reps to grease the movement.','Moderate. Same depth and form you will use on your work sets.','Getting heavier. Fewer reps, stay crisp, don\'t chase fatigue.','Last primer. Feel the weight, then rest and go to work.'];
+  const wuCard=wuOn?`<div style="background:var(--s1);border-radius:20px;padding:18px 16px;text-align:center"><div class="s" style="font-size:13px;font-weight:700;letter-spacing:.06em">WARM-UP SET ${wn+1} OF ${WA.length}</div>
+   <div style="font-size:56px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin-top:6px">${WA[wn][2]?'Bar':dW(WA[wn][0])+'<span style="font-size:24px"> '+U()+'</span>'}<span class="s" style="font-size:36px"> × </span>${WA[wn][1]}</div>
+   <div class="s" style="font-size:15px;line-height:1.45;margin-top:8px">${WTIP[Math.min(wn+(WA.length<4?(wn?2:0):0),3)]}</div>
+   <div class="s" style="font-size:13px;margin-top:10px">Work sets today: ${dW(t.w)} ${U()}. Warm-ups don't count toward your sets or PRs.</div></div>`:'';
   const wTxt=typing('w')?(ui.buf||'0'):(X.eq==='bw'&&!(ed.w>0)?'BW':dW(ed.w));const rTxt=typing('r')?(ui.buf||'0'):String(ed.r);
   const big=(f,lbl,val,stepL)=>`<div style="background:var(--s1);border-radius:20px;padding:14px 12px;${ui.kp&&ed.f===f?'box-shadow:inset 0 0 0 2px var(--acc)':''}"><div class="s" style="text-align:center;font-size:13px;font-weight:600;letter-spacing:.04em">${lbl}</div>
    <div style="display:flex;align-items:center;gap:10px;margin-top:6px"><button class="k2" style="width:64px;height:64px;border-radius:16px;background:var(--s2);font-size:22px;font-weight:600;flex:none" data-a="fpm" data-f="${f}" data-v="minus" aria-label="Less">−${stepL}</button>
@@ -470,22 +477,46 @@ function focusV(){const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const t=tg
    <div><h1 style="font-size:${X.n.length>18?26:32}px;font-weight:700;letter-spacing:-.03em;margin:4px 0 0;line-height:1.15">${esc(X.n)}</h1>
    <div class="s" style="font-size:15px;margin-top:6px">Target ${e.lo}${e.hi>e.lo?'–'+e.hi:''}${X.eq==='t'?' s':' reps'}${X.U?' per side':''}${last?' · Last time '+last:''}</div>
    ${i===0&&!work(e).length&&!ui.rest?`<div style="font-size:15px;line-height:1.4;margin-top:8px">${ic('info',14)} ${esc(X.cue[0])}</div>`:''}</div>
-   ${i===0&&!work(e).length&&!ui.rest&&X.C&&X.eq!=='bw'&&t.w>0&&!e.wu?`<button data-a="warm" style="display:flex;align-items:center;gap:10px;background:var(--s1);border-radius:16px;padding:12px 14px;text-align:left"><span style="flex:1"><span style="font-weight:600">Warm up first</span><br><span class="s" style="font-size:14px">${warmups(t.w,X)}</span></span><span class="chip" style="background:var(--s2)">Done</span></button>`:''}
+
    ${restCard(e,i,X)}
-   ${X.eq==='t'?'':big('w',X.eq==='bw'?'ADDED '+U().toUpperCase():U().toUpperCase(),wTxt,dW(toKg(step(X))))}
-   ${big('r',X.eq==='t'?'SECONDS':'REPS',rTxt,1)}
+   ${wuOn?wuCard:`${X.eq==='t'?'':big('w',X.eq==='bw'?'ADDED '+U().toUpperCase():U().toUpperCase(),wTxt,dW(toKg(step(X))))}
+   ${big('r',X.eq==='t'?'SECONDS':'REPS',rTxt,1)}`}
   </div>
-  <div style="flex:none">${ui.kp?`<div class="kph"><span class="s">Type ${ed.f==='w'?'weight':X.eq==='t'?'seconds':'reps'}</span></div>${kpV(X)}`:`<div style="padding:10px 16px max(14px,env(safe-area-inset-bottom))"><button class="btn" style="height:68px;font-size:20px;border-radius:20px" data-a="fdone">${ic('chk',22,3)}Complete set</button></div>`}</div></div>`}
+  <div style="flex:none">${ui.kp?`<div class="kph"><span class="s">Type ${ed.f==='w'?'weight':X.eq==='t'?'seconds':'reps'}</span></div>${kpV(X)}`:`<div style="padding:10px 16px max(14px,env(safe-area-inset-bottom))"><button class="btn" style="height:68px;font-size:20px;border-radius:20px" data-a="${wuOn?'wdone':'fdone'}">${ic('chk',22,3)}${wuOn?'Warm-up set done':'Complete set'}</button>${wuOn?`<button class="s" style="width:100%;height:44px;font-weight:600;margin-top:4px" data-a="wskip">Skip warm-up sets</button>`:''}</div>`}</div></div>`}
 function restCard(e,i,X){const r=ui.rest;if(!r)return '';const left=(r.end-Date.now())/1000;
   return `<div style="background:var(--soft2);border-radius:24px;padding:18px 16px 14px;text-align:center;position:relative;overflow:hidden"><div class="bar" id="rb" style="position:absolute;left:0;bottom:0;height:4px;background:var(--acc);width:${Math.max(0,left/r.dur*100)}%"></div>
    <div class="s" style="font-size:13px;font-weight:700;letter-spacing:.06em">REST</div><div id="rt" style="font-size:80px;font-weight:700;letter-spacing:-.03em;line-height:1.05;font-variant-numeric:tabular-nums;color:var(--at)">${left>0?clock(left):'Go'}</div>
    <div style="display:flex;gap:8px;justify-content:center;margin-top:8px"><button class="sm" data-a="rest" data-v="-15">−15s</button><button class="sm" data-a="rest" data-v="15">+15s</button><button class="sm" data-a="rest" data-v="skip">Skip rest</button></div></div>`}
 let wl=null;async function wake(){try{if('wakeLock' in navigator&&!wl){wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>{wl=null})}}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&curS()&&!curS().end)wake()});
+const LOWER={LA:1,LB:1};
+const RT={
+ preL:[['Easy cardio',180,'Bike, incline walk or rower at an easy pace. Get warm and lightly sweaty, you should still be able to talk.'],['Leg swings, front to back',40,'Hold something for balance. About 10 per leg, letting the swing get bigger each time.'],['Leg swings, side to side',40,'Face the wall or rack. About 10 per leg, keep your hips square.'],['Bodyweight squats',40,'10 to 15 slow reps. Sit deep, chest up, knees out over your toes.'],['Reverse lunge with reach',45,'Step back, reach both arms overhead. 5 per leg. Feel the front of the back hip stretch.'],['Glute bridges',30,'Squeeze your glutes hard at the top for a second. 12 to 15 reps.'],['Hip circles',30,'Hands on hips, big slow circles. Half one way, half the other.']],
+ preU:[['Easy cardio',180,'Rower, bike or brisk incline walk. Easy pace until you feel warm.'],['Arm circles',30,'Small to big circles. Half forwards, half backwards.'],['Band pull-aparts',40,'Light band at chest height. 15 to 20 reps, squeeze your shoulder blades.'],['Cat-cow',30,'On hands and knees. Slowly round then arch your back, move with your breath.'],['Thoracic open books',40,'Lie on your side, knees bent. Open your top arm across to the floor behind you. 5 per side.'],['Scap push-ups',30,'Push-up position, arms straight. Let your chest sink between your shoulders, then push away. 10 to 12 reps.'],['Easy push-ups',30,'8 to 10 controlled reps, on your knees if needed.']],
+ postL:[['Quad stretch, left',30,'Stand tall, pull your heel to your glute, knees together, squeeze your glute.'],['Quad stretch, right',30,'Same on the other leg. Breathe slowly.'],['Hamstring stretch',45,'Heel on a low bench, leg straight, hinge forward with a flat back until you feel a stretch.'],['Hip flexor stretch, left',30,'Half-kneeling, squeeze the back glute and shift your hips forward slightly.'],['Hip flexor stretch, right',30,'Switch legs. Keep your torso tall.'],['Figure-4 glute stretch',45,'On your back, ankle over the opposite knee, pull the bottom leg in. Switch halfway.'],['Calf stretch on a wall',40,'Back leg straight, heel down, lean in. Switch halfway.'],["Child's pose",30,'Sit back on your heels, arms long. Breathe out slowly.']],
+ postU:[['Doorway chest stretch',40,'Forearm on a door frame or rack at shoulder height, step through gently. Switch halfway.'],['Lat stretch',40,'Hold a rack upright, sit your hips back and let your arms and back lengthen.'],['Cross-body shoulder stretch',40,'Pull one arm across your chest. Switch halfway.'],['Overhead triceps stretch',40,'Hand behind your head, gently push the elbow down with the other hand. Switch halfway.'],['Neck side stretch',30,'Ear toward shoulder, keep the other shoulder down. Switch halfway.'],['Cat-cow',30,'Slow and controlled, move with your breath.'],["Child's pose",40,'Arms long in front, sink your hips back and breathe.']]};
+const rtList=r=>RT[(r.k==='pre'?'pre':'post')+(LOWER[r.wk]?'L':'U')];
+let rtt=0;
+function rtStart(){const r=ui.rt;const L=rtList(r);if(r.i>=L.length){rtEnd();return}r.end=Date.now()+L[r.i][1]*1000;r.paused=0;r.done=false;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();actx.resume()}catch(e){}render();clearInterval(rtt);
+  rtt=setInterval(()=>{const r=ui.rt;if(!r||r.i<0){clearInterval(rtt);return}if(r.paused)return;const left=(r.end-Date.now())/1000;const el=$('#rtt'),b=$('#rtb');if(el)el.textContent=clock(Math.max(0,left));if(b)b.style.width=Math.max(0,left/rtList(r)[r.i][1]*100)+'%';if(left<=0&&!r.done){r.done=true;beep();setTimeout(()=>{if(ui.rt===r){r.i++;rtStart()}},800)}},250)}
+function rtEnd(){clearInterval(rtt);const k=ui.rt&&ui.rt.k;const s=ui.rt&&curS();ui.rt=null;if(k==='pre'&&s){s.wd=true;touchS(s);A.focus()}else{if(k==='post')toast('Nice work. Recover well.');else render()}}
+function routineV(){const r=ui.rt;const L=rtList(r);const tot=Math.round(L.reduce((a,x)=>a+x[1],0)/60);const pre=r.k==='pre';
+  if(r.i<0)return `<div class="wo"><div class="wtop"><span style="width:40px"></span><div style="font-size:15px;font-weight:600">${pre?'Warm-up':'Cool-down stretch'}</div><span style="width:40px"></span></div>
+   <div class="main"><h1 style="font-size:32px;font-weight:700;letter-spacing:-.03em;margin:6px 0 4px">${pre?'Warm up first':'Stretch it out'}</h1><div class="s" style="font-size:15px;line-height:1.45">${pre?'About '+tot+' minutes. Gets your joints moving and blood flowing so your first sets feel strong and you lower your injury risk.':'About '+tot+' minutes. Brings your heart rate down and eases tight muscles. Hold each stretch gently, never bounce.'}</div>
+   <div class="grp" style="margin-top:16px">${L.map(x=>`<div class="li"><span>${esc(x[0])}</span><span class="s">${x[1]>=60?Math.round(x[1]/60)+' min':x[1]+' s'}</span></div>`).join('')}</div></div>
+   <div style="flex:none;padding:10px 16px max(14px,env(safe-area-inset-bottom))"><button class="btn" style="height:64px;font-size:19px;border-radius:20px" data-a="rtGo">${ic('play',18,0,'currentColor')}Start ${pre?'warm-up':'stretching'}</button><button class="s" style="width:100%;height:46px;font-weight:600;margin-top:4px" data-a="rtSkip">${pre?'Skip, go to workout':'Skip, I\'m done'}</button></div></div>`;
+  const x=L[r.i];const left=r.paused?r.paused/1000:Math.max(0,(r.end-Date.now())/1000);const nx=L[r.i+1];
+  return `<div class="wo"><div class="wtop"><button class="ib" data-a="rtSkip" aria-label="End">${ic('x',16,2.6)}</button><div style="text-align:center"><div style="font-size:15px;font-weight:600">${pre?'Warm-up':'Cool-down'}</div><div class="s" style="font-size:13px">${r.i+1} of ${L.length}</div></div><span style="width:40px"></span></div>
+   <div style="display:flex;gap:5px;padding:0 20px">${L.map((_,j)=>`<i style="flex:1;height:5px;border-radius:3px;background:${j<r.i?'var(--acc)':j===r.i?'var(--ink)':'var(--s3)'}"></i>`).join('')}</div>
+   <div class="main" style="display:flex;flex-direction:column;gap:16px"><h1 style="font-size:32px;font-weight:700;letter-spacing:-.03em;margin:8px 0 0;line-height:1.15">${esc(x[0])}</h1><div style="font-size:17px;line-height:1.5">${esc(x[2])}</div>
+   <div style="background:var(--soft2);border-radius:24px;padding:22px 16px;text-align:center;position:relative;overflow:hidden"><div id="rtb" style="position:absolute;left:0;bottom:0;height:4px;background:var(--acc);width:${left/x[1]*100}%"></div><div id="rtt" style="font-size:88px;font-weight:700;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums;color:var(--at)">${clock(left)}</div></div>
+   ${nx?`<div class="s" style="font-size:15px">Up next: <b style="color:var(--ink);font-weight:600">${esc(nx[0])}</b></div>`:''}</div>
+   <div style="flex:none;padding:10px 16px max(14px,env(safe-area-inset-bottom));display:grid;grid-template-columns:64px 1fr 1fr;gap:10px"><button class="btn2" style="height:64px;border-radius:20px" data-a="rtPrev" aria-label="Previous">${ic('left',20)}</button><button class="btn2" style="height:64px;border-radius:20px;font-size:17px" data-a="rtPause">${r.paused?'Resume':'Pause'}</button><button class="btn" style="height:64px;border-radius:20px;font-size:17px" data-a="rtNext">Next ›</button></div></div>`}
 function planV(s){const tot=s.ex.reduce((a,x)=>a+(x.skip?0:x.n),0),dn=s.ex.reduce((a,x)=>a+(x.skip?0:Math.min(work(x).length,x.n)),0);
   return `<div class="sec" style="display:flex;justify-content:space-between"><span>Today's workout</span><span>${dn} of ${tot} sets</span></div><div class="grp">${s.ex.map((x,i)=>{const d=work(x).length,cur=i===ui.ei,fin=!x.skip&&d>=x.n;
   return `<button class="li" data-a="goEx" data-i="${i}" style="${x.skip?'opacity:.4':''}${cur?';background:var(--soft)':''}"><span style="display:flex;align-items:center;gap:10px;min-width:0"><span style="width:22px;flex:none;${fin?'color:var(--at)':''}">${fin?ic('chk',16,3):`<span class="s">${i+1}</span>`}</span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${cur?'font-weight:700':''}">${esc(EX[x.id].n)}</span></span><span class="s" style="flex:none;font-size:14px">${x.skip?'Skipped':d+' / '+x.n+' sets'}</span></button>`}).join('')}</div>`}
 function restBar(){const r=ui.rest;if(!r)return '';const left=(r.end-Date.now())/1000;return `<div style="padding:${ui.ed?'0 16px 10px':'0'}"><div class="rest"><div class="bar" id="rb" style="width:${Math.max(0,left/r.dur*100)}%"></div><span class="s" style="font-size:13px;font-weight:600">Rest</span><span id="rt" style="font-size:22px;font-weight:700;flex:1">${left>0?clock(left):'Go'}</span><button class="sm" data-a="rest" data-v="-15">−15</button><button class="sm" data-a="rest" data-v="15">+15</button><button class="sm" data-a="rest" data-v="skip">Skip</button></div></div>`}
+function warmArr(w,X){const bar=U()==='lb'?toKg(45):20;const L=X.eq==='bb'?[[bar,10],[.4,8],[.6,5],[.8,3]]:[[.5,10],[.75,5]];const out=[];for(const [p,r] of L){const v=p>1?p:roundW(w*p,X);if(v>0&&v<w&&!(X.eq==='bb'&&v<bar)&&!out.some(o=>o[0]===v))out.push([v,r])}return out.map(([v,r])=>[v,r,X.eq==='bb'&&v===bar])}
 function warmups(w,X){const bar=U()==='lb'?toKg(45):20;const L=X.eq==='bb'?[[bar,10],[.4,8],[.6,5],[.8,3]]:[[.5,10],[.75,5]];const out=[];for(const [p,r] of L){const v=p>1?p:roundW(w*p,X);if(v>0&&v<w&&!out.some(o=>o[0]===v))out.push([v,r])}return out.map(([v,r])=>(X.eq==='bb'&&v===bar?'bar':dW(v))+'×'+r).join(' · ')}
 
 /* HISTORY */
@@ -698,6 +729,13 @@ const A={
   focus:()=>{const s=curS();let e=s.ex[ui.ei];const nx=ex=>{const n=Math.max(ex.n,ex.sets.length);for(let j=0;j<n;j++)if(!(ex.sets[j]&&ex.sets[j].done))return j;return -1};
     let i=e.skip?-1:nx(e);if(i<0){const k=s.ex.findIndex((x,j)=>j!==ui.ei&&!x.skip&&nx(x)>=0&&j>ui.ei);const k2=k>=0?k:s.ex.findIndex(x=>!x.skip&&nx(x)>=0);if(k2<0){ui.fo=false;ui.ed=null;if(!s.end){ui.sheet={k:'finish'}}render();return}ui.ei=k2;e=s.ex[k2];i=nx(e)}
     ui.ed=null;ui.kp=false;const pv=!e.sets[i]&&i>0?e.sets[i-1]:null;if(pv){ui.ed={i,f:EX[e.id].eq==='t'?'r':'w',w:pv.w,r:pv.r};ui.fo=true;ui.buf='';ui.fresh=true;render()}else A.edit({i,fo:1,f:EX[e.id].eq==='t'?'r':'w'})},
+  wdone:()=>{const s=curS();const e=s.ex[ui.ei];const X=EX[e.id];const n=warmArr(tgt(e,s).w,X).length;e.wn=(e.wn||0)+1;if(e.wn>=n){e.wu=true;startRest(90)}else startRest(45);touchS(s);render()},
+  wskip:()=>{const s=curS();const e=s.ex[ui.ei];e.wu=true;touchS(s);render()},
+  rtGo:()=>{ui.rt.i=0;rtStart()},
+  rtNext:()=>{ui.rt.i++;rtStart()},
+  rtPrev:()=>{ui.rt.i=Math.max(0,ui.rt.i-1);rtStart()},
+  rtPause:()=>{const r=ui.rt;if(r.paused){r.end=Date.now()+r.paused;r.paused=0}else r.paused=Math.max(0,r.end-Date.now());render()},
+  rtSkip:()=>{rtEnd()},
   fx:()=>{commitBuf();saveEd();ui.fo=false;ui.kp=false;ui.ed=null;render()},
   fed:(d)=>{commitBuf();saveEd();ui.ed.f=d.f;ui.buf='';ui.fresh=true;ui.kp=true;render()},
   fpm:(d)=>{commitBuf();ui.ed.f=d.f;ui.kp=false;A.key({v:d.v});saveEd()},
@@ -712,9 +750,9 @@ const A={
   addEx:()=>{ui.sheet={k:'add',q:''};render()},
   addPick:(d)=>{const s=curS();s.ex.splice(ui.ei+1,0,{slot:d.v,id:d.v,n:3,lo:8,hi:12,sets:[],ss:false,wu:false,note:''});ui.ei++;ui.sheet=null;touchS(s);render()},
   finishAsk:()=>{ui.ed=null;if(!curS()){const a=activeS();if(a)ui.wo=a.id}ui.sheet={k:'finish'};render()},
-  finish:()=>{const s=curS();commitBuf();for(const e of s.ex)e.sets=(e.sets||[]).filter(x=>x&&(x.done||x.r>0)).map(x=>(x.done=true,x));
-    if(!s.end){const lastAt=Math.max(s.start,...s.ex.flatMap(e=>e.sets.map(x=>x.at||0)));s.end=Date.now()-s.start>4*3600e3?lastAt+120e3:Date.now()}
-    touchS(s);ui.wo=null;ui.sheet=null;ui.rest=null;ui.tab=ui.tab==='history'?'history':'today';toast('Workout saved')},
+  finish:()=>{const s=curS();commitBuf();for(const e of s.ex)e.sets=(e.sets||[]).filter(x=>x&&x.done);
+    const fresh=!s.end;if(!s.end){const lastAt=Math.max(s.start,...s.ex.flatMap(e=>e.sets.map(x=>x.at||0)));s.end=Date.now()-s.start>4*3600e3?lastAt+120e3:Date.now()}
+    touchS(s);ui.wo=null;ui.sheet=null;ui.rest=null;ui.fo=false;ui.ed=null;ui.tab=ui.tab==='history'?'history':'today';if(fresh)ui.rt={k:'post',wk:s.wk,i:-1};toast('Workout saved')},
   wipeAsk:()=>{ui.sheet={k:'wipe'};render()},
   wipe:()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()},
   discardAsk:()=>{ui.sheet={k:'discard'};render()},
