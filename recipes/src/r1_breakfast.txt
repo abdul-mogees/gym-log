@@ -1,0 +1,250 @@
+@ Masala Omelette | مصالحہ آملیٹ | breakfast | 10 | Easy | 1 | 🍳 | gym
+egg 3, onion 0.25, tomato 0.25, greenchilli 1, coriander 1tbsp, salt 0.25tsp, redchilli 0.25tsp, oil 1tsp
+> Finely chop the onion, tomato, green chilli and coriander.
+> Beat the eggs with salt and red chilli, then mix in the chopped vegetables.
+> Heat oil in a non-stick pan on medium. Pour in the eggs and spread evenly.
+> Cook 2 minutes until the bottom sets, fold over, and cook 1 more minute. Serve with toast or paratha.
+
+@ Anda Paratha Roll | انڈا پراٹھا رول | breakfast | 15 | Easy | 2 | 🌯 | gym
+tortilla 2, egg 4, onion 0.5, greenchilli 1, ketchup 2tbsp, salt 0.5tsp, blackpepper 0.25tsp, oil 2tsp
+> Beat the eggs with salt, pepper, chopped onion and green chilli.
+> Heat 1 tsp oil in a pan, pour in half the egg and place a paratha on top while it is still runny.
+> Cook 1 minute, flip, and cook the paratha side until golden.
+> Spread ketchup on the egg side, roll it up tightly, and repeat with the rest.
+~ Use a whole-wheat tortilla and skip the ketchup for about 80 fewer calories per roll.
+
+@ Aloo Paratha | آلو پراٹھا | breakfast | 40 | Medium | 4 | 🫓 | veg
+atta 2cup, water 0.75cup, potato 3, onion 0.5, greenchilli 2, coriander 2tbsp, redchilli 0.5tsp, cumin 0.5tsp, anardana 0.5tsp, salt 1tsp, ghee 3tbsp
+> Knead atta with water and a pinch of salt into a soft dough. Rest 15 minutes.
+> Boil, peel and mash the potatoes. Mix with chopped onion, green chilli, coriander, red chilli, zeera, anardana and salt.
+> Roll a dough ball into a small circle, put 2 tbsp filling in the centre, pinch it closed and roll out gently.
+> Cook on a hot tawa, flip, then brush with ghee on both sides until golden spots appear.
+~ Brush with 1 tsp ghee per paratha instead of frying in it, and serve with dahi for extra protein.
+
+@ Halwa Puri with Chanay | حلوہ پوری | breakfast | 90 | Hard | 6 | 🫓 | veg,weekend
+maida 3cup, suji 1cup, sugar 1cup, ghee 0.5cup, chickpeas 1.5cup, potato 2, tomato 2, onion 1, ggpaste 1tbsp, redchilli 1tsp, turmeric 0.5tsp, garammasala 1tsp, fryoil 3cup, water 3cup, salt 2tsp, cardamom 4
+> Soak chickpeas overnight, then boil with salt until soft (about 40 minutes, or 15 in a pressure cooker).
+> For the chanay, fry onion in 3 tbsp oil, add ginger-garlic, tomatoes and spices. Add chickpeas, cubed boiled potato and a cup of water. Simmer 15 minutes.
+> For the halwa, roast suji in ghee with cardamom until golden. Add sugar dissolved in 2 cups hot water and stir until thick.
+> Knead maida with water, a little oil and salt into a stiff dough. Roll small puris and deep-fry in hot oil until puffed.
+~ Bake or air-fry the puris for about 6 minutes at 200°C to cut most of the frying oil.
+
+@ Chicken Qeema Paratha | چکن قیمہ پراٹھا | breakfast | 40 | Medium | 4 | 🫓 | gym
+atta 2cup, water 0.75cup, chickenmince 300g, onion 1, greenchilli 2, coriander 2tbsp, ggpaste 1tsp, redchilli 0.5tsp, garammasala 0.5tsp, salt 1tsp, oil 2tbsp
+> Knead a soft atta dough and rest it.
+> Cook the chicken mince with onion, ginger-garlic and spices until dry. Cool and mix in coriander and green chilli.
+> Stuff a dough ball with 2 tbsp of the mince, seal and roll out gently.
+> Cook on a hot tawa with a little oil on both sides until golden.
+
+@ Oats with Dahi and Honey | دہی اوٹس | breakfast | 5 | Easy | 1 | 🥣 | veg
+oats 0.5cup, yogurt 0.75cup, honey 1tbsp, banana 1, almonds 6
+> Mix the oats with dahi and leave 5 minutes, or overnight in the fridge.
+> Top with sliced banana, chopped almonds and honey.
+
+@ Protein Overnight Oats | پروٹین اوٹس | breakfast | 5 | Easy | 1 | 🥣 | gym,veg
+oats 0.5cup, milk 1cup, whey 1, peanutbutter 1tbsp, banana 1
+> Mix oats, milk and whey protein in a jar.
+> Stir in the peanut butter and refrigerate overnight.
+> Top with sliced banana in the morning.
+
+@ Banana Peanut Butter Toast | بنانا ٹوسٹ | breakfast | 5 | Easy | 1 | 🍞 | veg
+bread 2, peanutbutter 2tbsp, banana 1, honey 1tsp
+> Toast the bread.
+> Spread peanut butter, top with banana slices and a drizzle of honey.
+
+@ Egg Bhurji | انڈا بھرجی | breakfast | 15 | Easy | 2 | 🍳 | gym
+egg 5, onion 1, tomato 1, greenchilli 2, turmeric 0.25tsp, redchilli 0.5tsp, coriander 2tbsp, salt 0.5tsp, oil 1tbsp
+> Fry chopped onion in oil until soft. Add tomato, green chilli, turmeric, red chilli and salt and cook until mushy.
+> Pour in beaten eggs and stir gently on low heat until just set.
+> Finish with coriander. Serve with roti or toast.
+
+@ Boiled Eggs and Chana Chaat | انڈے اور چنا چاٹ | breakfast | 10 | Easy | 2 | 🥚 | gym
+egg 4, chickpeas 0.5cup, onion 0.5, tomato 1, chaatmasala 1tsp, lemon 0.5, coriander 1tbsp, salt 0.25tsp
+> Boil eggs for 9 minutes, cool and halve them. Use boiled or canned chickpeas.
+> Toss chickpeas with chopped onion, tomato, chaat masala, lemon juice and coriander.
+> Serve the eggs on top.
+
+@ Nihari Breakfast | ناشتے کی نہاری | breakfast | 240 | Hard | 6 | 🍲 | weekend,freezer
+beefbone 1.2kg, oil 0.5cup, onion 1, ggpaste 2tbsp, masalamix 1, atta 0.33cup, water 8cup, ginger 2tbsp, lemon 2, greenchilli 4
+> Heat oil, brown sliced onion and remove half for garnish.
+> Add beef and ginger-garlic and fry 5 minutes. Add nihari masala and fry 2 minutes.
+> Add 8 cups water, cover and cook on very low heat for 3 to 4 hours (or 1 hour in a pressure cooker) until the meat is tender.
+> Mix atta in a little water, stir into the pot slowly and simmer 20 minutes until thick.
+> Serve with ginger julienne, green chilli, fried onion and lemon. Best with naan.
+~ Skim the oil off the top before serving to cut about 150 kcal per bowl.
+
+@ Paye | پائے | breakfast | 300 | Hard | 6 | 🍲 | weekend
+beefbone 1.5kg, oil 0.5cup, onion 2, ggpaste 2tbsp, redchilli 1tbsp, turmeric 1tsp, corianderpowder 1tbsp, garammasala 1tsp, water 10cup, salt 2tsp, ginger 2tbsp, lemon 2
+> Use cleaned trotters from your butcher. Fry onion until golden, then add ginger-garlic and the trotters.
+> Add all spices and fry 10 minutes.
+> Add water and cook on low heat 5 to 6 hours (about 1.5 hours in a pressure cooker) until very soft and sticky.
+> Serve hot with ginger, green chilli, lemon and naan.
+~ Chill the pot and lift off the set fat layer before reheating.
+
+@ Chana Puri Lite (Air-fried Puri) | چنا پوری لائٹ | breakfast | 45 | Medium | 4 | 🫓 | veg
+atta 2cup, chickpeas 1cup, onion 1, tomato 2, ggpaste 1tsp, redchilli 1tsp, turmeric 0.5tsp, garammasala 0.5tsp, oil 2tbsp, salt 1.5tsp, water 2cup
+> Cook the chanay as for a salan: fry onion, add ginger-garlic, tomato and spices, then boiled chickpeas and water. Simmer 15 minutes.
+> Knead atta into a stiff dough, roll small puris, brush lightly with oil.
+> Air-fry at 200°C for 5 to 6 minutes until puffed, or cook on a tawa.
+
+@ French Toast | فرنچ ٹوسٹ | breakfast | 15 | Easy | 2 | 🍞 | veg
+bread 4, egg 3, milk 0.5cup, sugar 1tbsp, cardamom 1, butter 1tbsp
+> Whisk eggs, milk, sugar and crushed cardamom.
+> Dip each slice of bread and fry in butter on medium heat until golden on both sides.
+
+@ Savoury French Toast | نمکین فرنچ ٹوسٹ | breakfast | 15 | Easy | 2 | 🍞 | gym
+bread 4, egg 4, onion 0.5, greenchilli 1, coriander 1tbsp, salt 0.5tsp, blackpepper 0.25tsp, oil 1tbsp
+> Beat eggs with chopped onion, chilli, coriander, salt and pepper.
+> Dip bread in the egg mix and fry in a little oil until golden on both sides.
+
+@ Lahori Chikar Cholay | لاہوری چکڑ چھولے | breakfast | 60 | Medium | 4 | 🫘 | veg
+chickpeas 1.5cup, onion 1, tomato 2, ggpaste 1tbsp, redchilli 1tsp, corianderpowder 1tsp, cumin 1tsp, garammasala 1tsp, oil 0.25cup, salt 1.5tsp, water 3cup, coriander 2tbsp
+> Soak chickpeas overnight and boil until very soft.
+> Fry onion, ginger-garlic and tomatoes with all spices until oil separates.
+> Add chickpeas and water. Mash some chickpeas to thicken and simmer 15 minutes.
+> Garnish with coriander, green chilli and onion. Serve with kulcha or naan.
+
+@ Suji Halwa | سوجی کا حلوہ | breakfast | 20 | Easy | 4 | 🍮 | veg
+suji 1cup, ghee 0.33cup, sugar 0.75cup, water 2cup, cardamom 4, almonds 10
+> Roast suji in ghee with cardamom on low heat until golden and fragrant, about 8 minutes.
+> Carefully pour in hot water with the sugar dissolved in it. Stir quickly.
+> Cook until it leaves the sides of the pan. Top with sliced almonds.
+
+@ Vegetable Omelette with Cheese | چیز آملیٹ | breakfast | 10 | Easy | 1 | 🍳 | gym
+egg 3, capsicum 0.25, onion 0.25, tomato 0.25, cheese 20g, salt 0.25tsp, blackpepper 0.25tsp, oil 1tsp
+> Beat the eggs with salt and pepper and stir in chopped vegetables.
+> Cook in a hot oiled pan, sprinkle cheese on top, fold and serve.
+
+@ Shakshuka Pakistani Style | شکشوکا | breakfast | 25 | Easy | 2 | 🍳 | gym
+egg 4, tomato 3, onion 1, capsicum 0.5, ggpaste 1tsp, redchilli 0.5tsp, cumin 0.5tsp, salt 0.5tsp, oil 1tbsp, coriander 1tbsp
+> Fry onion and capsicum in oil, then add ginger-garlic, chopped tomatoes and spices. Cook 8 minutes into a thick sauce.
+> Make 4 wells and crack an egg into each.
+> Cover and cook 5 to 6 minutes until the whites set. Garnish with coriander.
+
+@ Chicken Sandwich | چکن سینڈوچ | breakfast | 20 | Easy | 2 | 🥪 | gym
+bread 4, chickenbreast 1, mayo 2tbsp, yogurt 2tbsp, blackpepper 0.5tsp, salt 0.5tsp, lettuce 30g, cucumber 0.5
+> Boil the chicken breast with salt and pepper for 15 minutes. Cool and shred.
+> Mix shredded chicken with mayo, dahi, salt and pepper.
+> Fill the bread with chicken, lettuce and cucumber slices. Toast if you like.
+~ Use only dahi (no mayo) for about 90 fewer calories per sandwich.
+
+@ Egg Mayo Sandwich | انڈا سینڈوچ | breakfast | 15 | Easy | 2 | 🥪 | veg
+bread 4, egg 4, mayo 2tbsp, blackpepper 0.25tsp, salt 0.25tsp, lettuce 20g
+> Boil eggs 10 minutes, cool, peel and chop.
+> Mix with mayo, salt and pepper, and fill the sandwiches with lettuce.
+
+@ Lassi Breakfast Bowl | میٹھی لسی | breakfast | 5 | Easy | 2 | 🥛 | veg
+yogurt 2cup, milk 0.5cup, sugar 2tbsp, cardamom 2, almonds 8
+> Blend dahi, milk, sugar and cardamom with a few ice cubes until frothy.
+> Pour into glasses and top with crushed almonds.
+
+@ Daal Chilla | دال چیلا | breakfast | 25 | Easy | 3 | 🥞 | veg
+daalmoong 1cup, onion 0.5, greenchilli 1, ginger 1tsp, cumin 0.5tsp, salt 0.75tsp, coriander 2tbsp, oil 1tbsp
+> Soak moong daal 3 hours, then grind with ginger, chilli and a little water into a smooth batter.
+> Stir in chopped onion, coriander, zeera and salt.
+> Spread a ladle of batter thin on a hot oiled tawa. Cook both sides until golden.
+
+@ Besan Chilla | بیسن چیلا | breakfast | 20 | Easy | 3 | 🥞 | veg
+besan 1cup, water 0.75cup, onion 0.5, tomato 0.5, greenchilli 1, coriander 2tbsp, ajwain 0.25tsp, redchilli 0.5tsp, salt 0.5tsp, oil 1tbsp
+> Whisk besan with water into a pouring batter. Mix in chopped vegetables and spices.
+> Pour onto a hot oiled tawa, spread thin and cook both sides until golden.
+
+@ Anda Shami Bun | انڈا شامی بن | breakfast | 15 | Easy | 2 | 🍔 | gym
+bun 2, egg 2, onion 0.5, ketchup 2tbsp, chillisauce 1tbsp, cabbage 50g, oil 2tsp, salt 0.25tsp
+> Fry the eggs flat with a little salt, or make thin omelettes.
+> Toast the buns in the pan.
+> Layer egg, shredded cabbage, onion and sauces in the buns.
+
+@ Sooji Upma | سوجی اپما | breakfast | 20 | Easy | 3 | 🥣 | veg
+suji 1cup, onion 1, carrot 1, peas 0.25cup, greenchilli 1, mustardseed 0.5tsp, curryleaves 8, oil 2tbsp, salt 1tsp, water 2.5cup
+> Dry roast suji until fragrant and set aside.
+> Heat oil, crackle mustard seeds and curry leaves, then fry onion, carrot, peas and chilli.
+> Add water and salt, bring to a boil, then stir in suji slowly. Cook 3 minutes until fluffy.
+
+@ Keema Anda (Breakfast Keema) | قیمہ انڈا | breakfast | 30 | Easy | 3 | 🍳 | gym
+mince 300g, egg 3, onion 1, tomato 1, ggpaste 1tsp, redchilli 1tsp, turmeric 0.25tsp, garammasala 0.5tsp, oil 1.5tbsp, salt 1tsp, coriander 2tbsp
+> Fry onion in oil, add mince and ginger-garlic and cook until the colour changes.
+> Add tomato and spices and cook 15 minutes until dry.
+> Make wells, crack in the eggs, cover and cook 5 minutes. Garnish with coriander.
+
+@ Fruit Chaat | فروٹ چاٹ | breakfast | 15 | Easy | 4 | 🍎 | veg
+apple 2, banana 2, orange 2, guava 1, chaatmasala 1tsp, sugar 1tbsp, lemon 0.5
+> Chop all the fruit into bite-size pieces.
+> Toss with chaat masala, sugar and lemon juice. Chill 10 minutes and serve.
+
+@ Paneer Bhurji | پنیر بھرجی | breakfast | 15 | Easy | 2 | 🧀 | gym,veg
+paneer 200g, onion 1, tomato 1, greenchilli 1, turmeric 0.25tsp, redchilli 0.5tsp, salt 0.5tsp, oil 1tbsp, coriander 1tbsp
+> Fry onion until soft, then add tomato, chilli and spices.
+> Crumble in the paneer and cook 3 to 4 minutes. Finish with coriander.
+
+@ Mango Lassi | آم کی لسی | breakfast | 5 | Easy | 2 | 🥭 | veg
+mango 1, yogurt 1.5cup, milk 0.5cup, sugar 1tbsp
+> Blend mango flesh, dahi, milk and sugar with ice until smooth.
+
+@ Banana Protein Shake | بنانا شیک | breakfast | 5 | Easy | 1 | 🍌 | gym,veg
+banana 1, milk 1.5cup, whey 1, peanutbutter 1tbsp, oats 0.25cup, dates 2
+> Blend everything with a few ice cubes until smooth.
+
+@ Dates and Almond Milkshake | کھجور شیک | breakfast | 5 | Easy | 1 | 🌴 | veg
+dates 5, milk 1.5cup, almonds 10
+> Soak dates and almonds in warm milk for 10 minutes.
+> Blend until smooth and serve cold.
+
+@ Doodh Patti Chai | دودھ پتی | breakfast | 10 | Easy | 2 | 🍵 | veg
+milk 1.5cup, water 0.5cup, tea 2tsp, sugar 2tsp, cardamom 2
+> Boil water with tea leaves and crushed cardamom for 2 minutes.
+> Add milk and sugar and simmer 4 to 5 minutes until rich and brown.
+
+@ Kulchay with Cholay | کلچے چھولے | breakfast | 60 | Medium | 4 | 🫓 | veg
+maida 2cup, yogurt 0.25cup, bakingpowder 1tsp, milk 0.5cup, butter 2tbsp, chickpeas 1cup, onion 1, tomato 2, ggpaste 1tsp, redchilli 1tsp, garammasala 1tsp, oil 2tbsp, salt 1.5tsp
+> Knead maida with dahi, milk, baking powder and salt into a soft dough. Rest 30 minutes.
+> Make cholay: fry onion, tomato and spices, add boiled chickpeas and simmer 15 minutes.
+> Roll the kulchay oval, cook on a very hot tawa or under the grill, and brush with butter.
+
+@ Egg Fried Rice (Leftover Rice) | ایگ فرائیڈ رائس | breakfast | 15 | Easy | 2 | 🍚 | 
+rice 1cup, egg 3, springonion 2, soy 1tbsp, blackpepper 0.5tsp, oil 1tbsp, salt 0.25tsp, carrot 0.5
+> Use 2 to 3 cups of cooked leftover rice (about 1 cup uncooked).
+> Scramble the eggs in oil and set aside.
+> Stir-fry carrot, then add rice, soy sauce and pepper. Toss with eggs and spring onion.
+
+@ Peanut Butter Banana Oats | پینٹ بٹر اوٹس | breakfast | 10 | Easy | 1 | 🥣 | veg
+oats 0.5cup, milk 1cup, peanutbutter 1tbsp, banana 1, honey 1tsp
+> Simmer oats in milk for 4 to 5 minutes, stirring.
+> Top with peanut butter, sliced banana and honey.
+
+@ Chicken Cheese Toast | چکن چیز ٹوسٹ | breakfast | 15 | Easy | 2 | 🍞 | gym
+bread 4, chickenbl 150g, cheese 40g, capsicum 0.25, blackpepper 0.5tsp, salt 0.25tsp, oil 1tsp
+> Cook small chicken pieces with salt and pepper until done.
+> Top bread with chicken, chopped capsicum and cheese.
+> Grill or cover in a pan until the cheese melts.
+
+@ Moong Daal Khichdi | کھچڑی | breakfast | 35 | Easy | 3 | 🍚 | veg
+rice 0.5cup, daalmoong 0.5cup, turmeric 0.25tsp, cumin 1tsp, ghee 1tbsp, salt 1tsp, water 3cup
+> Wash rice and daal together.
+> Heat ghee, crackle zeera, add rice, daal, haldi, salt and water.
+> Cover and cook on low for 25 minutes until soft. Serve with dahi and achar.
+
+@ Sheermal Style Sweet Roti | میٹھی روٹی | breakfast | 25 | Easy | 4 | 🫓 | veg
+atta 2cup, milk 0.75cup, sugar 3tbsp, ghee 2tbsp, cardamom 3
+> Knead atta with warm milk, sugar and crushed cardamom.
+> Roll thick rotis and cook on a tawa, brushing with ghee.
+
+@ Egg and Spinach Scramble | پالک انڈا | breakfast | 15 | Easy | 2 | 🍳 | gym
+egg 4, spinach 100g, onion 0.5, garlic 2, salt 0.5tsp, blackpepper 0.25tsp, oil 1tbsp
+> Fry onion and garlic, add chopped palak and cook until wilted.
+> Pour in beaten eggs with salt and pepper and stir until set.
+
+@ Yogurt Parfait | دہی پارفے | breakfast | 5 | Easy | 1 | 🥣 | veg
+yogurt 1cup, oats 0.25cup, honey 1tbsp, pomegranate 0.25cup, walnuts 10g
+> Layer dahi, oats, anaar and walnuts in a glass. Drizzle with honey.
+
+@ Aloo Bhujia with Puri | آلو بھجیا | breakfast | 30 | Easy | 4 | 🥔 | veg
+potato 4, onion 1, tomato 1, cumin 1tsp, turmeric 0.5tsp, redchilli 1tsp, salt 1tsp, oil 3tbsp, greenchilli 2, coriander 2tbsp
+> Cube the potatoes small.
+> Fry zeera and onion in oil, add tomato and spices, then the potatoes.
+> Cover and cook on low for 15 minutes until soft. Garnish with coriander. Serve with puri or paratha.
+
+@ Tuna Toast | ٹونا ٹوسٹ | breakfast | 10 | Easy | 2 | 🐟 | gym
+tuna 1cup, bread 4, onion 0.25, yogurt 2tbsp, lemon 0.5, blackpepper 0.25tsp, cucumber 0.5
+> Drain the tuna and mix with dahi, chopped onion, lemon and pepper.
+> Spread on toast and top with cucumber.
