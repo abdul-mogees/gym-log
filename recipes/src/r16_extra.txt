@@ -18,9 +18,12 @@ chicken 1kg, rice 4cup, onion 3pc, tomato 3pc, yogurt 1cup, potato 3pc, ggpaste 
 
 @ Beef Biryani | بیف بریانی | main | 120 | Hard | 8 | 🍛 | weekend | =Biryani
 beef 1kg, rice 4cup, onion 4pc, tomato 3pc, yogurt 1cup, ggpaste 2tbsp, masalamix 1pc, peach 8pc, mint 20pc, coriander 0.5cup, oil 0.75cup, salt 3tsp
-> Cook the beef with ginger-garlic, salt and 3 cups water until tender, about 60 minutes (or 20 minutes in a pressure cooker).
-> Make the biryani masala with fried onions, tomatoes and dahi, add the beef and reduce until thick.
-> Layer with par-boiled rice and herbs and dum 20 minutes.
+> Cook the beef with the ginger-garlic paste, 1 tsp salt and 3 cups water for 60 minutes (or 20 minutes in a pressure cooker) until tender.
+> Fry the sliced onions in the oil until golden. Remove half for layering.
+> Add the tomatoes, biryani masala and dried plums and cook until soft, then the whisked yogurt. Bhuno until oil separates.
+> Add the beef with a little of its stock and reduce until thick.
+> Boil the soaked rice in salted water until 70% done and drain.
+> Layer rice, beef masala, mint, coriander and fried onion. Cover tightly and dum 20 minutes on lowest heat.
 
 @ Tahari (Aloo Chawal) | تہاری | main | 50 | Easy | 5 | 🍚 | veg | Biryani
 rice 2.5cup, potato 3pc, onion 2pc, tomato 2pc, yogurt 0.33cup, ggpaste 1tbsp, redchilli 1.5tsp, turmeric 0.5tsp, wholespice 1tbsp, peas 0.5cup, oil 0.33cup, salt 2.5tsp
@@ -31,9 +34,12 @@ rice 2.5cup, potato 3pc, onion 2pc, tomato 2pc, yogurt 0.33cup, ggpaste 1tbsp, r
 
 @ Chicken Tikka Biryani | تکہ بریانی | main | 80 | Medium | 6 | 🍛 | | Biryani
 chickenbl 800g, rice 3cup, yogurt 0.5cup, masalamix 2tbsp, onion 3pc, tomato 2pc, mint 15pc, coriander 0.33cup, oil 0.5cup, salt 2.5tsp
-> Marinate and pan-char the chicken tikka pieces.
-> Make a masala with fried onions, tomatoes and dahi, add the tikka.
-> Layer with par-boiled rice and herbs. Add a hot coal for smoke, then dum 15 minutes.
+> Cube the chicken and marinate with the yogurt and tikka masala for 30 minutes.
+> Cook the chicken in a very hot pan with 1 tbsp oil until charred and cooked.
+> Fry the sliced onions in the rest of the oil until golden. Remove half.
+> Add the tomatoes and salt and cook until soft, then add the chicken tikka.
+> Boil the soaked rice until 70% done and drain.
+> Layer rice over the chicken with mint, coriander and fried onion. For smoke, set a lit charcoal in foil on top with a drop of oil, cover 2 minutes and remove. Dum 15 minutes.
 
 @ Daal Chawal Khichdi (Sindhi Bhugal) | کھچڑی | main | 35 | Easy | 4 | 🍚 | veg | =Khichdi
 rice 1cup, daalmoong 0.5cup, onion 1pc, cumin 1tsp, turmeric 0.5tsp, ghee 2tbsp, salt 1.5tsp, water 4cup
@@ -59,21 +65,27 @@ chicken 1kg, tomato 4pc, greenchilli 6pc, blackpepper 1tsp, salt 1.5tsp, oil 0.2
 
 @ Chicken Namak Mandi Rosh | چکن نمکین روش | main | 50 | Easy | 4 | 🍲 | | Chicken soup
 chicken 1kg, onion 2pc, garlic 6pc, ginger 1tbsp, blackpepper 1.5tsp, tomato 2pc, salt 2tsp, oil 2tbsp, water 4cup
-> Boil the chicken with whole onion, garlic, ginger, salt and pepper for 35 minutes until tender.
-> Add halved tomatoes for the last 10 minutes.
-> Serve in deep bowls with the broth and naan. Peshawari winter favourite.
+> Put the chicken, whole onions, crushed garlic, ginger, salt and black pepper in a pot with the water and oil.
+> Bring to a boil and skim the foam.
+> Cover and simmer 35 minutes until the chicken is tender.
+> Add the halved tomatoes for the last 10 minutes.
+> Serve in deep bowls with the broth and naan. A Peshawari winter favourite.
 
 @ Spinach and Egg Curry (Palak Anda) | پالک انڈا | main | 25 | Easy | 3 | 🥬 | veg,gym | Saag
 spinach 500g, egg 5pc, onion 1pc, tomato 1pc, garlic 4pc, redchilli 1tsp, cumin 1tsp, oil 2tbsp, salt 1tsp
-> Cook chopped spinach with onion, tomato, garlic and spices for 12 minutes.
-> Make wells and crack the eggs in.
-> Cover and cook 5 minutes until the eggs set.
+> Wash and chop the spinach.
+> Heat the oil, add the cumin, then the chopped onion and garlic until golden.
+> Add the tomato, red chilli and salt and cook until soft, then the spinach. Cook 12 minutes until the water dries.
+> Make 5 hollows and crack an egg into each.
+> Cover and cook 5 minutes on low until the eggs set. Serve with roti.
 
 @ Tinda Gosht | ٹنڈے گوشت | main | 70 | Medium | 5 | 🍲 | | Aloo gosht
 mutton 600g, tinda 500g, onion 2pc, tomato 2pc, ggpaste 1.5tbsp, redchilli 1.5tsp, turmeric 0.5tsp, garammasala 1tsp, oil 0.33cup, salt 1.5tsp
-> Cook the mutton masala until tender.
-> Add peeled tinda halves, cover and cook 15 minutes in their own water.
-> Bhuno until thick.
+> Fry the sliced onions in the oil until golden, add the mutton and ginger-garlic paste and fry 8 minutes.
+> Add the tomatoes, red chilli, turmeric and salt and bhuno until the oil separates.
+> Add 1.5 cups water, cover and cook 40 minutes until the mutton is almost tender.
+> Peel and halve the tinda and add them. Cover and cook 15 minutes in their own water.
+> Uncover and bhuno until thick. Sprinkle garam masala.
 
 @ Karela Gosht | کریلے گوشت | main | 80 | Medium | 5 | 🍲 | | =Momordica charantia
 beef 600g, karela 500g, onion 3pc, tomato 2pc, ggpaste 1.5tbsp, redchilli 1.5tsp, turmeric 0.5tsp, garammasala 1tsp, oil 0.5cup, salt 2tsp
@@ -84,44 +96,59 @@ beef 600g, karela 500g, onion 3pc, tomato 2pc, ggpaste 1.5tbsp, redchilli 1.5tsp
 
 @ Daal Bhari Puri | دال بھری پوری | breakfast | 60 | Hard | 6 | 🫓 | veg | Puri (food)
 atta 2cup, daalchana 0.5cup, cumin 1tsp, saunf 1tsp, redchilli 1tsp, fryoil 1.5cup, salt 1tsp
-> Boil the chana daal until soft but dry, grind with spices.
-> Stuff small atta balls, roll gently and fry in hot oil until puffed. Serve with aloo bhujia.
+> Soak the chana daal 1 hour and boil until soft but dry. Drain well.
+> Grind with the cumin, saunf, red chilli and half the salt to a dry, crumbly filling.
+> Knead the atta with the rest of the salt and water into a firm dough. Rest 15 minutes.
+> Stuff small balls with the filling, seal and roll gently to 12 cm.
+> Fry in hot oil, pressing gently so they puff, until golden. Serve with aloo bhujia.
 
 @ Chicken Kathi Roll (Paratha) | چکن کاٹھی رول | snack | 30 | Easy | 4 | 🌯 | | =Kati roll
 chickenbl 400g, yogurt 0.25cup, masalamix 1tbsp, onion 1pc, egg 2pc, atta 1.5cup, lemon 1pc, chaatmasala 1tsp, oil 2tbsp
-> Cook marinated chicken tikka pieces in a hot pan.
-> Make parathas. While cooking, pour a beaten egg on one side and flip to cook the egg on.
-> Fill with chicken, sliced onion, lemon and chaat masala. Roll in paper.
+> Marinate the chicken cubes with the yogurt, tikka masala and lemon for 20 minutes, then cook in 1 tbsp oil in a hot pan until charred.
+> Knead the atta with water into a soft dough and roll 4 thin parathas.
+> Cook each paratha on a tawa. Pour a beaten egg over the top, flip, and cook until the egg sets onto the bread.
+> Slice the onion thinly and toss with lemon and chaat masala.
+> Fill each paratha with chicken and onion, roll up and wrap in paper.
 
 @ Chicken Tikka Sandwich | تکہ سینڈوچ | snack | 15 | Easy | 2 | 🥪 | | Chicken sandwich
 chickenbl 200g, masalamix 1tsp, mayo 2tbsp, bread 4pc, lettuce 2pc, tomato 1pc, butter 1tbsp
-> Cook chicken tikka and shred.
-> Mix with mayo.
-> Toast bread, fill with chicken, lettuce and tomato.
+> Rub the chicken with the tikka masala and cook in a hot pan until done. Shred.
+> Mix with the mayo.
+> Toast the bread with butter.
+> Fill with the chicken, lettuce and tomato slices.
+> Cut in half and serve.
 
 @ Afghani Burger (Street) | افغانی برگر | snack | 20 | Easy | 2 | 🌯 | afghan | Kati roll
 tortilla 2pc, chickenbl 200g, potato 2pc, ketchup 2tbsp, mayo 2tbsp, cabbage 1cup, onion 0.5pc, fryoil 0.5cup, salt 0.5tsp
-> Fry potato fries and cook chicken pieces.
-> Lay the naan or tortilla flat, add fries, chicken, cabbage, onion and sauces.
-> Fold the sides in and roll tightly. Toast on a tawa.
+> Cut the potatoes into fries and fry until crisp. Season with salt.
+> Cut the chicken into strips and cook in a pan with salt until done.
+> Shred the cabbage and slice the onion.
+> Lay the tortilla flat, add fries, chicken, cabbage and onion, and drizzle with ketchup and mayo.
+> Fold in the sides and roll tightly. Toast on a hot tawa 1 minute per side.
 
 @ Dates Halwa | کھجور کا حلوہ | sweet | 25 | Easy | 6 | 🌴 | veg | Halva
 dates 25pc, ghee 2tbsp, milk 1cup, almonds 15pc, cardamom 3pc
-> Seed and chop the dates and soak in warm milk for 15 minutes.
-> Blend into a paste.
-> Cook in ghee on low, stirring, for 10 minutes until it leaves the pan. Add nuts and cardamom. No added sugar.
+> Seed and chop the dates and soak them in the warm milk for 15 minutes.
+> Blend into a smooth paste.
+> Heat the ghee in a non-stick pan and add the paste.
+> Cook on low for 10 minutes, stirring, until it thickens and leaves the pan.
+> Add the chopped almonds and crushed cardamom. It has no added sugar.
 
 @ Mango Sago Pudding | مینگو ساگو | sweet | 30 | Easy | 6 | 🥭 | veg | Kheer
 sabudana 0.33cup, mango 2pc, milk 2cup, condensed 0.25cup, cream 0.25cup
-> Boil the sabudana in plenty of water for 12 minutes until clear. Rinse cold.
-> Blend 1 mango with milk, condensed milk and cream.
-> Mix in sabudana and diced mango. Chill.
+> Boil the sabudana in plenty of water for 12 minutes until clear. Rinse in cold water and drain.
+> Blend 1 mango with the milk, condensed milk and cream.
+> Dice the second mango.
+> Mix the sabudana and mango cubes into the mango milk.
+> Chill 1 hour and serve cold.
 
 @ Sooji ka Cake (Steamed) | سوجی کیک | sweet | 50 | Easy | 8 | 🍰 | veg | Mug cake
 suji 1cup, yogurt 0.75cup, sugar 0.5cup, oil 0.33cup, milk 0.5cup, bakingpowder 1tsp, cardamom 3pc
-> Mix suji, dahi, sugar, oil and milk and rest 20 minutes.
-> Add baking powder and cardamom.
-> Pour into a greased tin and steam covered in a pot for 35 minutes, or bake at 180°C for 30 minutes.
+> Mix the suji, yogurt, sugar, oil and milk and rest 20 minutes so the suji softens.
+> Stir in the baking powder and crushed cardamom.
+> Pour into a greased tin.
+> Steam covered in a large pot over a stand for 35 minutes, or bake at 180°C for 30 minutes, until a skewer comes out clean.
+> Cool 10 minutes, then slice.
 
 @ Sheer Khurma (Eid Special) | شیر خرمہ عید | sweet | 40 | Easy | 6 | 🥛 | veg | =Sheer khurma
 milk 5cup, vermicelli 0.5cup, dates 10pc, sugar 0.5cup, ghee 2tbsp, almonds 15pc, pistachio 15pc, cardamom 4pc

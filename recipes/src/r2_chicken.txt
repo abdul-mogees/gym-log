@@ -1,224 +1,323 @@
 @ Chicken Karahi | چکن کڑاہی | main | 45 | Medium | 4 | 🥘 | 
 chicken 1kg, tomato 500g, ggpaste 2tbsp, greenchilli 6, oil 0.33cup, blackpepper 1tsp, chilliflakes 1tsp, salt 1.5tsp, ginger 1tbsp, coriander 2tbsp
-> Heat oil in a karahi on high. Add chicken and fry 6 to 8 minutes until it turns white.
-> Add ginger-garlic paste and salt and fry 2 minutes.
-> Add halved tomatoes, cover and cook 10 minutes on medium until soft.
-> Pull out the tomato skins and bhuno on high until the oil separates.
-> Add black pepper, chilli flakes and slit green chillies. Cook 3 minutes, then top with ginger and coriander.
+> Cut the chicken into 12 to 14 karahi pieces, wash and drain well. Wet chicken splashes and will not brown.
+> Heat the oil in a karahi or wok on high until it shimmers. Add the chicken and fry 6 to 8 minutes, turning, until it turns white and the edges start to colour.
+> Add ginger-garlic paste and salt and fry 2 minutes until the raw smell is gone.
+> Cut the tomatoes in half and lay them on top, cut side down. Cover and cook on medium for 8 to 10 minutes until the skins loosen.
+> Pick out the tomato skins with tongs and mash the tomatoes into the chicken with your spoon.
+> Turn the heat to high and bhuno, stirring and scraping, for 6 to 8 minutes until the masala is thick and the oil separates at the edges. Add a splash of water if it sticks.
+> Add crushed black pepper, chilli flakes and slit green chillies. Cook 3 minutes so the chillies soften.
+> Turn off the heat. Top with julienne ginger and chopped coriander and serve straight from the karahi with naan.
 ~ Use 3 tbsp oil instead of 1/3 cup. It still bhunos well in a non-stick karahi.
 
 @ Chicken White Karahi | سفید کڑاہی | main | 40 | Medium | 4 | 🥘 | 
 chicken 1kg, yogurt 1cup, cream 0.25cup, ggpaste 2tbsp, greenchilli 8, blackpepper 1.5tsp, cumin 1tsp, oil 0.25cup, salt 1.5tsp, ginger 1tbsp
-> Fry chicken in oil until white, add ginger-garlic and fry 2 minutes.
-> Add whisked dahi, salt, black pepper and crushed zeera. Cover and cook 15 minutes.
-> Uncover and cook on high until the oil comes up.
-> Stir in cream and green chillies, simmer 2 minutes, then add ginger.
+> Whisk the dahi until smooth. Room-temperature dahi is less likely to split.
+> Heat the oil and fry the chicken on high for 6 to 8 minutes until it turns white.
+> Add ginger-garlic and fry 2 minutes.
+> Lower the heat to medium. Add the dahi, salt, black pepper and lightly crushed zeera and stir well.
+> Cover and cook 15 minutes, stirring once, until the chicken is tender.
+> Uncover, turn the heat up and cook 5 minutes, stirring, until the dahi thickens and oil rises to the top.
+> Stir in the cream and slit green chillies and simmer 2 minutes on low. Do not boil hard after adding cream.
+> Finish with ginger strips and more black pepper. Serve with naan.
 ~ Skip the cream and use 1/2 cup extra dahi for about 60 fewer calories per serving.
 
 @ Chicken Qorma | چکن قورمہ | main | 60 | Medium | 6 | 🍲 | freezer
 chicken 1.2kg, onion 3, yogurt 1cup, ggpaste 2tbsp, redchilli 1.5tsp, corianderpowder 1tbsp, wholespice 1tbsp, garammasala 1tsp, oil 0.5cup, salt 2tsp, kewra 1tsp, almonds 15
-> Fry sliced onions in oil until golden brown. Remove, cool and crush with dahi into a paste.
-> In the same oil, fry whole spices, then chicken and ginger-garlic for 5 minutes.
-> Add red chilli, dhania powder and salt, then the onion-dahi paste.
-> Cover and cook on low for 25 minutes. Add garam masala, kewra and ground almonds and simmer 5 minutes.
+> Slice the onions thinly and fry in the oil on medium for 12 to 15 minutes until evenly golden brown. Lift out with a slotted spoon and spread on paper to crisp.
+> Grind the browned onions with the dahi and almonds into a smooth paste. This is the base of a rich qorma.
+> In the same oil fry the whole spices for 30 seconds until fragrant.
+> Add the chicken and ginger-garlic and fry 5 minutes on high.
+> Add red chilli, dhania powder and salt with 2 tbsp water and fry 1 minute.
+> Stir in the onion-dahi paste. Cover and cook on low for 25 minutes, stirring every 8 minutes so it does not catch.
+> When the oil floats on top and the chicken is tender, add garam masala and kewra and simmer 5 minutes.
+> Serve with sheermal, naan or plain rice.
 ~ Use 1/4 cup oil and drain the browned onions on a paper towel.
 
 @ Chicken Handi | چکن ہانڈی | main | 45 | Medium | 4 | 🍲 | 
 chickenbl 700g, onion 2, tomato 3, yogurt 0.5cup, cream 0.25cup, ggpaste 1tbsp, redchilli 1tsp, turmeric 0.5tsp, garammasala 1tsp, kasurimethi 1tsp, oil 0.25cup, salt 1.5tsp, greenchilli 3
-> Fry onion until light golden, add ginger-garlic and chicken and cook 5 minutes.
-> Add tomatoes and spices and bhuno until the oil separates.
-> Stir in dahi and cook 10 minutes.
-> Finish with cream, kasuri methi and green chillies.
+> Cut the boneless chicken into bite-sized cubes.
+> Fry the chopped onions in oil until light golden, about 6 minutes.
+> Add ginger-garlic and the chicken and cook 5 minutes until the chicken is white.
+> Add chopped tomatoes, red chilli, turmeric and salt. Cover and cook 8 minutes until the tomatoes melt.
+> Uncover and bhuno on medium-high until the oil separates.
+> Lower the heat, stir in whisked dahi and cook 8 to 10 minutes.
+> Add cream, crushed kasuri methi, garam masala and slit green chillies and simmer 2 minutes.
+> Serve in the handi with naan.
 
 @ Chicken Jalfrezi | چکن جلفریزی | main | 30 | Easy | 4 | 🫑 | 
 chickenbl 600g, capsicum 2, onion 2, tomato 3, ggpaste 1tbsp, ketchup 2tbsp, chillisauce 1tbsp, redchilli 1tsp, turmeric 0.5tsp, cumin 1tsp, oil 3tbsp, salt 1tsp
-> Cut chicken into strips. Cut capsicum, onion and 1 tomato into cubes.
-> Fry chicken in oil with ginger-garlic until white.
-> Add 2 chopped tomatoes and spices and cook 8 minutes.
-> Add sauces and the cubed vegetables and stir-fry 3 minutes so they stay crunchy.
+> Cut the chicken into thin strips. Cut the capsicum, 1 onion and 1 tomato into large cubes and keep aside. Chop the other onion and tomatoes.
+> Heat the oil and fry the zeera for 20 seconds, then add the chopped onion and cook until soft.
+> Add ginger-garlic and the chicken and stir-fry on high for 5 minutes until white.
+> Add the chopped tomatoes, red chilli, turmeric and salt. Cover and cook 8 minutes.
+> Uncover and cook until the masala thickens.
+> Add ketchup and chilli sauce and stir 1 minute.
+> Add the cubed capsicum, onion and tomato and stir-fry on high for 2 to 3 minutes only. They should stay crunchy and bright.
+> Serve hot with chapati or rice.
 
 @ Chicken Tikka Boti | چکن تکہ بوٹی | main | 25 | Easy | 4 | 🍢 | 
 chickenbl 700g, yogurt 0.5cup, ggpaste 1tbsp, masalamix 0.5, lemon 1, oil 2tbsp, salt 0.5tsp
-> Mix chicken cubes with dahi, ginger-garlic, tikka masala and lemon juice. Marinate at least 30 minutes.
-> Thread onto skewers or spread on a tray.
-> Grill, air-fry at 200°C for 15 minutes, or cook in a hot pan with oil, turning until charred.
-> For a smoky taste, put a hot coal in a foil cup with a drop of oil and cover for 2 minutes.
+> Cut the chicken into 4 cm cubes.
+> Rub with lemon juice and salt and leave 10 minutes.
+> Add dahi, ginger-garlic, tikka masala and oil and mix well. Marinate at least 1 hour, or overnight in the fridge.
+> Thread the pieces onto skewers, leaving a small gap between them so they cook evenly.
+> Grill over hot coals, in a very hot griddle pan, or under the oven grill for 10 to 12 minutes, turning every 3 minutes, until charred at the edges.
+> For a smoky taste without a grill, put the cooked boti in a pot, set a hot coal in a foil cup in the middle, add a drop of oil to the coal and cover for 5 minutes.
+> Serve with green chutney, onion rings and naan.
 
 @ Chicken Tikka Leg Pieces | چکن تکہ | main | 50 | Easy | 4 | 🍗 | 
 chickenleg 4, yogurt 0.5cup, ggpaste 1tbsp, masalamix 0.5, lemon 1, oil 2tbsp
-> Make deep cuts in the leg pieces.
-> Rub with lemon, then with dahi, ginger-garlic and tikka masala. Marinate 2 hours or overnight.
-> Bake at 200°C for 35 to 40 minutes, turning once, or air-fry at 190°C for 25 minutes.
+> Make 3 deep cuts in each leg piece, down to the bone, so the masala reaches the inside.
+> Rub with lemon juice and a pinch of salt and leave 15 minutes.
+> Mix dahi, ginger-garlic, tikka masala and oil and rub it well into the cuts. Marinate 2 hours, or overnight in the fridge.
+> Heat the oven to 220°C. Line a tray with foil and set a wire rack on top.
+> Bake the legs on the rack for 25 minutes. Turn, brush with leftover marinade and bake 10 to 15 minutes more.
+> Switch to grill for the last 3 minutes to char the top.
+> Smoke with a hot coal for 5 minutes if you like and serve with chutney.
 
 @ Chicken Malai Boti | ملائی بوٹی | main | 30 | Easy | 4 | 🍢 | 
 chickenbl 700g, cream 0.33cup, yogurt 0.25cup, cheese 30g, ggpaste 1tbsp, blackpepper 1tsp, greenchilli 3, cardamom 3, lemon 1, salt 1tsp, butter 1tbsp
-> Blend cream, dahi, cheese, green chillies, cardamom, pepper and salt.
-> Coat the chicken cubes with ginger-garlic and lemon, then the cream mix. Rest 1 hour.
-> Grill or air-fry at 200°C for 15 minutes, brushing with butter halfway.
+> Cut the chicken into large cubes, about 4 cm.
+> Blend the cream, dahi, grated cheese, green chillies, ginger-garlic, pepper, cardamom seeds, lemon juice and salt into a smooth, thick marinade.
+> Coat the chicken and marinate for at least 2 hours. Longer is better.
+> Thread onto skewers and grill over medium coals or a griddle pan for 10 to 12 minutes, turning often.
+> Brush with melted butter in the last 2 minutes. Malai boti should be pale with light golden spots, not dark.
+> Serve with mint chutney and naan.
 ~ Use hung dahi instead of cream for a much lighter boti.
 
 @ Chicken Reshmi Kebab | ریشمی کباب | main | 40 | Medium | 4 | 🍢 | freezer
 chickenmince 600g, onion 1, cream 0.25cup, egg 1, ggpaste 1tbsp, greenchilli 3, garammasala 1tsp, blackpepper 1tsp, salt 1tsp, butter 1tbsp
-> Squeeze the water from grated onion and mix with the mince and all other ingredients except butter.
-> Chill 30 minutes, then shape long kebabs around skewers with wet hands.
-> Grill, bake at 200°C for 18 minutes, or pan-fry, brushing with butter.
+> Grate the onion and squeeze out all the juice in a cloth.
+> Mix the chicken mince with the onion, cream, egg, ginger-garlic, chopped chillies, garam masala, pepper and salt.
+> Knead with your hand for 5 minutes until very smooth and sticky. This gives reshmi (silky) kebabs their texture.
+> Chill for 30 minutes so the mix is easier to shape.
+> With wet hands, wrap portions around skewers into long kebabs.
+> Grill over medium coals or bake at 220°C for 15 minutes, turning once, until lightly golden.
+> Brush with butter as they come off the heat and serve with mint raita.
 
 @ Chicken Shashlik | چکن شاشلک | main | 40 | Medium | 4 | 🫑 | chinese
 chickenbl 600g, capsicum 2, onion 2, tomato 2, soy 2tbsp, vinegar 2tbsp, ketchup 0.33cup, chillisauce 2tbsp, ggpaste 1tbsp, blackpepper 1tsp, oil 2tbsp, salt 1tsp, cornflour 1tbsp, water 1cup
-> Marinate chicken cubes in soy, vinegar, ginger-garlic and pepper for 20 minutes.
-> Thread chicken, capsicum, onion and tomato on skewers and pan-grill in oil until cooked.
-> Simmer ketchup, chilli sauce, soy, water and cornflour into a glossy sauce.
-> Pour the sauce over the skewers. Serve with egg fried rice.
+> Cut the chicken into 3 cm cubes. Cut capsicum, onion and tomatoes into similar-sized squares.
+> Marinate the chicken with soy, vinegar, ginger-garlic, pepper and salt for 30 minutes.
+> Thread chicken and vegetables alternately onto skewers.
+> Cook the skewers in a pan with 2 tbsp oil on medium-high for 10 minutes, turning, until the chicken is cooked. Remove.
+> In the same pan add the ketchup, chilli sauce and water and bring to a boil.
+> Thicken with cornflour mixed in 2 tbsp water and cook until glossy.
+> Put the skewers back and spoon the sauce over. Serve on egg fried rice.
 
 @ Chicken Manchurian | چکن منچورین | main | 35 | Medium | 4 | 🥡 | chinese
 chickenbl 500g, egg 1, cornflour 3tbsp, capsicum 1, onion 1, springonion 3, ketchup 0.5cup, chillisauce 2tbsp, soy 2tbsp, vinegar 1tbsp, sugar 1tsp, ggpaste 1tbsp, oil 3tbsp, water 1cup, salt 0.5tsp
-> Coat chicken cubes in egg, 2 tbsp cornflour and salt. Shallow-fry until golden and set aside.
-> Stir-fry ginger-garlic, onion and capsicum in a little oil.
-> Add ketchup, chilli sauce, soy, vinegar, sugar and water. Thicken with 1 tbsp cornflour mixed in water.
-> Add the chicken and spring onion and toss. Serve with fried rice.
+> Cut the chicken into small cubes. Coat with beaten egg, cornflour and a pinch of salt.
+> Shallow fry in 3 tbsp oil until golden and crisp, about 5 minutes. Remove.
+> In the same pan, fry ginger-garlic for 30 seconds, then add cubed capsicum and onion and stir-fry 1 minute.
+> Add ketchup, chilli sauce, soy, vinegar, sugar and water and bring to a boil.
+> Mix 1 tbsp cornflour with 2 tbsp water and stir in until the sauce is thick and glossy.
+> Add the chicken and toss to coat. Top with spring onions.
+> Serve straight away with egg fried rice before the coating softens.
 
 @ Chicken Chowmein | چکن چاؤمین | main | 25 | Easy | 4 | 🍜 | chinese
 noodles 300g, chickenbl 300g, cabbage 150g, carrot 1, capsicum 1, springonion 3, soy 3tbsp, chillisauce 2tbsp, vinegar 1tbsp, ggpaste 1tsp, blackpepper 1tsp, oil 3tbsp, salt 0.5tsp
-> Boil noodles until just done, drain and toss with a little oil.
-> Stir-fry thin chicken strips with ginger-garlic on high until cooked.
-> Add julienned vegetables and toss 2 minutes.
-> Add noodles, sauces and pepper and toss well on high heat.
+> Boil the noodles 1 minute less than the packet says. Drain, rinse with cold water and toss with 1 tsp oil.
+> Slice the chicken into thin strips. Shred the cabbage and cut carrot and capsicum into thin sticks.
+> Heat a wok until smoking. Add 2 tbsp oil and stir-fry the chicken with ginger-garlic for 4 minutes. Remove.
+> Add the rest of the oil and the vegetables and toss on the highest heat for 2 minutes. They should still crunch.
+> Add the noodles, chicken, soy, chilli sauce, vinegar, pepper and salt.
+> Toss with two spoons for 2 minutes until everything is coated and hot.
+> Finish with chopped spring onions.
 
 @ Chicken Macaroni | چکن میکرونی | main | 30 | Easy | 4 | 🍝 | 
 pasta 300g, chickenbl 300g, capsicum 1, carrot 1, onion 1, ketchup 0.33cup, chillisauce 2tbsp, soy 1tbsp, ggpaste 1tsp, redchilli 0.5tsp, blackpepper 0.5tsp, oil 3tbsp, salt 1tsp
-> Boil macaroni in salted water and drain.
-> Fry onion, ginger-garlic and small chicken pieces until cooked.
-> Add vegetables and spices and stir-fry 3 minutes.
-> Add sauces and macaroni and toss well.
+> Boil the macaroni in salted water until just done. Drain and toss with a drop of oil.
+> Cut the chicken into small strips and the vegetables into small dice.
+> Fry the onion in oil until soft, then add ginger-garlic and chicken and cook 5 minutes.
+> Add the carrot and cook 2 minutes, then the capsicum.
+> Stir in ketchup, chilli sauce, soy, red chilli, pepper and salt.
+> Add the macaroni and toss on medium heat for 3 minutes until coated. Lunch-box favourite.
 
 @ Chicken Biryani | چکن بریانی | main | 90 | Hard | 8 | 🍚 | weekend
 rice 3cup, chicken 1kg, onion 3, tomato 3, yogurt 1cup, potato 2, ggpaste 2tbsp, masalamix 1, oil 0.66cup, greenchilli 4, mint 0.25cup, coriander 0.25cup, lemon 1, saffron 0.25tsp, salt 1tbsp
-> Soak rice 30 minutes. Fry sliced onions in oil until golden and remove half.
-> Add chicken and ginger-garlic, then tomatoes, biryani masala and dahi. Cook until the oil separates. Add fried potato halves.
-> Boil rice in heavily salted water until 80% done and drain.
-> Layer rice over the chicken with mint, coriander, fried onion, green chilli, lemon slices and food colour.
-> Cover tightly and steam (dum) on very low heat for 15 to 20 minutes.
+> Wash the rice and soak it for 30 minutes.
+> Fry the sliced onions in oil until deep golden. Lift out half and keep aside for layering.
+> Add the chicken and ginger-garlic to the remaining onions and oil and fry 5 minutes.
+> Add chopped tomatoes, dahi, biryani masala and the potato halves. Cover and cook on medium for 20 minutes until the chicken is tender and the oil rises.
+> Boil a large pot of water with plenty of salt. Add the drained rice and boil 6 to 7 minutes until 70 percent done (the grain breaks with a hard centre). Drain.
+> Spread half the rice over the chicken. Add the mint, coriander, green chillies, lemon slices and half the fried onions. Cover with the remaining rice and onions.
+> Sprinkle saffron soaked in 3 tbsp warm milk on top.
+> Cover tightly (seal with foil or dough) and cook on the lowest heat for 15 to 20 minutes. Mix gently from the sides when serving.
 ~ Use 1/3 cup oil and skip the potato to cut about 150 kcal per plate.
 
 @ Chicken Pulao | چکن پلاؤ | main | 60 | Medium | 6 | 🍚 | 
 rice 3cup, chicken 1kg, onion 2, ggpaste 1tbsp, wholespice 1tbsp, cumin 1tsp, yogurt 0.5cup, greenchilli 4, oil 0.5cup, salt 1tbsp, water 6cup
-> Soak rice 30 minutes.
-> Boil chicken with water, whole spices, half the onion, ginger-garlic and salt for 25 minutes to make yakhni. Strain and keep the chicken.
-> Fry the remaining onion until golden, add zeera, the chicken and dahi and fry 5 minutes.
-> Add the rice and 4.5 cups of yakhni. Boil until the water dries, then cover and dum on low for 15 minutes.
+> Wash and soak the rice for 30 minutes.
+> Fry the sliced onions in oil until golden.
+> Add the whole spices and zeera and fry 30 seconds.
+> Add the chicken and ginger-garlic and fry 5 minutes on high.
+> Add the dahi and green chillies and cook 5 minutes until the oil separates.
+> Add the water and salt and bring to a rolling boil. Taste the water. It should be slightly saltier than you like.
+> Add the drained rice and cook on high until the water dries down to the surface of the rice.
+> Cover with a lid wrapped in a cloth and cook on the lowest heat for 15 minutes. Fluff with a fork and serve with raita.
 
 @ Chicken Yakhni Soup | یخنی | main | 60 | Easy | 4 | 🍲 | 
 chicken 500g, onion 1, garlic 4, ginger 1tbsp, wholespice 1tbsp, blackpepper 1tsp, salt 1tsp, water 8cup, lemon 1
-> Put everything except lemon in a pot and bring to a boil.
-> Skim the foam, cover and simmer on low for 45 minutes.
-> Strain, shred the chicken back in, and serve with lemon and black pepper.
+> Use bone-in chicken pieces for the best flavour.
+> Put the chicken, onion, crushed garlic, ginger, whole spices, pepper, salt and water in a pot.
+> Bring to a boil and skim off the foam that rises in the first 5 minutes.
+> Cover and simmer on low for 40 minutes until the broth is golden and the chicken falls off the bone.
+> Strain the yakhni. Shred the chicken and return it to the broth.
+> Serve hot with lemon juice and black pepper. Good when someone has a cold.
 
 @ Chicken Corn Soup | چکن کارن سوپ | main | 40 | Easy | 4 | 🥣 | chinese
 chickenbl 200g, corn 1cup, egg 2, stock 6cup, cornflour 4tbsp, soy 1tbsp, vinegar 1tbsp, salt 1tsp, blackpepper 0.5tsp
-> Boil the chicken in the stock for 15 minutes, then shred.
-> Add corn and bring back to a boil.
-> Stir in cornflour mixed with water until thick.
-> Pour in beaten eggs in a thin stream while stirring. Season, and serve with chilli vinegar and soy.
+> Boil the chicken in the stock for 15 minutes, then shred it finely.
+> Blend half the corn into a coarse paste and add all the corn to the stock. Boil 5 minutes.
+> Add the chicken, salt and pepper.
+> Mix the cornflour in 0.5 cup cold water and stir it in. Cook 2 minutes until thick.
+> Beat the eggs and pour them in a thin stream while stirring gently to make silky ribbons.
+> Add soy and vinegar. Serve with chilli sauce and vinegar with green chillies.
 
 @ Palak Chicken | پالک چکن | main | 45 | Easy | 4 | 🥬 | 
 chicken 900g, spinach 500g, onion 2, tomato 2, ggpaste 1tbsp, redchilli 1tsp, turmeric 0.5tsp, garammasala 1tsp, oil 0.25cup, salt 1.5tsp, greenchilli 3
-> Boil the palak 5 minutes, drain and blend roughly.
-> Fry onion, add chicken and ginger-garlic and fry 5 minutes.
-> Add tomatoes and spices and cook until the oil separates.
-> Add the palak and cook 10 minutes on medium until thick.
+> Wash the spinach well, boil it for 3 minutes, then blend into a coarse puree.
+> Fry the chopped onions in oil until golden.
+> Add the chicken and ginger-garlic and fry 5 minutes.
+> Add tomatoes, red chilli, turmeric and salt. Cover and cook 15 minutes.
+> Bhuno uncovered until the oil separates.
+> Add the spinach puree and green chillies and cook 10 minutes on medium, stirring.
+> Finish with garam masala. Serve with roti.
 
 @ Achari Chicken | اچاری چکن | main | 45 | Medium | 4 | 🍲 | 
 chicken 1kg, yogurt 0.75cup, tomato 3, onion 1, ggpaste 1tbsp, mustardseed 1tsp, cumin 1tsp, redchilli 1.5tsp, turmeric 0.5tsp, greenchilli 6, lemon 1, oil 0.33cup, salt 1.5tsp
-> Crackle mustard, kalonji and zeera in hot oil. Add onion and fry until soft.
-> Add chicken and ginger-garlic and fry 5 minutes.
-> Add tomatoes, dahi and spices and cook covered for 15 minutes.
-> Stuff green chillies with a little spice and lemon and add on top. Cook 5 more minutes.
+> Dry roast the rai, zeera and a pinch of methi and saunf if you have them for 1 minute. Coarsely grind. This is your achari masala.
+> Mix half the achari masala with lemon juice and stuff into slit green chillies.
+> Fry the onion in oil until soft, add the chicken and ginger-garlic and fry 6 minutes.
+> Add tomatoes, red chilli, turmeric and salt. Cover and cook 15 minutes.
+> Add the dahi and remaining achari masala and cook until the oil separates.
+> Lay the stuffed chillies on top, cover and cook on low for 8 minutes.
+> Serve with naan. Tangy and spicy.
 
 @ Butter Chicken | بٹر چکن | main | 50 | Medium | 4 | 🍛 | 
 chickenbl 700g, yogurt 0.5cup, tomato 5, butter 3tbsp, cream 0.33cup, ggpaste 1tbsp, redchilli 1.5tsp, garammasala 1tsp, kasurimethi 1tsp, sugar 1tsp, salt 1.5tsp, oil 1tbsp
-> Marinate chicken in dahi, ginger-garlic, red chilli and salt. Pan-grill or air-fry until charred.
-> Cook chopped tomatoes in butter for 15 minutes, then blend smooth.
-> Add garam masala, sugar and kasuri methi to the sauce, then the chicken.
-> Simmer 10 minutes and stir in the cream.
+> Marinate the chicken in dahi, half the ginger-garlic, half the chilli and salt for 1 hour.
+> Grill, air fry, or cook the chicken in a hot pan with the oil until charred at the edges. Keep aside.
+> Blend the tomatoes into a smooth puree.
+> Melt 2 tbsp butter, add the rest of the ginger-garlic and fry 1 minute.
+> Add the tomato puree, the rest of the chilli and salt and simmer 15 minutes until thick and darker red.
+> Add the chicken, sugar, garam masala and crushed kasuri methi and simmer 5 minutes.
+> Stir in the cream and the last tbsp of butter. Serve with naan.
 ~ Use 1 tbsp butter and half the cream. The tomato sauce still carries it.
 
 @ Chicken Tikka Masala | چکن تکہ مصالحہ | main | 45 | Medium | 4 | 🍛 | 
 chickenbl 700g, yogurt 0.5cup, masalamix 0.5, onion 2, tomato 3, cream 0.25cup, ggpaste 1tbsp, oil 3tbsp, salt 1tsp, coriander 2tbsp
-> Marinate chicken in dahi and tikka masala. Grill or pan-sear until charred.
-> Fry onions until golden, add ginger-garlic and tomatoes and cook into a thick masala.
-> Add the chicken and a splash of water and simmer 10 minutes.
-> Stir in cream and garnish with coriander.
+> Marinate the chicken in dahi and half the tikka masala for 30 minutes.
+> Cook the chicken in a very hot pan with 1 tbsp oil until charred. Remove.
+> Fry the chopped onions in the remaining oil until golden.
+> Add ginger-garlic, then chopped tomatoes, the remaining masala and salt. Cook 10 minutes until thick.
+> Blend the gravy smooth if you want it restaurant-style.
+> Add the chicken and half a cup water and simmer 8 minutes.
+> Stir in cream and coriander and serve with rice or naan.
 
 @ Chicken Aloo Salan | چکن آلو کا سالن | main | 50 | Easy | 5 | 🍲 | 
 chicken 1kg, potato 4, onion 2, tomato 3, ggpaste 1tbsp, redchilli 1.5tsp, turmeric 0.5tsp, corianderpowder 1tbsp, garammasala 1tsp, oil 0.33cup, salt 2tsp, water 3cup, coriander 2tbsp
-> Fry onions until golden, add chicken and ginger-garlic and fry 5 minutes.
-> Add tomatoes and spices and bhuno until oil separates.
-> Add halved potatoes and water. Cover and cook 20 minutes until the potatoes are soft.
-> Finish with garam masala and coriander.
+> Peel the potatoes and cut into large halves.
+> Fry the sliced onions in oil until golden.
+> Add the chicken and ginger-garlic and fry 5 minutes.
+> Add tomatoes, red chilli, turmeric, dhania powder and salt. Cover and cook 8 minutes.
+> Bhuno on high until the oil separates.
+> Add the potatoes and fry 3 minutes.
+> Add the water, cover and simmer 20 minutes until the potatoes are soft.
+> Add garam masala and coriander. Everyday salan with roti or rice.
 
 @ Chicken Shami Kebab | چکن شامی کباب | main | 75 | Medium | 8 | 🧆 | freezer
 chickenbl 500g, daalchana 0.5cup, onion 1, garlic 6, ginger 1tbsp, redchilliwhole 6, wholespice 1tbsp, egg 2, mint 2tbsp, greenchilli 2, salt 1.5tsp, water 3cup, oil 0.33cup
-> Boil chicken, chana daal, onion, garlic, ginger, whole chillies, spices and salt in water until the daal is soft and the water dries.
-> Grind into a smooth mix. Add chopped mint and green chilli.
-> Shape 16 kebabs. Freeze now if you like.
-> Dip each in beaten egg and shallow-fry until golden.
+> Soak the chana daal for 1 hour.
+> Put the chicken, daal, onion, garlic, ginger, whole red chillies, whole spices, salt and water in a pot.
+> Cook covered for 30 minutes, then uncover and cook until all the water is gone and it is completely dry. Wet mix makes kebabs break.
+> Remove large whole spices, then grind everything into a smooth dough.
+> Mix in 1 egg, chopped mint and green chillies.
+> Shape into 16 flat round kebabs. You can freeze them now.
+> To cook, dip each kebab in the second beaten egg and shallow fry 2 minutes per side until golden.
 ~ Brush with oil and air-fry at 190°C for 10 minutes instead of shallow-frying.
 
 @ Chicken Steam Roast | چکن اسٹیم روسٹ | main | 70 | Medium | 4 | 🍗 | 
 chicken 1.2kg, yogurt 0.5cup, ggpaste 1tbsp, lemon 1, masalamix 0.5, oil 2tbsp, salt 0.5tsp
-> Make cuts in the chicken pieces and marinate in dahi, lemon, ginger-garlic and roast masala for 2 hours.
-> Steam in a steamer or a pot with a rack for 30 minutes.
-> Shallow-fry or air-fry briefly for colour.
+> Make deep cuts in the chicken pieces.
+> Marinate with dahi, ginger-garlic, lemon, masala and salt for 2 hours.
+> Put a rack in a large pot with 2 cups water. Lay the chicken on it, cover and steam on medium for 25 minutes.
+> Heat the oil in a pan and fry the steamed pieces on medium for 5 minutes, turning, until golden.
+> Serve with naan, salad and raita.
 
 @ Chicken Fajita Wrap | چکن فاہیتا رول | main | 25 | Easy | 4 | 🌯 | 
 tortilla 4, chickenbl 500g, capsicum 2, onion 1, ggpaste 1tsp, redchilli 1tsp, cumin 1tsp, blackpepper 0.5tsp, lemon 1, yogurt 0.5cup, oil 1tbsp, salt 1tsp
-> Toss chicken strips with spices, lemon and salt.
-> Sear in a hot pan with oil, then add sliced capsicum and onion for 3 minutes.
-> Fill warm wraps with chicken and a spoon of garlic dahi, then roll.
+> Slice the chicken into thin strips and toss with ginger-garlic, chilli, cumin, pepper, lemon and salt.
+> Slice the capsicum and onion into thin strips.
+> Heat the oil in a pan until very hot and sear the chicken for 5 minutes.
+> Add the vegetables and stir-fry 2 minutes so they stay crisp.
+> Warm the tortillas in a dry pan for 20 seconds per side.
+> Spread dahi on each tortilla, add the fajita filling and roll tightly.
 
 @ Grilled Chicken Breast with Sabzi | گرلڈ چکن | main | 25 | Easy | 2 | 🍗 | 
 chickenbreast 2, lemon 1, garlic 3, blackpepper 1tsp, redchilli 0.5tsp, oliveoil 1tbsp, salt 0.75tsp, beans 150g, carrot 1
-> Flatten the breasts slightly. Rub with crushed garlic, lemon, spices and oil.
-> Grill or pan-sear 5 to 6 minutes per side until cooked through.
-> Steam or sauté the beans and carrots with a pinch of salt and pepper and serve alongside.
+> Pound the thick end of each breast so it is an even thickness. This stops the thin end drying out.
+> Rub with lemon juice, crushed garlic, pepper, chilli, olive oil and salt. Rest 20 minutes.
+> Heat a griddle or heavy pan until very hot.
+> Cook the chicken 5 to 6 minutes per side without moving it, until grill marks form and it is cooked through.
+> Rest 5 minutes before slicing.
+> Meanwhile steam or stir-fry the beans and sliced carrot for 4 minutes with a pinch of salt.
+> Plate the sliced chicken with the vegetables and a lemon wedge.
 
 @ Chicken Rice Bowl | چکن رائس باؤل | main | 30 | Easy | 2 | 🍚 | 
 rice 0.66cup, chickenbreast 2, yogurt 0.5cup, cucumber 1, tomato 1, masalamix 0.25, lemon 1, salt 0.5tsp, oil 1tbsp
-> Cook the rice.
-> Coat the chicken in tikka masala and lemon, pan-sear, then slice.
-> Make a quick raita by mixing dahi and grated cucumber with salt.
-> Build bowls of rice, chicken, chopped tomato and raita.
+> Cook the rice and let it cool slightly.
+> Cut the chicken into cubes and marinate in half the dahi, tikka masala and salt for 20 minutes.
+> Cook in a hot pan with the oil for 8 to 10 minutes until charred.
+> Dice the cucumber and tomato.
+> Whisk the remaining dahi with a pinch of salt.
+> Bowl the rice, chicken, salad and dahi. Add lemon. Packs well for meal prep.
 
 @ Peshawari Chicken Charsi Karahi | چرسی کڑاہی | main | 40 | Medium | 4 | 🥘 | 
 chicken 1kg, tomato 5, ghee 0.33cup, salt 1.5tsp, greenchilli 6, blackpepper 1tsp, ginger 1tbsp
-> Heat ghee in a karahi and fry the chicken with salt on high until golden.
-> Add whole tomatoes, cover 5 minutes, then remove the skins and mash.
-> Cook on high until the ghee separates. Add green chillies and pepper and top with ginger.
+> This karahi uses only ghee, tomatoes, salt and chillies, like the Namak Mandi dhabas.
+> Heat the ghee in a karahi until very hot. Add the chicken and salt and fry on high for 10 minutes until golden.
+> Cover and let it cook in its own juices for 8 minutes.
+> Halve the tomatoes and add them skin side up. Cover 5 minutes.
+> Pull off the skins and mash the tomatoes in. Bhuno on high until the ghee separates.
+> Add green chillies, black pepper and ginger. Serve in the karahi with naan.
 ~ Swap half the ghee for oil and drain the extra fat before serving.
 
 @ Chicken Haleem | حلیم | main | 240 | Hard | 8 | 🍲 | weekend,freezer
 chicken 1kg, daalchana 0.5cup, daalmoong 0.25cup, daalmasoor 0.25cup, daalmash 0.25cup, oats 0.5cup, rice 0.25cup, onion 3, ggpaste 2tbsp, masalamix 1, oil 0.5cup, water 12cup, salt 1tbsp, ginger 2tbsp, lemon 2
-> Soak the daals, rice and oats overnight. Boil them in 8 cups water until very soft, then blend.
-> Fry 1 sliced onion until golden, add chicken, ginger-garlic and haleem masala and cook until tender. Shred the chicken.
-> Combine the chicken and daal mix with 4 cups water and cook on low for 1 hour, stirring and beating with a wooden spoon.
-> Serve with fried onion, ginger, green chilli, lemon and chaat masala.
+> Soak all the daals, rice and oats together for at least 2 hours.
+> Boil the chicken with half the ginger-garlic and salt in 4 cups water until tender. Shred the meat and keep the stock.
+> Boil the soaked grains in the remaining water for 1 hour until completely soft. Blend into a thick paste.
+> Fry the sliced onions until brown. Remove half for garnish.
+> In the same oil fry the rest of the ginger-garlic and the haleem masala, then add the shredded chicken and stock.
+> Add the grain paste and cook on low for 30 minutes, stirring often and beating with a wooden spoon until it is stringy.
+> Serve topped with fried onions, ginger, green chillies, lemon and chaat masala.
 
 @ Chicken Kofta Curry | چکن کوفتے | main | 60 | Medium | 5 | 🍲 | freezer
 chickenmince 600g, onion 3, tomato 3, yogurt 0.5cup, ggpaste 1tbsp, redchilli 1.5tsp, turmeric 0.5tsp, garammasala 1.5tsp, breadcrumbs 2tbsp, egg 1, oil 0.33cup, salt 2tsp, coriander 2tbsp, water 2cup
-> Mix the mince with 1 grated onion, egg, breadcrumbs, garam masala and salt. Roll into balls.
-> Make a masala with fried onion, ginger-garlic, tomatoes, dahi and spices.
-> Add water and bring to a boil. Gently drop in the koftas.
-> Cover and cook 20 minutes without stirring, only shaking the pot.
+> Mix the chicken mince with 1 grated onion, breadcrumbs, egg, half the garam masala and salt.
+> Shape into 20 small koftay with wet hands. Chill 15 minutes.
+> Fry the remaining onions in oil until golden.
+> Add ginger-garlic, tomatoes, chilli, turmeric and salt and bhuno until oily.
+> Stir in the dahi and cook 3 minutes, then add the water and bring to a boil.
+> Gently slip in the koftay one by one. Do not stir for 10 minutes or they break. Swirl the pot instead.
+> Cover and simmer 15 minutes. Add the rest of the garam masala and coriander.
 
 @ Chicken Ginger | چکن جنجر | main | 30 | Easy | 4 | 🫚 | chinese
 chickenbl 600g, ginger 3tbsp, garlic 6, tomato 2, soy 1tbsp, chillisauce 1tbsp, blackpepper 1tsp, greenchilli 3, springonion 3, oil 3tbsp, salt 1tsp
-> Fry lots of julienned ginger and garlic in oil.
-> Add chicken strips and cook on high until white.
-> Add chopped tomatoes, sauces and pepper and cook 8 minutes.
-> Finish with green chilli and spring onion.
+> Cut the chicken into thin strips. Cut the ginger into thin matchsticks.
+> Heat the oil and fry half the ginger and the chopped garlic for 1 minute.
+> Add the chicken and stir-fry on high for 5 minutes.
+> Add the chopped tomatoes, soy, chilli sauce, pepper and salt and cook 5 minutes.
+> Add the rest of the ginger, slit green chillies and spring onions and toss 1 minute.
+> Serve with rice or naan.
 
 @ Chicken Lemon Pepper | لیمن پیپر چکن | main | 25 | Easy | 3 | 🍋 | 
 chickenbreast 3, lemon 2, blackpepper 2tsp, garlic 4, butter 1tbsp, oliveoil 1tbsp, salt 1tsp, stock 0.5cup
-> Season chicken with salt, crushed pepper and lemon zest.
-> Sear in oil 5 minutes per side, then remove.
-> Add butter, garlic, lemon juice and stock to the pan and reduce for 2 minutes. Spoon over the chicken.
+> Butterfly or pound the breasts to even thickness.
+> Rub with lemon zest, crushed black pepper, crushed garlic and salt.
+> Sear in olive oil in a hot pan for 5 minutes per side. Remove.
+> Add butter, the stock and lemon juice to the pan and simmer 2 minutes, scraping up the brown bits.
+> Return the chicken and spoon the lemony sauce over. Serve with rice or vegetables.

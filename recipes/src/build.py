@@ -16,7 +16,7 @@ def grams(iid,q,u):
 TYPES={'breakfast','main','snack','sweet','side','drink'}
 EQ=['oven','airfryer','grill','blender','pressure','microwave']
 import re as _re
-EQRX={'oven':r'\boven\b|\bbake','airfryer':r'air ?fr[iy]er','grill':r'\bgrill|\bbbq\b|\bcoals?\b|barbecue|skewers? over','blender':r'\bblend|\bblender|chopper','pressure':r'pressure cooker','microwave':r'microwave'}
+EQRX={'oven':r'\boven\b|\bbake','airfryer':r'air[ -]?fr[iy]','grill':r'\bgrill|\bbbq\b|over (?:hot )?coals|barbecue|skewers? over','blender':r'\bblend|\bblender|chopper','pressure':r'pressure cooker','microwave':r'microwave'}
 out=[];errs=[]
 for fn in sorted(glob.glob('r*.txt')):
     for blk in open(fn).read().split('\n@ ')[0:]:

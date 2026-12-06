@@ -158,9 +158,11 @@ egg 4pc, salt 0.25tsp, blackpepper 0.25tsp
 
 @ Air Fryer Vegetables | ایئر فرائر سبزیاں | side | 20 | Easy | 3 | 🥦 | veg,airfryer | Grilled vegetables
 broccoli 1cup, capsicum 1pc, carrot 1pc, zucchini 1pc, oliveoil 1tbsp, garlic 2pc, salt 0.5tsp, blackpepper 0.5tsp
-> Cut all vegetables into bite-sized pieces.
-> Toss with oil, garlic, salt and pepper.
-> Air fry at 200°C for 10 to 12 minutes, shaking halfway, until tender with charred tips.
+> Cut the broccoli into florets and the capsicum, carrot and zucchini into bite-sized pieces. Cut the carrot smaller as it takes longest.
+> Toss with the olive oil, crushed garlic, salt and black pepper.
+> Heat the air fryer to 200°C.
+> Spread the vegetables in one layer and air-fry 10 to 12 minutes, shaking halfway, until tender with charred tips.
+> Serve as a side, or toss with rice or pasta.
 
 @ Air Fryer Malai Boti | ایئر فرائر ملائی بوٹی | main | 30 | Easy | 3 | 🍢 | airfryer,gym | =Murgh malai
 chickenbl 500g, yogurt 0.25cup, cream 3tbsp, cheese 2tbsp, ggpaste 1tbsp, greenchilli 3pc, blackpepper 1tsp, cardamom 2pc, salt 1tsp, oil 1tbsp
@@ -241,9 +243,12 @@ fish 800g, yogurt 0.33cup, masalamix 2tbsp, ajwain 1tsp, ggpaste 1tbsp, lemon 1p
 
 @ BBQ Mutton Chops | بار بی کیو مٹن چانپ | main | 60 | Medium | 4 | 🔥 | grill,weekend | =Lamb chop
 lambchops 1kg, yogurt 0.33cup, ggpaste 2tbsp, redchilli 1.5tsp, garammasala 1tsp, blackpepper 1tsp, lemon 2pc, oil 3tbsp, salt 1.5tsp
-> Marinate the chops overnight with dahi, ginger-garlic, spices, lemon and oil. A spoon of raw papaya paste makes them very tender.
-> Grill over hot coals for 6 to 8 minutes on each side, brushing with oil, until charred outside and just pink inside.
-> Rest 5 minutes before serving.
+> Pat the chops dry and make two shallow cuts on the meaty part of each so the marinade gets in.
+> Mix the yogurt, ginger-garlic paste, red chilli, garam masala, black pepper, lemon juice, 1 tbsp oil and salt. A spoon of raw papaya paste makes them very tender.
+> Coat the chops and marinate in the fridge overnight, or at least 6 hours. Take them out 30 minutes before cooking.
+> Light the coals and wait until they are covered in white ash, about 20 minutes. Flames burn the outside before the inside cooks.
+> Grill the chops 6 to 8 minutes per side, brushing with the remaining oil, until charred outside and cooked through. In the oven, grill at 240°C for 18 to 20 minutes, turning once.
+> Rest 5 minutes and serve with naan, onion rings, lemon and mint chutney.
 
 @ BBQ Chicken Wings | بار بی کیو ونگز | snack | 40 | Easy | 4 | 🔥 | grill | =Honey garlic
 chickenwings 1kg, bbqsauce 0.33cup, honey 2tbsp, garlic 4pc, redchilli 1tsp, blackpepper 1tsp, soy 1tbsp, salt 1tsp
@@ -311,9 +316,12 @@ chickenleg 4pc, redchilliwhole 6pc, garlic 5pc, lemon 2pc, vinegar 1tbsp, oliveo
 
 @ Grilled Fish Steaks (Surmai) | گرلڈ سرمئی | main | 25 | Easy | 3 | 🐟 | grill,gym | =Fish tikka
 fish 600g, garlic 3pc, lemon 1pc, redchilli 1tsp, turmeric 0.25tsp, oil 1tbsp, salt 1tsp
-> Rub the surmai steaks with garlic, lemon, chilli, turmeric and salt for 15 minutes.
-> Brush the grill or pan well with oil and get it very hot so the fish does not stick.
-> Grill 4 minutes per side without moving it, until it releases easily.
+> Wash the surmai steaks and pat them completely dry.
+> Mix the crushed garlic, lemon juice, red chilli, turmeric and salt and rub over both sides. Rest 15 minutes, no longer, as lemon starts to cook the fish.
+> Heat a grill pan or the grill until very hot and brush it well with oil so the fish does not stick.
+> Lay the steaks on and grill 4 minutes without moving them. They release easily when ready to flip.
+> Flip once and cook 3 to 4 minutes more until the flesh is opaque at the bone.
+> Serve with lemon wedges and salad.
 
 @ Tandoori Chicken (Grill) | تندوری چکن | main | 70 | Medium | 4 | 🍗 | grill | =Tandoori chicken
 chicken 1kg, yogurt 0.5cup, masalamix 2tbsp, ggpaste 1tbsp, lemon 1pc, mustard 1tsp, kasurimethi 1tsp, oil 2tbsp, salt 1tsp
@@ -382,21 +390,30 @@ chickenbreast 2pc, lettuce 3cup, cheese 0.25cup, bread 2pc, mayo 2tbsp, yogurt 2
 
 @ Air Fryer Chicken Tikka Boti (Boneless) | ایئر فرائر تکہ بوٹی | main | 25 | Easy | 3 | 🍢 | airfryer,gym | =Chicken tikka
 chickenbl 500g, yogurt 0.25cup, masalamix 1tbsp, ggpaste 1tsp, lemon 0.5pc, oil 1tsp
-> Cube the chicken and marinate 30 minutes or more.
-> Air fry at 200°C for 10 to 12 minutes, shaking once.
-> Serve as is, in a wrap or over rice.
+> Cut the chicken into 3 cm cubes and pat dry.
+> Mix the thick yogurt, tikka masala, ginger-garlic paste and lemon juice. Coat the chicken and marinate at least 30 minutes, or overnight.
+> Heat the air fryer to 200°C for 3 minutes.
+> Brush the basket with the oil and spread the chicken in one layer with gaps between pieces. Cook in two batches if needed.
+> Air-fry 10 to 12 minutes, shaking once halfway, until charred at the edges and cooked through.
+> Serve as is with chutney, in a wrap, or over rice.
 
 @ Air Fryer Kofta (Meatballs) | ایئر فرائر کوفتے | main | 25 | Easy | 4 | 🧆 | airfryer | Kofta
 mince 500g, onion 1pc, garlic 2pc, breadcrumbs 0.25cup, egg 1pc, garammasala 1tsp, chilliflakes 1tsp, coriander 2tbsp, salt 1tsp
-> Mix all ingredients and roll into 20 small balls.
-> Air fry at 190°C for 10 to 12 minutes, shaking once.
-> Add to a ready tomato gravy, pasta sauce, or eat with dahi dip.
+> Grate the onion and squeeze out the juice. Crush the garlic and chop the coriander.
+> Mix the mince with the onion, garlic, breadcrumbs, egg, garam masala, chilli flakes, coriander and salt. Knead 2 minutes until sticky.
+> Wet your hands and roll into 20 small, smooth balls.
+> Heat the air fryer to 190°C. Arrange the koftas in one layer and spray or brush with a little oil.
+> Air-fry 10 to 12 minutes, shaking once, until browned and cooked through.
+> Add to a ready tomato gravy or pasta sauce and simmer 5 minutes, or eat with a yogurt dip.
 
 @ Air Fryer Onion Rings | ایئر فرائر انین رنگز | snack | 30 | Easy | 3 | 🧅 | veg,airfryer | Pakora
 onion 2pc, maida 0.5cup, egg 1pc, breadcrumbs 1cup, redchilli 0.5tsp, salt 0.5tsp, oil 1tbsp
-> Slice the onions 1 cm thick and separate the rings.
-> Dip in seasoned flour, then egg, then breadcrumbs.
-> Spray with oil and air fry at 200°C for 8 to 10 minutes, turning once.
+> Slice the onions into 1 cm rounds and separate the rings. Keep the large ones.
+> Set up three bowls: maida mixed with red chilli and salt, the beaten egg, and the breadcrumbs.
+> Dip each ring in flour, then egg, then press into the breadcrumbs. Double-dip in egg and crumbs for extra crunch.
+> Chill 10 minutes so the coating sets.
+> Arrange in one layer in the basket, spray or brush with the oil, and air-fry at 200°C for 8 to 10 minutes, turning once, until golden.
+> Serve hot with ketchup or garlic mayo.
 
 @ Air Fryer Granola Clusters | ایئر فرائر گرینولا | breakfast | 20 | Easy | 4 | 🥣 | veg,airfryer | Muesli
 oats 1.5cup, almonds 0.25cup, honey 3tbsp, peanutbutter 1tbsp, cinnamon 0.5tsp
@@ -413,9 +430,12 @@ banana 2pc, oil 1tsp, salt 0.125tsp, lemon 0.5pc
 
 @ Air Fryer Chicken Cheese Kebab Rolls | ایئر فرائر چیز رولز | snack | 30 | Easy | 4 | 🌯 | airfryer | Spring roll
 chickenbl 250g, cheese 0.5cup, capsicum 0.5pc, blackpepper 0.5tsp, chillisauce 1tbsp, rollsheets 8pc, oil 1tbsp
-> Shred cooked chicken and mix with cheese, chopped capsicum, pepper and chilli sauce.
-> Roll into 8 roll sheets and seal with flour paste.
-> Brush with oil and air fry at 190°C for 8 minutes until crisp. Freezes well.
+> Boil the chicken, shred it finely and cool.
+> Mix with the grated cheese, finely chopped capsicum, black pepper and chilli sauce.
+> Mix 1 tbsp maida with water into a paste.
+> Place 2 tbsp filling near one end of a roll sheet, fold in the sides and roll up tightly. Seal with the paste.
+> Brush with oil and air-fry at 190°C for 8 minutes, turning once, until crisp and golden. Or fry in medium oil for 3 minutes.
+> To freeze, freeze raw on a tray, then bag. Air-fry from frozen for 10 to 12 minutes.
 
 
 @ Air Fryer Stuffed Capsicum | ایئر فرائر بھری شملہ مرچ | main | 30 | Easy | 3 | 🫑 | airfryer | =Stuffed peppers

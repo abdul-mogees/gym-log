@@ -91,9 +91,12 @@ cream 1cup, chocolate 3tbsp, condensed 0.33cup, vanilla 0.5tsp
 
 @ Mango Mousse | مینگو موس | sweet | 20 | Easy | 6 | 🥭 | veg | Ice cream
 mango 2pc, cream 1cup, condensed 0.33cup, jelly 1pc
+> Make the jelly as directed on the packet and let it cool but not set.
 > Blend the mango flesh into a smooth puree.
-> Whip the cream to soft peaks and fold in mango and condensed milk.
-> Set in cups. Top with mango jelly made as per packet and chill 3 hours.
+> Whip the cold cream to soft peaks.
+> Fold the condensed milk and mango puree gently into the cream.
+> Spoon into cups and chill 1 hour, then pour the cooled jelly on top.
+> Chill 2 more hours until set.
 
 @ Biscuit Pudding | بسکٹ پڈنگ | sweet | 30 | Easy | 8 | 🍪 | veg | Trifle
 biscuits 20pc, milk 3cup, custard 3tbsp, sugar 0.33cup, cream 0.5cup, chocolate 1tbsp
@@ -119,9 +122,11 @@ cream 1cup, condensed 0.5cup, milkpowder 0.5cup, milk 0.5cup, cardamom 4pc, pist
 
 @ Gajrela (Carrot Kheer) | گاجریلا | sweet | 60 | Easy | 6 | 🥕 | veg | Kheer
 carrot 500g, rice 0.25cup, milk 5cup, sugar 0.5cup, cardamom 4pc, almonds 10pc
-> Grate the carrots and soak the rice.
-> Boil the milk with rice and carrots and cook on low, stirring, for 45 minutes until thick.
-> Add sugar and cardamom and cook 5 minutes. Serve warm or cold.
+> Grate the carrots and wash and soak the rice for 30 minutes. Crush the rice lightly.
+> Bring the milk to a boil in a heavy pot.
+> Add the rice and carrots and cook on low for 45 minutes, stirring and scraping the base often, until thick and creamy.
+> Add the sugar and crushed cardamom and cook 5 minutes.
+> Top with sliced almonds. Serve warm or cold.
 
 @ Meethay Chawal (Mutanjan-style) | میٹھے چاول | sweet | 45 | Medium | 6 | 🍚 | veg | =Zarda (food)
 rice 1.5cup, sugar 1cup, ghee 0.25cup, cardamom 6pc, raisins 0.25cup, almonds 15pc, coconut 0.25cup, saffron 0.125tsp
@@ -132,9 +137,11 @@ rice 1.5cup, sugar 1cup, ghee 0.25cup, cardamom 6pc, raisins 0.25cup, almonds 15
 
 @ Pineapple Fruit Trifle | انناس ٹرائفل | sweet | 30 | Easy | 8 | 🍍 | veg | =Trifle
 biscuits 10pc, milk 3cup, custard 3tbsp, sugar 0.33cup, pineapple 6pc, banana 2pc, cream 0.5cup, jelly 1pc
-> Make jelly and custard and cool both.
-> Layer sponge or biscuits, pineapple juice, fruit, custard and jelly.
-> Finish with whipped cream. Chill 2 hours.
+> Make the jelly as directed and set it. Make the custard with the milk, custard powder and sugar and cool it.
+> Break the biscuits or sponge into a glass dish and soak them with a few spoons of pineapple juice.
+> Layer the pineapple and banana pieces over the base.
+> Add a layer of jelly cubes, then pour the custard over.
+> Whip the cream and spread on top. Chill 2 hours.
 
 @ Protein Chocolate Pudding | پروٹین پڈنگ | sweet | 10 | Easy | 2 | 💪 | veg,gym | Custard
 yogurt 1cup, whey 1pc, chocolate 1tbsp, honey 1tsp
@@ -162,9 +169,11 @@ atta 0.33cup, water 0.75cup, ghee 2tbsp, salt 0.5tsp, corn 2cup
 
 @ Missi Roti | مسی روٹی | side | 25 | Easy | 4 | 🫓 | veg | Chapati
 atta 1cup, besan 0.5cup, onion 0.5pc, greenchilli 1pc, coriander 2tbsp, ajwain 0.5tsp, redchilli 0.5tsp, ghee 1tbsp, salt 0.5tsp, water 0.5cup
-> Mix the atta, besan, chopped onion, chilli, coriander and spices.
-> Knead with water into a soft dough and rest 10 minutes.
-> Roll thick rotis and cook on a tawa with a little ghee. More protein than plain roti.
+> Mix the atta, besan, chopped onion, green chilli, coriander, ajwain, red chilli and salt.
+> Add the water gradually and knead into a soft dough. Rest 10 minutes.
+> Divide into 4 balls and roll into slightly thick rotis, about 5 mm.
+> Cook on a hot tawa 1 minute per side.
+> Brush with ghee and cook until brown spots appear. It has more protein than plain roti.
 
 @ Roghni Naan | روغنی نان | side | 120 | Medium | 6 | 🫓 | veg,oven | =Naan
 maida 2.5cup, yeast 1tsp, sugar 1tbsp, milk 0.75cup, egg 1pc, oil 3tbsp, salt 1tsp, sesame 2tbsp
@@ -248,9 +257,11 @@ rice 2cup, onion 1pc, wholespice 1tbsp, cumin 1tsp, stock 3.5cup, oil 3tbsp, sal
 
 @ Brown Rice (Gym) | براؤن رائس | side | 45 | Easy | 4 | 🍚 | veg,gym | Basmati
 rice 1.5cup, water 4cup, salt 1tsp, cumin 0.5tsp
-> Soak brown rice 1 hour.
-> Boil in plenty of salted water with zeera for 30 to 35 minutes until tender.
-> Drain, cover and rest 5 minutes. Keeps 4 days for meal prep.
+> Wash the brown rice and soak for 1 hour. Brown rice has a bran layer that needs longer to soften.
+> Bring the water to a boil with the salt and cumin.
+> Add the rice and boil 30 to 35 minutes until tender with a slight bite.
+> Drain, return to the pot, cover and rest 5 minutes.
+> Fluff with a fork. It keeps 4 days in the fridge for meal prep.
 
 @ Sweet Corn Salad | سویٹ کارن سلاد | side | 10 | Easy | 3 | 🌽 | veg | Maize
 corn 1.5cup, capsicum 1pc, onion 0.5pc, tomato 1pc, lemon 1pc, blackpepper 0.5tsp, oliveoil 1tsp, salt 0.5tsp
